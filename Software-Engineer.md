@@ -1,10 +1,15 @@
-# Procedures
+## Index
 
-- Hotfixing a Bug
-- Fixing a Bug
-- Building a Feature
+- Procedures
+  - [Hotfixing a Bug]()
+  - [Fixing a Bug]()
+  - [Building a Feature]()
+- Policies
+  - [Quick Wins]()
 
-## Fixing a Bug
+## Procedures
+
+### Fixing a Bug
 - [ ] Open Pivotal Tracker project backlog.
 - [ ] Find the first non-blocked, unstarted and most relevant bug from the top [ [Quick Wins]() ].
 - [ ] Start the story so that nobody else grabs it.
@@ -52,4 +57,4 @@
 
 ## Policies
 
-- Quick Wins
+### Quick Wins
