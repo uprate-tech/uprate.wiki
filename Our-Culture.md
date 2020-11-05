@@ -1,4 +1,3 @@
-# Our Culture
 It is the people in an organisation that determine how successful that organisation will be, that is why we take great care in not only living our mission in order to achieve our vision but without compromising our work ethics.
 
 ## Tagline
