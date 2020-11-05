@@ -1,10 +1,10 @@
 ## Index
 
-- Procedures
+- [Procedures]()
   - [Hotfixing a Bug]()
   - [Fixing a Bug]()
   - [Building a Feature]()
-- Policies
+- [Policies]()
   - [Quick Wins]()
 
 ## Procedures
