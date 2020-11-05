@@ -1,11 +1,16 @@
-# Procedures
+# Index
 
-- Writing a Test Case
-- Logging a Bug
-- Acceptance Testing
-- End-to-End Testing
+- [Procedures]()
+  - [Logging a Bug]()
+  - [Writing a Test Case]()
+  - [Acceptance Testing]()
+  - [End-to-End Testing]()
+- [Policies]()
+  - [Zero Bug Policy]()
 
-## Logging a Bug
+## Procedures
+
+### Logging a Bug
 - [ ] Open Pivotal Tracker project backlog view.
 - [ ] Create a new story of type `bug` directly in the backlog [ [Zero Bug Policy]() ].
 - [ ] Write the problem statement as the title of the story: `Spelling error on website 404 page`.
@@ -35,6 +40,16 @@ website,404 page
 ```
 - [ ] Move the story down to the bottom of the current backlog.
 
+### Writing a Test Case
+_coming soon_
+
+### Acceptance Testing
+_coming soon_
+
+### End-to-End Testing
+_coming soon_
+
 ## Policies
 
-- Zero Bug Policies
+### Zero Bug Policies
+_coming soon_
