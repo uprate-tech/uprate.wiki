@@ -1,4 +1,4 @@
-In a company effective communication is a crucial component for success. This glossary is meant to keep us all talking the same lingo and increase the effectiveness of our communication.
+In any company effective communication is a crucial component for success. This glossary is meant to keep us all talking the same lingo and increase the effectiveness of our communication.
 
 ## Terms
 
