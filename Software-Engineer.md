@@ -9,6 +9,9 @@
 
 ## Procedures
 
+### Hotfixing a Bug
+_coming soon_
+
 ### Fixing a Bug
 - [ ] Open Pivotal Tracker project backlog.
 - [ ] Find the first non-blocked, unstarted and most relevant bug from the top [ [Quick Wins]() ].
@@ -55,6 +58,10 @@
 - [ ] Ensure that all your code changes have been committed and pushed to the relevant git repo(s).
 - [ ] **Mark story as finished.**
 
+### Building a Feature
+_coming soon_
+
 ## Policies
 
 ### Quick Wins
+_coming soon_
