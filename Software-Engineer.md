@@ -4,7 +4,7 @@
   - [Hotfixing a Bug](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#hotfixing-a-bug)
   - [Fixing a Bug](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#fixing-a-bug)
   - [Building a Feature](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#building-a-feature)
-- [Policies](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#policies)
+- [Methodologies](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#methodologies)
   - [Quick Wins](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#quick-wins)
 
 ## Procedures
@@ -61,7 +61,7 @@ _coming soon_
 ### Building a Feature
 _coming soon_
 
-## Policies
+## Methodologies
 
 ### Quick Wins
 _coming soon_
