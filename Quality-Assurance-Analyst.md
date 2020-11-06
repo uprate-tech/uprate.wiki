@@ -1,12 +1,12 @@
 # Index
 
-- [Procedures]()
-  - [Logging a Bug]()
-  - [Writing a Test Case]()
-  - [Acceptance Testing]()
-  - [End-to-End Testing]()
-- [Policies]()
-  - [Zero Bug Policy]()
+- [Procedures](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#procedures)
+  - [Logging a Bug](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#logging-a-bug)
+  - [Writing a Test Case](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#writing-a-test-case)
+  - [Acceptance Testing](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#acceptance-testing)
+  - [End-to-End Testing](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#end-to-end-testing)
+- [Policies](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#policies)
+  - [Zero Bug Policy](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#zero-bug-policies)
 
 ## Procedures
 
