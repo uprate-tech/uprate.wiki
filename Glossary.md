@@ -9,3 +9,4 @@ In any company effective communication is a crucial component for success. This 
 |Customer| A person who buys goods or services from our clients. |
 |Agent| A person who acts on behalf of our clients. |
 |Representative| A person chosen or appointed to act or speak for our company or clients. |
+|Methodology| | A system of methods used in a particular area of study or activity. |
