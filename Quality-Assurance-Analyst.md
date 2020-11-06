@@ -5,7 +5,7 @@
   - [Writing a Test Case](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#writing-a-test-case)
   - [Acceptance Testing](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#acceptance-testing)
   - [End-to-End Testing](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#end-to-end-testing)
-- [Policies](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#policies)
+- [Methodologies](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#methodologies)
   - [Zero Bug Policy](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#zero-bug-policies)
 
 ## Procedures
@@ -49,7 +49,7 @@ _coming soon_
 ### End-to-End Testing
 _coming soon_
 
-## Policies
+## Methodologies
 
-### Zero Bug Policies
+### Zero Bug Policy
 _coming soon_
