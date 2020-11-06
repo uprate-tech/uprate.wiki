@@ -7,6 +7,7 @@
   - [End-to-End Testing](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#end-to-end-testing)
 - [Methodologies](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#methodologies)
   - [Zero Bug Policy](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#zero-bug-policies)
+  - [Pre Go-Live Testing](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#pre-go-live-testing)
 
 ## Procedures
 
