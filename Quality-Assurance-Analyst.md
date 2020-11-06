@@ -13,7 +13,7 @@
 
 ### Logging a Bug
 - [ ] Open Pivotal Tracker project backlog view.
-- [ ] Create a new story of type `bug` directly in the backlog [ [Zero Bug Policy]() ].
+- [ ] Create a new story of type `bug` directly in the backlog [ [Zero Bug Policy](https://github.com/uprate-tech/uprate/wiki/Zero-Bug-Policy) ].
 - [ ] Write the problem statement as the title of the story: `Spelling error on website 404 page`.
 - [ ] Click the **Description** section to start editing the story description.
 - [ ] Select the `Bug Report` option from the templates list.
