@@ -1,11 +1,11 @@
 ## Index
 
-- [Procedures]()
-  - [Hotfixing a Bug]()
-  - [Fixing a Bug]()
-  - [Building a Feature]()
-- [Policies]()
-  - [Quick Wins]()
+- [Procedures](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#procedures)
+  - [Hotfixing a Bug](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#hotfixing-a-bug)
+  - [Fixing a Bug](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#fixing-a-bug)
+  - [Building a Feature](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#building-a-feature)
+- [Policies](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#policies)
+  - [Quick Wins](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#quick-wins)
 
 ## Procedures
 
