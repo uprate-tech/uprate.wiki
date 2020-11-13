@@ -5,3 +5,12 @@ Here we will document our internal coding lessons, every Friday, over the next m
 - Scopes
 - Defining functions
 - Calling functions
+
+## Lesson 2
+- Conditions
+
+## Lesson 3
+- Variables
+
+## Lesson 4
+- Loops
