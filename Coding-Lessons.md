@@ -12,8 +12,10 @@ Conditions
 - if
 - if-else
 - else
+
 Variables
-- 
+- integers
+- strings
 
 ## Lesson 3
 Loops
@@ -24,5 +26,8 @@ Loops
 - recursive
 
 ## Lesson 4
-Conditions Part
+Conditions Part 2
 - switch
+Variables Part 2
+- objects
+- properties
