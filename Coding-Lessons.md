@@ -26,6 +26,7 @@ Loops
 - recursive
 
 ## Lesson 4
+
 Conditions Part 2
 - switch
 Variables Part 2
