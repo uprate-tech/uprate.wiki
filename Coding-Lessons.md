@@ -29,7 +29,7 @@ Here we will document our internal coding lessons, every Friday, over the next m
 ### Conditions Part 2
 - switch
 - binary logic operators &&, ||, !
-- binary math operators &, |, !
+- binary math operators &, |, !, ^ (quickly touch on XOR)
 
 ### Variables Part 2
 - objects
