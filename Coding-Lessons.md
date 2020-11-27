@@ -8,9 +8,7 @@ Here we will document our internal coding lessons, every Friday, over the next m
 
 ## Lesson 2
 - Conditions
-
-## Lesson 3
 - Variables
 
-## Lesson 4
-- Loops
+## Lesson 3
+- Loops (for, while, do-while, cursor, recursive)
