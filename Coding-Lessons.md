@@ -13,12 +13,12 @@ Here we will document our internal coding lessons, every Friday, over the next m
 - if-else
 - else
 
-Variables
+### Variables
 - integers
 - strings
 
 ## Lesson 3
-Loops
+### Loops
 - for
 - while
 - do-while
@@ -26,9 +26,11 @@ Loops
 - recursive
 
 ## Lesson 4
-Conditions Part 2
+### Conditions Part 2
 - switch
+- binary logic operators &&, ||, !
+- binary math operators &, |, !
 
-Variables Part 2
+### Variables Part 2
 - objects
 - properties
