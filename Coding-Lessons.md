@@ -29,8 +29,8 @@ Here we will document our internal coding lessons, every Friday, over the next m
 
 ### Variables Part 2
 - objects
-- - properties
-- - methods
+  - properties
+  - methods
 
 ### Conditions Part 2
 - binary logic operators &&, ||, !
