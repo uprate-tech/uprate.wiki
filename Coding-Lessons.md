@@ -33,7 +33,7 @@ Here we will document our internal coding lessons, every Friday, over the next m
   - methods
 
 ### Conditions Part 2
-- binary logic operators &&, ||, !
-- binary math operators &, |, !, ^
-- match operators +, -, *, /, %
 - switch
+- match operators +, -, *, /, %
+- binary logic operators &&, ||, !
+- binary math operators &, |, !, ^, <<, >>
