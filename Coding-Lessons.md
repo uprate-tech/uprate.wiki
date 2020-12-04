@@ -26,11 +26,13 @@ Here we will document our internal coding lessons, every Friday, over the next m
 - recursive
 
 ## Lesson 4
-### Conditions Part 2
-- switch
-- binary logic operators &&, ||, !
-- binary math operators &, |, !, ^ (quickly touch on XOR)
 
 ### Variables Part 2
 - objects
 - properties
+
+### Conditions Part 2
+- binary logic operators &&, ||, !
+- binary math operators &, |, !, ^
+- match operators +, -, *, /, %
+- switch
