@@ -20,8 +20,8 @@ We use timesheets to bill clients and improve team efficiency by reviewing time 
 
 ### Weekly Project Update [WIP]
 - SLA hours usage (get from MyHours)
-- Planning progress (unknown we thinking Trello or Clickup)
-- Timeline review (unknown we thinking Trello or Clickup)
+- Planning progress (unknown we thinking Clickup)
+- Timeline review (unknown we thinking Clickup)
 - Backlog review (PivotalTracker)
 For now just send the weekly progress spreadsheet until we figure this out a bit better.
 
