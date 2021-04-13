@@ -25,7 +25,6 @@ We use timesheets to bill clients and improve team efficiency by reviewing time 
 - Backlog review (PivotalTracker)
 For now just send the weekly progress spreadsheet until we figure this out a bit better.
 
-
 ### Reset Project Budgets Monthly
 We have monthly SLA hours for most project which we need to stick so we need to review the budget spent per SLA/project and for SLAs we need to duplicate and create a new SLA project for the new month and archive the old SLA project for the previous.
 
