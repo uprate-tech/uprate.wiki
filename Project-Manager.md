@@ -18,10 +18,13 @@ Set up a meeting to check what each team member is doing for the day/week depend
 ### Weekly Timesheet Review
 We use timesheets to bill clients and improve team efficiency by reviewing time spent on tasks, so it is very important that these are up-to-date. You will need to review the team's timesheets every Monday (or first workday of week) to ensure that they have achieved their hours for previous week. Also check every Friday (or last workday of week) to ensure that the team members have and are working on the correct tasks given our priorities and SLA hours for given project(s).
 
-### Weekly Project Update
-- SLA hours usage
-- Planning progress
-- Timeline review
+### Weekly Project Update [WIP]
+- SLA hours usage (get from MyHours)
+- Planning progress (unknown we thinking Trello or Clickup)
+- Timeline review (unknown we thinking Trello or Clickup)
+- Backlog review (PivotalTracker)
+For now just send the weekly progress spreadsheet until we figure this out a bit better.
+
 
 ### Reset Project Budgets Monthly
 We have monthly SLA hours for most project which we need to stick so we need to review the budget spent per SLA/project and for SLAs we need to duplicate and create a new SLA project for the new month and archive the old SLA project for the previous.
