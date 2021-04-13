@@ -6,6 +6,9 @@ Welcome to the Uprate Technologies wiki page. Here you will find all the relevan
 | [Glossary](https://github.com/uprate-tech/uprate/wiki/Glossary) | In an organisation effective communication is a crucial component for success. This glossary is meant to keep us all talking the same lingo and increase the effectiveness of our communication. |
 | [Project Manager](https://github.com/uprate-tech/uprate/wiki/Project-Manager) | Responsible for planning, organizing, analyzing and reporting on multiple project work items. This also includes the management and follow up with stakeholders, product owner, team leader and external integration project managers or team leaders. |
 | [Quality Assurance Analyst](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst) | Responsible for maintaining the quality, reliability, performance and customer experience of all products and services. |
-| [Software Engineer](https://github.com/uprate-tech/uprate/wiki/Software-Engineer) | Responsible for writing code, reviewing code, building features, fixing bugs, optimizing system performance and solving technical challenges. |
+| [Junior Software Engineer](https://github.com/uprate-tech/uprate/wiki/Software-Engineer) | Responsible for writing code, reviewing code, building features, fixing bugs, optimizing system performance and solving technical challenges. |
+| Intermediate Software Engineer | |
+| Senior Software Engineer | |
 | Business Analyst | |
 | Software Engineering Team Leader | |
+| System Architect | |
