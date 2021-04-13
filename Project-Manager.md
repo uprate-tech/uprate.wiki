@@ -23,7 +23,7 @@ We use timesheets to bill clients and improve team efficiency by reviewing time 
 - Planning progress (unknown we thinking Clickup)
 - Timeline review (unknown we thinking Clickup)
 - Backlog review (PivotalTracker)
-For now just send the weekly progress spreadsheet until we figure this out a bit better.
+After Monday timesheet review we will send this update. For now just send the weekly progress spreadsheet until we figure this out a bit better. Summarise according to what is wrong don't list things that are going right or according to plan as this will clutter up the email with irrelevant information. Don't ever say we are ahead of schedule since client might then want to squeeze things into the release which could destabilise everything. What we can do is once the release is pushed to production if we are ahead of schedule we can squeeze some important small ticket into the next release at the bottom of that releases priority list, just in case.
 
 ### Reset Project Budgets Monthly
 We have monthly SLA hours for most project which we need to stick so we need to review the budget spent per SLA/project and for SLAs we need to duplicate and create a new SLA project for the new month and archive the old SLA project for the previous.
