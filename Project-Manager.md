@@ -3,6 +3,7 @@
   - Follow Ups
   - Standups
   - Weekly Timesheets
+  - Reset Project Budgets Monthly
   - [Handling Bug Blockers](https://github.com/uprate-tech/uprate/wiki/Project-Manager#handling-bug-blockers)
   - [Handling Feature Blockers](https://github.com/uprate-tech/uprate/wiki/Project-Manager#handling-feature-blockers)
 
@@ -14,8 +15,16 @@ Set reminders and following up on communications regarding meeting times, work i
 ### Standups
 Set up a meeting to check what each team member is doing for the day/week depending on project(s) needs. Use this at your own discretion and keep in mind that sometimes the 1-2 hours required to do standup can be more disruptive than helpful so do please keep the meeting short and focussed. Resolving blockers or confusion around work items is the most important part of this meeting.
 
-### Weekly Timesheet
+### Weekly Timesheet Review
 We use timesheets to bill clients and improve team efficiency by reviewing time spent on tasks, so it is very important that these are up-to-date. You will need to review the team's timesheets every Monday (or first workday of week) to ensure that they have achieved their hours for previous week. Also check every Friday (or last workday of week) to ensure that the team members have and are working on the correct tasks given our priorities and SLA hours for given project(s).
+
+### Weekly Project Update
+- SLA hours usage
+- Planning progress
+- Timeline review
+
+### Reset Project Budgets Monthly
+We have monthly SLA hours for most project which we need to stick to so review we set on each project every month
 
 ### Handling Bug Blockers
 _coming soon_
