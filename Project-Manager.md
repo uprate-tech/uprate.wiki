@@ -24,7 +24,7 @@ We use timesheets to bill clients and improve team efficiency by reviewing time 
 - Timeline review
 
 ### Reset Project Budgets Monthly
-We have monthly SLA hours for most project which we need to stick to so review we set on each project every month
+We have monthly SLA hours for most project which we need to stick so we need to review the budget spent per SLA/project and for SLAs we need to duplicate and create a new SLA project for the new month and archive the old SLA project for the previous.
 
 ### Handling Bug Blockers
 _coming soon_
