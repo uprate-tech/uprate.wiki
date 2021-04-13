@@ -9,6 +9,6 @@ Welcome to the Uprate Technologies wiki page. Here you will find all the relevan
 | [Junior Software Engineer](https://github.com/uprate-tech/uprate/wiki/Software-Engineer) | Responsible for writing code, reviewing code, building features, fixing bugs, optimizing system performance and solving technical challenges. |
 | Intermediate Software Engineer | |
 | Senior Software Engineer | |
-| Business Analyst | |
 | Software Engineering Team Leader | |
+| Business Analyst | |
 | System Architect | |
