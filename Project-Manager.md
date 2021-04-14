@@ -6,6 +6,7 @@
   - Reset Project Budgets Monthly
   - [Handling Bug Blockers](https://github.com/uprate-tech/uprate/wiki/Project-Manager#handling-bug-blockers)
   - [Handling Feature Blockers](https://github.com/uprate-tech/uprate/wiki/Project-Manager#handling-feature-blockers)
+  - Going Live
 
 ## Procedures
 
@@ -30,7 +31,28 @@ Send this report on Wednesday or closest working day. For now just send the week
 We have monthly SLA hours for most project which we need to stick so we need to review the budget spent per SLA/project and for SLAs we need to duplicate and create a new SLA project for the new month and archive the old SLA project for the previous.
 
 ### Handling Bug Blockers
-_coming soon_
+- [ ] Review and discuss with original tester
+- [ ] Tester will add missing context, if possible
+- - [ ] If unable to reproduce then delete the parent bug and this blocking chore
+- [ ] Mark the blocking chore as finished which will automatically unblock the parent bug
+
+**Note:** if it's important it will come up again, so no need to hoard things.
 
 ### Handling Feature Blockers
 _coming soon_
+
+### Going Live
+# 1. Workflow
+A to Z must flow all the way but doesn't need to be 100% correct only to the point of being able to go from A to Z must work.
+
+# 2. Process Flow
+A to Z must be 100% functional not necessarily user-friendly
+
+# 3. Product
+A to Z must be 100% function and user-friendly
+
+# 4. Aesthetics
+A to Z must be 100% function and user-friendly and must look good
+
+# Notes
+Anything not in the original specification must be added to a new epic which will be quoted for and implemented in a next phase.
