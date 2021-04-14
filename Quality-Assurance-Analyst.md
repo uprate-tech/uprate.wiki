@@ -44,6 +44,8 @@ website,404 page
 ### Writing a Test Case
 _coming soon_
 
+https://blog.testlodge.com/how-to-write-test-cases-for-software-with-sample/
+
 ### Acceptance Testing
 _coming soon_
 
