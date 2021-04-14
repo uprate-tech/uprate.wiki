@@ -10,7 +10,28 @@
 ## Procedures
 
 ### Hotfixing a Bug
-_coming soon_
+The definition of a hotfix is: "a small piece of code developed to correct a major software bug or fault and released as quickly as possible". We only do this when a critical production bug is found that needs to be fixed ASAP.
+
+- pull latest `master` into `hotfix` branch
+```
+git checkout master
+git pull
+git checkout hotfix
+git pull
+git merge master
+git push
+```
+- attempt to fix the issue on `hotfix` branch
+- - if the fix is too risky notify the project manager immediately so that they may weigh up the risks vs the impact. Continue with fix while you wait for their feedback.
+- merge `hotfix` branch into `qa` branch
+- get testers to test the critical fix
+- create pull request from `hotfix` branch into `master` branch
+- get peers to code review the hotfix
+- fix any feedback that peers may provide
+- merge `hotfix` branch into `qa` branch
+- get testers to retest if any changes have been made during peer review
+- peers to accept and approve hotfix which will then automatically deploy to production
+
 
 ### Fixing a Bug
 - [ ] Open Pivotal Tracker project backlog.
