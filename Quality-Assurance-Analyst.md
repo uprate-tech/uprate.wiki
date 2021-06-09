@@ -2,9 +2,11 @@
 
 - [Procedures](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#procedures)
   - [Logging a Bug](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#logging-a-bug)
+  - Writing a test suite
   - [Writing a Test Case](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#writing-a-test-case)
   - [Acceptance Testing](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#acceptance-testing)
   - [End-to-End Testing](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#end-to-end-testing)
+  - Writing a user guide
 - [Methodologies](https://github.com/uprate-tech/uprate/wiki/Quality-Assurance-Analyst#methodologies)
   - [Zero Bug Policy](https://github.com/uprate-tech/uprate/wiki/Zero-Bug-Policy)
   - [Pre Go Live Testing](https://github.com/uprate-tech/uprate/wiki/Pre-Go-Live-Testing)
