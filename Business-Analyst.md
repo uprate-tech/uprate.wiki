@@ -131,3 +131,68 @@ Kind regards
 
 - [ ] Send specification document, workflow diagram(s) and wireframe(s) to systems architect for review and capturing of tickets in Pivotal as well as a detailed amount of work hours needed to complete epic
 - [ ] Request via email that the Project Manager push this epic into the project timelines (Project Manager will communicate this with the client)
+
+### Feature Planning
+
+- Features should be void of bug fixes, as this just complicates execution phase.
+- Refactoring of legacy code should always be done first, as the feature is only as good as its worst part, which more often than not is the legacy/existing code base.
+- Define technical requirements, like throughput, as sticky notes that developers must have on their desks/screens for the duration of the execution phase.
+- Always start with an MVP (fail fast, fail cheap)
+
+1. Collect high-level requirements
+2. Seperate requirements into epics
+3. Assign business value to epics
+4. Assign effort/risk value to epics
+5. Order epics (bussiness vs risk/effort)
+6. Reorder epics so that hardest is first
+7. Reorder epics for dependencies
+8. Draft wireframes for epics
+9. Draft integration contracts
+10. Draft high-level specs
+11. Finalize wireframes & contracts & specs
+12. Break epics down into tasks
+13. Attach documentation to tasks
+14. Assign points to tasks
+15. Calculate timeline based on velocity
+16. OVERTIME: Trim epics/tasks were possible
+17. OVERTIME: Trim quality were possible
+18. OVERTIME: Extend timeline
+
+
+Planning:
+
+Business Requirement (what?)
+Context Collection (why?)
+
+Section Breakdown (what?)
+Section Scope (what?)
+Section Wireframes & Flows (how?)
+
+Section Task Breakdown
+Section Task Estimate
+
+
+Steps:
+- Terminology
+- Identify Core Feature
+- Break Core Feature In Sections
+- Refine each section (repeat as required)
+- Identify existing UI touchpoints
+- Mock existing UI touchpoints
+- Identify new UI touchpoints
+- Wireframe new UI touchpoints
+- Refine user experience
+- Compare result with requirements
+- Fill in missing requirements (5 whys)
+- Estimate timeline
+- Report timeline to business
+- MVP requirements to fit expected timeline
+- Create required epic(s)
+- Create required technical tasks (points)
+- Use velocity vs points to determine acurate  timeline
+- Prioritize tasks based on importance
+
+NOTES:
+- add buffer to external timeline `t x 1.2`
+- write tasks revolving around object, e.g. as a user I would like ...
+- a single technical task may not exceed more than 12 hours of work
