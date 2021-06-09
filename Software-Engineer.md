@@ -4,6 +4,9 @@
   - [Hotfixing a Bug](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#hotfixing-a-bug)
   - [Fixing a Bug](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#fixing-a-bug)
   - [Building a Feature](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#building-a-feature)
+  - Handling a chore
+  - Deploying to QA
+  - Deploying to PROD/DEMO/STAGING
 - [Methodologies](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#methodologies)
   - [Quick Wins](https://github.com/uprate-tech/uprate/wiki/Software-Engineer#quick-wins)
 
