@@ -89,3 +89,43 @@ _coming soon_
 
 ### Quick Wins
 _coming soon_
+
+
+
+### Daily
+
+arrive:
+- check email
+- check board
+- - assign bronze tickets to yourself
+- report daily standup
+- loop
+- - start a bronze ticket
+before lunch:
+
+Bug
+- has understandable description
+- has logs
+- has screenshot/video
+- has repro steps
+- while: can repro && time < 4hrs
+- - attempt fix
+- if time >= 4: mark ticket as silver
+- else: mark ticket as resolved
+
+Epic
+- has diagram(s) [how to guide]
+--- vertical swimlanes
+--- grey: normal
+--- green: add
+--- red: remove
+- has requirement
+- has reason
+- has solution
+
+Feature
+- has sample(s)/prototype(s)/wireframe(s) [how to guide]
+- has input field definitions
+- has validation rules
+- has business rules
+- has api calls
