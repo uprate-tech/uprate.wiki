@@ -2,7 +2,10 @@
 
 - Procedures
   - Requirements Gathering
+  - Drawing/altering a process flow
   - Planning
+  - Write a spec document
+  - Create a wireframe/mockup/sample-file
 
 ## Requirements Gathering
 
