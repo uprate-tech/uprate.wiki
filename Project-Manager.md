@@ -3,6 +3,8 @@
   - Follow Ups
   - Standups
   - Weekly Timesheets
+  - Planning
+  - Timeline
   - Reset Project Budgets Monthly
   - [Handling Bug Blockers](https://github.com/uprate-tech/uprate/wiki/Project-Manager#handling-bug-blockers)
   - [Handling Feature Blockers](https://github.com/uprate-tech/uprate/wiki/Project-Manager#handling-feature-blockers)
