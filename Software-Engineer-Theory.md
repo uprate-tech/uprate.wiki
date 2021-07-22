@@ -53,6 +53,40 @@ We can connect multiple logic gates in specific ways to control the flow of elec
 ## Operating System
 An operating system (OS) is [system software](https://en.wikipedia.org/wiki/System_software) that manages computer hardware, software resources, and provides common services for [computer programs](https://en.wikipedia.org/wiki/Computer_program). It is responsible for handling the communication between hardware and software, as well as scheduling and managing the execution of [application software](https://en.wikipedia.org/wiki/Application_software) and [utility software](https://en.wikipedia.org/wiki/Utility_software).
 
+### Power-On Self Test
+_todo_
+
+### BIOS
+_todo_
+
+### Boot Sector Code
+_todo_
+
+### Kernel
+_todo_
+
+### Driver
+_todo_
+
+### Network
+_todo_
+
+### Machine Code
+_todo_
+
+### Interrupts
+_todo_
+
+#### Hardware Interrupt
+_todo_
+
+#### Software Interrupt
+_todo_
+
 ## Low-Level Programming
+_todo_
+
+### Binary Code
+Binary code is a term that most people have heard but very few truly understand it or how and why a computer uses it to execute logic in order to perform specific tasks. It is, with the exception of quantum computers, the only language that electronic devices can understand. So anything to do with computers like data input/output, processing and even drawing on your screen all use binary code to tell the device what to do and when to do it.
 
 In order to control the flow of the electricity in an electronic circuit we send instructions to the hardware which opens or closed specific electric pathways in order to do a task and achieve a specific result. [Why Do Computers Use 1s and 0s?](https://www.youtube.com/watch?v=Xpk67YzOn5w)
