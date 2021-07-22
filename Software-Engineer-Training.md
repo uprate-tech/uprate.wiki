@@ -8,7 +8,11 @@ The first and most important rule of truly understanding any subject matter is t
 
 ### Electronics
 
-Programming at its core is simply the ability to control the flow of electricity to achieve a specific task or set of tasks.
+Programming at its core is simply the ability to control the flow of electricity to achieve a specific result, so it is very important to have a clear understanding of what electricity is and how it works. [What is electricity?](https://www.youtube.com/watch?v=ru032Mfsfig) [[Wiki](https://en.wikipedia.org/wiki/Electricity)]
+
+Next it is important to understand how the flow of electricity is contained. Such a contained/closed electric system is known as an electrical circuit. [Electrical Circuit](https://www.youtube.com/watch?v=k7aPL5cnYsM) [[Wiki](https://en.wikipedia.org/wiki/Electronic_circuit)]
+
+In order to control the flow of the electricity in an electronic circuit we send instructions to the hardware which opens or closed specific electric pathways in order to do a task and achieve a specific result. [Why Do Computers Use 1s and 0s?](https://www.youtube.com/watch?v=Xpk67YzOn5w)
 
 The atom
 
