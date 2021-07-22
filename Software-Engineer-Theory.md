@@ -15,11 +15,14 @@ Next it is important to understand how the flow of electricity is contained. Suc
 ### Components
 Then to make this contained electricity actually do something useful we need components that can manipulate the flow of the electricity in the circuit in a reliable way. [A simple guide to electronic components](https://www.youtube.com/watch?v=6Maq5IyHSuc) [[Wiki](https://en.wikipedia.org/wiki/Electronic_component)]
 
+### Capacitor
+The capacitor is very commonly used in all types of electronic circuits, both for smoothing power interruptions as well as storing a data bit, in the form of an electric charge, for a short time. [Capacitors Explained](https://www.youtube.com/watch?v=X4EUwTwZ110) [[Wiki](https://en.wikipedia.org/wiki/Capacitor)]
+
+### Transistor
 The most common component used in computer systems is the transistor, and the reason for this is it's ability to quickly turn on and off based on an input signal. [Transistors Explained](https://www.youtube.com/watch?v=J4oO7PT_nzQ) [[Wiki](https://en.wikipedia.org/wiki/Transistor)]
 
+### Logic Gate
 We can connect multiple transistors in specific ways to control the flow of electricity given signals onto appropriate transistor base pins. Connecting transistors in this way is known as a logic gate. [Making logic gates from transistors](https://www.youtube.com/watch?v=sTu3LwpF6XI) [[Wiki](https://en.wikipedia.org/wiki/AND_gate)]
-
-Capacitors are also very common in computer systems both for smoothing of power interruptions as well as storing a charge/bit for a short time. [Capacitors Explained](https://www.youtube.com/watch?v=X4EUwTwZ110) [[Wiki](https://en.wikipedia.org/wiki/Capacitor)]
 
 
 
