@@ -3,10 +3,25 @@
 Welcome to the Uprate Technologies software engineer training course. This course is for software engineers of any experience level that would like a deeper understanding of how science, hardware, software and business work in tandem to produce valuable software solutions.
 
 ### Understanding And Discipline
-The first and most important rule of truly understanding any subject matter is to [RTFM](https://en.wikipedia.org/wiki/RTFM). Yes, you will never truly understand the subject matter if you lack the discipline to read the manual. Also one must truly understand what one has just learnt to put it into practice, so if the subject matter does not make sense to you after the first time you read it. Then ask a mentor, watch a couple of videos and/or read up on related topics and then after that re-read the manual until you truly understand the subject matter even if you have to re-read it a couple of times.
+The first and most important rule of truly understanding any subject matter is to [RTFM](https://en.wikipedia.org/wiki/RTFM). Yes, you will never truly understand the subject matter if you lack the discipline to read the manual. Also one must truly understand what one has just learnt to put it into practice, so if the subject matter does not make sense to you after the first time you read it. Then ask a mentor, watch a couple of videos and/or read up on related topics and then re-read the manual until you truly understand the subject matter, even if you have to re-read it a couple of times.
 
 ## Abstraction
-Also as a tip there is a basic concept, in engineering as a whole, that if you truly understand it will improve your rate of learning as well as your abilities to deliver not just complex programs but complex systems in any form. That concept is called abstraction and a very basic example of this concept is the english language. So simply put abstraction is the idea of simple system being built on top of each other to form a singular complex system, so in our example of the english language the alphabet, or letters, would be the first system. Letters on their own don't mean much but when we take these letters and group a bunch of them together and arrange them in a specific sequence then we start to form words. Now words being our second system would 
+There is a basic concept, in engineering as a whole, that if you truly understand it will improve your rate of learning as well as your abilities to deliver not just complex programs but complex systems in any form. That concept is called abstraction and a very basic example of this concept is the english language. So simply put, abstraction is the idea of simple systems being built on top of each other to form a singular complex system.
+
+### Alphabet/Letters
+So in our example of the english language the alphabet, or letters, would be the first system. Letters on their own don't mean much but when we group a bunch of them together in a specific sequence, then we start to form words.
+
+### Words
+Words being our second system and more complex system, now allows us to reference objects, actions, etc. which is much more practical to us than just letters and is the basis of communication but still lacks context and understanding which is where sentences come in.
+
+### Sentences
+If we take a bunch of words in a specific sequence separated by spaces and/or punctuations we can start to form a short story around the objects, actions, etc. which brings context to the situation. And as we know context is a key ingredient when it comes to communication, transfer of knowledge and understanding of subject matter.
+
+### Sarcasm
+Sarcasm is the next level of abstraction whereby we answer a question with a statement that is obviously false in order to highlight the foolishness of the question itself. As an example, if someones asks if you are struggling when you very clearly are you would sarcastically reply: "No thanks. Humble people love struggling!".
+
+### Result
+So as you can see each step when starting from the foundation and working forward (letters, words, sentences, sarcasm) is pretty simple on its own. But now try to work backwards and see how much more complex the subject matter becomes. This is the nature of any abstract concept, it is always best to break the complex subject matter into is smaller components and start at the foundations and work you way forward. Granted this is not always pragmatic in practice I would highly recommend it whenever pragmatically possible.
 
 ## Electronics
 
