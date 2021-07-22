@@ -14,19 +14,12 @@ Then to make this contained electricity actually do something useful we need com
 
 The most common component used in computer systems is the transistor, and the reason for this is it's ability to quickly turn on and off based on an input signal. [Transistors Explained](https://www.youtube.com/watch?v=J4oO7PT_nzQ) [[Wiki](https://en.wikipedia.org/wiki/Transistor)]
 
+We can connect multiple transistors in specific ways to control the flow of electricity given signals onto appropriate transistor base pins. Connecting transistors in this way is known as a logic gate. [Making logic gates from transistors](https://www.youtube.com/watch?v=sTu3LwpF6XI) [[Wiki](https://en.wikipedia.org/wiki/AND_gate)]
+
+We can connect multiple logic gates in specific ways to control the flow of electricity into and out of multiple circuits, which is known as a control bus. 
+
+
+
+
+
 In order to control the flow of the electricity in an electronic circuit we send instructions to the hardware which opens or closed specific electric pathways in order to do a task and achieve a specific result. [Why Do Computers Use 1s and 0s?](https://www.youtube.com/watch?v=Xpk67YzOn5w)
-
-
-
-The atom
-
-Electricity
-
-Silicone Components
-
-Electronics
-
-Transistor
-
-Binary Code
-
