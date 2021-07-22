@@ -25,6 +25,8 @@ So as you can see each step when starting from the foundation and working forwar
 
 ## Electronics
 
+A computer system is built using electronic components so as a foundation we should completely understand how electronic components function in order to understand how software truly works. Once we have this foundation knowledge more complex topics like physical limits on network bandwidth, RAM size, Disk size and structure, etc will make more sense. And you will even find that questions from topics further down the chain can be answered by yourself using this foundation level knowledge. It is truly an empowering feeling once you reach this level of understanding. It is no longer about asking a mentor, senior or refering to stackoverflow but instead, more a question of how much time and effort you are will to spend in order to tumble through the rabbit hole yourself.
+
 ### Electricity
 Programming at its core is simply the ability to control the flow of electricity to achieve a specific result, so it is very important to have a clear understanding of what electricity is and how it works. [What is electricity?](https://www.youtube.com/watch?v=ru032Mfsfig) [[Wiki](https://en.wikipedia.org/wiki/Electricity)]
 
