@@ -42,8 +42,11 @@ The capacitor is very commonly used in all types of electronic circuits, both fo
 ### Transistor
 The most common component used in computer systems is the transistor, and the reason for this is it's ability to quickly turn on and off based on an input signal. [Transistors Explained](https://www.youtube.com/watch?v=J4oO7PT_nzQ) [[Wiki](https://en.wikipedia.org/wiki/Transistor)]
 
-### Logic Gate (Basic)
+### Logic Gate (Intro)
 We can connect multiple transistors in specific ways to control the flow of electricity given signals onto the appropriate transistor base pins, connecting transistors in this way is known as a logic gate. There are many different types of logic gates, but for now, I just want you to focus on understanding the AND gate in particular. [Making logic gates from transistors](https://www.youtube.com/watch?v=sTu3LwpF6XI) [[Wiki](https://en.wikipedia.org/wiki/AND_gate)]
+
+### Binary Code (Intro)
+In order to control the flow of the electricity in an electronic circuit we send instructions to the hardware which opens or closed specific electric pathways in order to do a task and achieve a specific result. [Why Do Computers Use 1s and 0s?](https://www.youtube.com/watch?v=Xpk67YzOn5w) [[Wiki](https://en.wikipedia.org/wiki/Binary_code)]
 
 ### System Bus
 We can connect multiple logic gates in specific ways to control the flow of electricity in and out of multiple circuits, which is more commonly known as a system bus. A system bus is made up three parts, namely the: address bus, data bus and control bus. The address bus selects the target circuit containing the required logic (divide). The data bus sets the values for the target circuit's logic (dividend number and divisor number). The control bus tells the target circuit to execute its logic (to divide the dividend number by the divisor number and return the result) and then signal back once the logic has been executed so that we may retrieve result(s)/error(s). This is the foundation of how RAM stores/retrieves data and how the CPU executes a specific command and retrieves the result(s)/error(s). [Registers and RAM](https://www.youtube.com/watch?v=fpnE6UAfbtU&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo&index=7) [[Wiki](https://en.wikipedia.org/wiki/System_bus)]
@@ -88,5 +91,3 @@ _todo_
 
 ### Binary Code
 Binary code is a term that most people have heard but very few truly understand it or how and why a computer uses it to execute logic in order to perform specific tasks. It is, with the exception of quantum computers, the only language that electronic devices can understand. So anything to do with computers like data input/output, processing and even drawing on your screen all use binary code to tell the device what to do and when to do it.
-
-In order to control the flow of the electricity in an electronic circuit we send instructions to the hardware which opens or closed specific electric pathways in order to do a task and achieve a specific result. [Why Do Computers Use 1s and 0s?](https://www.youtube.com/watch?v=Xpk67YzOn5w)
