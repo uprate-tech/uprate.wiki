@@ -31,10 +31,10 @@ A computer system is built using electronic components so as a foundation we sho
 Programming at its core is simply the ability to control the flow of electricity to achieve a specific result, so it is very important to have a clear understanding of what electricity is and how it works. [What is electricity?](https://www.youtube.com/watch?v=ru032Mfsfig) [[Wiki](https://en.wikipedia.org/wiki/Electricity)]
 
 ### Circuits
-Next it is important to understand how the flow of electricity is contained. Such a contained/closed electric system is known as an electrical circuit. [Electrical Circuit](https://www.youtube.com/watch?v=k7aPL5cnYsM) [[Wiki](https://en.wikipedia.org/wiki/Electronic_circuit)]
+It is important to understand how the flow of electricity is contained, such a contained/closed electric system is known as an electrical circuit. [Electrical Circuit](https://www.youtube.com/watch?v=k7aPL5cnYsM) [[Wiki](https://en.wikipedia.org/wiki/Electronic_circuit)]
 
 ### Components
-Then to make this contained electricity actually do something useful we need components that can manipulate the flow of the electricity in the circuit in a reliable way. [A simple guide to electronic components](https://www.youtube.com/watch?v=6Maq5IyHSuc) [[Wiki](https://en.wikipedia.org/wiki/Electronic_component)]
+To force contained electricity to actually do something useful we need components that can manipulate the flow of the electricity through the circuit. [A simple guide to electronic components](https://www.youtube.com/watch?v=6Maq5IyHSuc) [[Wiki](https://en.wikipedia.org/wiki/Electronic_component)]
 
 ### Capacitor
 The capacitor is very commonly used in all types of electronic circuits, both for smoothing power interruptions as well as storing a data bit, in the form of an electric charge, for a short time. [Capacitors Explained](https://www.youtube.com/watch?v=X4EUwTwZ110) [[Wiki](https://en.wikipedia.org/wiki/Capacitor)]
@@ -43,7 +43,7 @@ The capacitor is very commonly used in all types of electronic circuits, both fo
 The most common component used in computer systems is the transistor, and the reason for this is it's ability to quickly turn on and off based on an input signal. [Transistors Explained](https://www.youtube.com/watch?v=J4oO7PT_nzQ) [[Wiki](https://en.wikipedia.org/wiki/Transistor)]
 
 ### Logic Gate (Basic)
-We can connect multiple transistors in specific ways to control the flow of electricity given signals onto appropriate transistor base pins. Connecting transistors in this way is known as a logic gate. [Making logic gates from transistors](https://www.youtube.com/watch?v=sTu3LwpF6XI) [[Wiki](https://en.wikipedia.org/wiki/AND_gate)]
+We can connect multiple transistors in specific ways to control the flow of electricity given signals onto the appropriate transistor base pins, connecting transistors in this way is known as a logic gate. There are many different types of logic gates, but for now, I just want you to focus on understanding the AND gate in particular. [Making logic gates from transistors](https://www.youtube.com/watch?v=sTu3LwpF6XI) [[Wiki](https://en.wikipedia.org/wiki/AND_gate)]
 
 ### System Bus
 We can connect multiple logic gates in specific ways to control the flow of electricity in and out of multiple circuits, which is more commonly known as a bus. In a computer system to most common type of bus is called the system bus which is a combination of a address bus, data bus and control bus which
