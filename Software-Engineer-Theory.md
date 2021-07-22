@@ -48,8 +48,11 @@ We can connect multiple transistors in specific ways to control the flow of elec
 ### System Bus
 We can connect multiple logic gates in specific ways to control the flow of electricity in and out of multiple circuits, which is more commonly known as a system bus. A system bus is made up three parts, namely the: address bus, data bus and control bus. The address bus selects the target circuit containing the required logic (divide). The data bus sets the values for the target circuit's logic (dividend number and divisor number). The control bus tells the target circuit to execute its logic (to divide the dividend number by the divisor number and return the result) and then signal back once the logic has been executed so that we may retrieve result(s)/error(s). This is the foundation of how RAM stores/retrieves data and how the CPU executes a specific command and retrieves the result(s)/error(s). [Registers and RAM](https://www.youtube.com/watch?v=fpnE6UAfbtU&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo&index=7) [[Wiki](https://en.wikipedia.org/wiki/System_bus)]
 
+## Hardware
 
+## Operating System
+An operating system (OS) is [system software](https://en.wikipedia.org/wiki/System_software) that manages computer hardware, software resources, and provides common services for [computer programs](https://en.wikipedia.org/wiki/Computer_program). It is responsible for handling the communication between hardware and software, as well as scheduling and managing the execution of [application software](https://en.wikipedia.org/wiki/Application_software) and [utility software](https://en.wikipedia.org/wiki/Utility_software).
 
-
+## Low-Level Programming
 
 In order to control the flow of the electricity in an electronic circuit we send instructions to the hardware which opens or closed specific electric pathways in order to do a task and achieve a specific result. [Why Do Computers Use 1s and 0s?](https://www.youtube.com/watch?v=Xpk67YzOn5w)
