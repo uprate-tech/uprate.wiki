@@ -2,7 +2,11 @@
 
 Welcome to the Uprate Technologies software engineer training course. This course is for software engineers of any experience level that would like a deeper understanding of how business, software, hardware and science work in tandem to produce valuable business solutions.
 
-The first and most important rule of truly understanding any subject matter is to [RTFM](https://en.wikipedia.org/wiki/RTFM). Yes, you will never truly understand the subject matter if you lack the discipline to read the manual. But if the subject matter does not make sense the first time you read it then ask a mentor or read up on related topics and then re-read the manual a second, third or even fourth time.
+### Understanding And Discipline
+The first and most important rule of truly understanding any subject matter is to [RTFM](https://en.wikipedia.org/wiki/RTFM). Yes, you will never truly understand the subject matter if you lack the discipline to read the manual. Also one must truly understand what one has just learnt to put it into practice, so if the subject matter does not make sense to you after the first time you read it. Then ask a mentor, watch a couple of videos and/or read up on related topics and then after that re-read the manual until you truly understand the subject matter even if you have to re-read it a couple of times.
+
+## Abstraction
+Also as a tip there is a basic concept, in engineering as a whole, that if you truly understand it will improve your rate of learning as well as your abilities to deliver not just complex programs but complex systems in any form. That concept is called abstraction and a very basic example of this concept is the english language. So simply put abstraction is the idea of simple system being built on top of each other to form a singular complex system, so in our example of the english language the alphabet, or letters, would be the first system. Letters on their own don't mean much but when we take these letters and group a bunch of them together and arrange them in a specific sequence then we start to form words. Now words being our second system would 
 
 ## Electronics
 
@@ -21,12 +25,11 @@ The capacitor is very commonly used in all types of electronic circuits, both fo
 ### Transistor
 The most common component used in computer systems is the transistor, and the reason for this is it's ability to quickly turn on and off based on an input signal. [Transistors Explained](https://www.youtube.com/watch?v=J4oO7PT_nzQ) [[Wiki](https://en.wikipedia.org/wiki/Transistor)]
 
-### Logic Gate
+### Logic Gate (Basic)
 We can connect multiple transistors in specific ways to control the flow of electricity given signals onto appropriate transistor base pins. Connecting transistors in this way is known as a logic gate. [Making logic gates from transistors](https://www.youtube.com/watch?v=sTu3LwpF6XI) [[Wiki](https://en.wikipedia.org/wiki/AND_gate)]
 
-
-
-We can connect multiple logic gates in specific ways to control the flow of electricity into and out of multiple circuits, which is known as a control bus. 
+### System Bus
+We can connect multiple logic gates in specific ways to control the flow of electricity in and out of multiple circuits, which is more commonly known as a bus. In a computer system to most common type of bus is called the system bus which is a combination of a address bus, data bus and control bus which
 
 
 
