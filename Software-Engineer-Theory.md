@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the Uprate Technologies software engineer training course. This course is for software engineers of any experience level that would like a deeper understanding of how business, software, hardware and science work in tandem to produce valuable business solutions.
+Welcome to the Uprate Technologies software engineer training course. This course is for software engineers of any experience level that would like a deeper understanding of how science, hardware, software and business work in tandem to produce valuable business solutions.
 
 ### Understanding And Discipline
 The first and most important rule of truly understanding any subject matter is to [RTFM](https://en.wikipedia.org/wiki/RTFM). Yes, you will never truly understand the subject matter if you lack the discipline to read the manual. Also one must truly understand what one has just learnt to put it into practice, so if the subject matter does not make sense to you after the first time you read it. Then ask a mentor, watch a couple of videos and/or read up on related topics and then after that re-read the manual until you truly understand the subject matter even if you have to re-read it a couple of times.
