@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the Uprate Technologies software engineer training course. This course is for software engineers of any experience level that would like a deeper understanding of how science, hardware, software and business work in tandem to produce valuable software solutions.
+Welcome to the Uprate Technologies software engineer theory course. This course is for software engineers of any experience level that would like a deeper understanding of how science, hardware, software and business work in tandem to produce valuable software solutions.
 
 _**Note**_:
 _This course will simply give you the minimum amount of knowledge needed to connect the dots all the way from electronics to enterprise applications. But since there is more to learn in programming than one could fit into one lifetime, we would still recommend expanding your personal knowledge on each of these topics once you have mastered this entire course. Try to learn at least one new programming related thing every single work day for the rest of your career, as this is the only way to stay relevant in the ever changing field of programming._
