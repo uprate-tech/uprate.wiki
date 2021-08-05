@@ -66,7 +66,7 @@ The Power-On Self Test routines are immediate performed after a computer or othe
 The BIOS(Basic Input and Output System) contains the software that boots the motherboard, check the installed devices and load the Operating System. After all the checks are done by the BIOS it then activates the Boot procedure. In other words BIOS is all things happening behind the scenes every time a computer or digital device is turned on. [BIOS Explained](https://www.youtube.com/watch?v=vsNW4sDj6j0&ab_channel=DellSupport) [[Wiki](https://en.wikipedia.org/wiki/BIOS)]
 
 ### Boot Sector Code
-The Boot Sector is the area on a data storage device(e.g., hard disk, floppy disk, optical disc, etc.) which contain the machine code, this is then loaded into the RAM and then executed by the computer's built-in firmware. The Boot Sector Code is find in the Boot Sector, and is usually in the first sector of a hard drive so that it can be read instantly. The Boot Sector Code contains all the information to booting up a computer or digital device. (What Is a Boot Sector?)[https://www.youtube.com/watch?v=Hlipw9Uq6S4] [[Wiki](https://en.wikipedia.org/wiki/Boot_sector)]
+The Boot Sector is the area on a data storage device(e.g., hard disk, floppy disk, optical disc, etc.) which contain the machine code, this is then loaded into the RAM and then executed by the computer's built-in firmware. The Boot Sector Code is find in the Boot Sector, and is usually in the first sector of a hard drive so that it can be read instantly. The Boot Sector Code contains all the information to booting up a computer or digital device. [What Is a Boot Sector?](https://www.youtube.com/watch?v=Hlipw9Uq6S4) [[Wiki](https://en.wikipedia.org/wiki/Boot_sector)]
 
 ### Kernel
 _todo_
