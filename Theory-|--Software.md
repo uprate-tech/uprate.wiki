@@ -72,7 +72,7 @@ The Boot Sector is the area on a data storage device(e.g., hard disk, floppy dis
 The Kernel is a computer program right at the heart of a computer's Operating System. The Kernel has complete control over everything in the system of a computer, it is the portion that's always resident in the memory. The Kernel is also one of the first programs that's loaded on startup. As for, it connects and controls the application software to the hardware of a computer. The Kernel is thus the central component of a computer system and is responsible for executing programs, another responsibility of the Kernel is deciding what running program should be allocated to the processors. [What is a kernel](https://www.youtube.com/watch?v=mycVSMyShk8&t=209s&ab_channel=AndroidAuthority) [[Wiki](https://en.wikipedia.org/wiki/Kernel_(operating_system))]
 
 ### Drivers
-_todo_
+Drivers are software that allows a computer to communicate with the hardware or devices. Drivers provide a software interface to hardware devices, this enables the Operating System and other computer programs to access hardware functions. The main purpose of a driver is to act as a translator between hardware devices and the applications or Operating System that uses it. [What is a Software Driver](https://www.youtube.com/watch?v=t-aRlwLI-b0&ab_channel=Techquickie) [[Wiki](https://en.wikipedia.org/wiki/Device_driver)]
 
 ### Machine Code
 _todo_
