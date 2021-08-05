@@ -60,7 +60,7 @@ We can connect multiple logic gates in specific ways to control the flow of elec
 An [operating system](https://en.wikipedia.org/wiki/Operating_system) (OS) is [system software](https://en.wikipedia.org/wiki/System_software) that manages computer hardware, software resources, and provides common services for [computer programs](https://en.wikipedia.org/wiki/Computer_program). It is responsible for handling the communication between hardware and software, as well as scheduling and managing the execution of [application software](https://en.wikipedia.org/wiki/Application_software) and [utility software](https://en.wikipedia.org/wiki/Utility_software).
 
 ### Power-On Self Test
-The Power-On Self Test routines are immediate performed after a computer or other digital device is powered on. This process is performed by firmware/software. The Power-On Self Test(POST) have important duties to perform before passing control over to the Basic Input and Output System(BIOS).[Wiki](https://en.wikipedia.org/wiki/Power-on_self-test)
+The Power-On Self Test routines are immediate performed after a computer or other digital device is powered on. This process is performed by firmware/software. The Power-On Self Test(POST) have important duties to perform before passing control over to the Basic Input and Output System(BIOS).[POST and Boot Process](https://www.youtube.com/watch?v=PSnGuvylWBI&ab_channel=ARTDETAILS) [[Wiki](https://en.wikipedia.org/wiki/Power-on_self-test)]
 
 ### BIOS
 _todo_
