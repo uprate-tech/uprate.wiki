@@ -63,7 +63,7 @@ An [operating system](https://en.wikipedia.org/wiki/Operating_system) (OS) is [s
 The Power-On Self Test routines are immediate performed after a computer or other digital device is powered on. This process is performed by firmware/software, this then has important duties to perform, hardware to test and checking for problems related to the hardware. If any problem or error occur during the powering on procedure the Power-On Self Test(POST) has a unique beeping pattern, this then can point out the error involved. After a successful check by the Power-On Self Test it hands control over to the Basic Input and Output System(BIOS) and takes over. [POST and Boot Process](https://www.youtube.com/watch?v=PSnGuvylWBI&ab_channel=ARTDETAILS) [[Wiki](https://en.wikipedia.org/wiki/Power-on_self-test)]
 
 ### BIOS
-_todo_
+The BIOS(Basic Input and Output System) contains the software to boot the motherboard, check the installed devices and load the Operating System. After all the checks are done by the BIOS it then activates the Boot procedure. In other words BIOS is all things happening behind the scenes every time a computer or digital device is turned on. [BIOS Explained](https://www.youtube.com/watch?v=vsNW4sDj6j0&ab_channel=DellSupport) [[Wiki](https://en.wikipedia.org/wiki/BIOS)]
 
 ### Boot Sector Code
 _todo_
