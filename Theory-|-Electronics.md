@@ -11,6 +11,9 @@ It is important to understand how the flow of electricity is contained, such a c
 ## Components
 To force contained electricity to actually do something useful we need components that can manipulate the flow of the electricity through the circuit. [A simple guide to electronic components](https://www.youtube.com/watch?v=6Maq5IyHSuc) [[Wiki](https://en.wikipedia.org/wiki/Electronic_component)]
 
+## Resistor
+_todo_
+
 ## Capacitor
 The capacitor is very commonly used in all types of electronic circuits, both for smoothing power interruptions as well as storing a data bit, in the form of an electric charge, for a short time. [Capacitors Explained](https://www.youtube.com/watch?v=X4EUwTwZ110) [[Wiki](https://en.wikipedia.org/wiki/Capacitor)]
 
