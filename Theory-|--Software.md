@@ -403,6 +403,13 @@ _todo: https://www.youtube.com/watch?v=502ILHjX9EE_
 ### The Internet
 ### Domains
 ### Domain Name Servers (DNS)
+### Uniform Resource Locator (URL)
+### Hypertext Transfer Protocol (HTTP)
+### World Wide Web (WWW)
+#### Hypertext Markup Language (HTML)
+#### Cascading Style Sheets (CSS)
+#### Javascript
+#### Web Assembly
 
 # High-Level
 
@@ -419,8 +426,11 @@ _todo: https://www.youtube.com/watch?v=OmJ-4B-mS-Y_
 ### Command Query Responsibility Segregation (CQRS)
 ### Service Oriented Architecture (SOA)
 ### Monolith
+### Modules
 ### Microservices
-### Modular
+### Model-View-Controller (MVC)
+### Model-View-ViewModel (MVVM)
+### Representational State Transfer (REST)
 
 ## Management
 
@@ -439,6 +449,12 @@ _todo: https://www.youtube.com/watch?v=OmJ-4B-mS-Y_
 ### Bus Factor
 ### Dilbert Principle
 ### Ballmer Peak
+
+## Security
+
+### Cross Site Request Forgery (CSRF)
+### Cross Site Scripting (XSS)
+### Cross-Origin Resource Sharing 
 
 # Completion
 You should now know around 20% of software theory that you will use 80% of the time, so do continue to learn and grow your knowledge base in both theory and practice. You should have seen by now that your theory knowledge does eventually start contributing towards improving your practical implementations. In the same way that a rocket scientist uses math and simulations to validate concepts before actually spending millions of dollars to build and launch a rocket, we in software also have techniques that we use to maximise the value of our processes to avoid wasting time and money: viability studies, the sprint, KISS, YAGNI, 80/20 rule, agile/scrum, etc.
