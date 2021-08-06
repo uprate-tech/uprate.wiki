@@ -28,22 +28,9 @@ Sarcasm is the next level of abstraction whereby we answer a question with a sta
 ### Result
 So as you can see each step when starting from the foundation and working forward (letters, words, sentences, sarcasm) is pretty simple on its own. But now try to work backwards and see how much more complex the subject matter becomes. This is the nature of any abstract concept, it is always best to break the complex subject matter down into smaller, easier to digest, components. Granted this is not always pragmatic in practice I would highly recommend it whenever pragmatically possible.
 
-## Mathematics: Numeracy and Arithmetic
-
-### [Numeracy](https://www.youtube.com/watch?v=zTlR9amvk1U)
-
-* [Place Value (Base-10)](https://youtu.be/T5Qf0qSSJFI)
-* [Decimal Place Value](https://youtu.be/KG6ILNOiMgM)
-* [Rounding](https://youtu.be/fd-E18EqSVk)
-
-### [Arithmetic](https://youtu.be/IwW0GJWKH98)
-
-* [Addition](https://www.youtube.com/watch?v=mAvuom42NyY)
-* [Subtraction](https://www.youtube.com/watch?v=Y6M89-6106I)
-* [Multiplication](https://www.youtube.com/watch?v=FJ5qLWP3Fqo)
-* [Division](https://www.youtube.com/watch?v=KGMf314LUc0)
-* [Order Of Operations](https://www.youtube.com/watch?v=dAgfnK528RA)
-* [Decimal Arithmetic](https://youtu.be/kwh4SD1ToFc)
+## [Mathematics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics): [Fundamentals](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#fundamentals)
+- [Numeracy](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#numeracy)
+- [Arithmetic](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#arithmetic)
 
 ## Electronics
 
@@ -156,6 +143,10 @@ Drivers are software that allows a computer to communicate with the hardware or 
   * Common Denominator
     * [Easiest Common Denominator (ECD)](https://youtu.be/N-Y0Kvcnw8g)
     * [Least Common Denominator (LCD)](https://youtu.be/pZEmFSP3Z0I)
+  * [Division](https://youtu.be/4lkq3DgvmJo)
+* [Mixed Numbers](https://youtu.be/qk2oP6FZ6HA)
+  * [Addition](https://youtu.be/pynfj2bYRms)
+  * [Subtraction]()
 * Simplification
   * [Factoring](https://youtu.be/0NvLtTwnUHs)
   * [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
