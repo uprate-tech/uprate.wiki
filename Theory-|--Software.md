@@ -152,11 +152,14 @@ Drivers are software that allows a computer to communicate with the hardware or 
   * [Comparing Fractions](https://youtu.be/KNdUJQ_qd4U)
 * Fraction Arithmetic
   * [Multiplication](https://youtu.be/qmfXyR7Z6Lk)
-  * [Simplifying Fractions](https://youtu.be/AtBUQH8Tkqc)
   * [Addition and Subtraction](https://youtu.be/5juto2ze8Lg)
-  * 
+  * Common Denominator
+    * [Easiest Common Denominator (ECD)](https://youtu.be/N-Y0Kvcnw8g)
+    * [Least Common Denominator (LCD)](https://youtu.be/pZEmFSP3Z0I)
 * Simplification
   * [Factoring](https://youtu.be/0NvLtTwnUHs)
+  * [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
+  * [Simplifying Fractions](https://youtu.be/AtBUQH8Tkqc)
   * [Conventions](https://youtu.be/2mejAHKMBiM)
   * [Scientific Notation](https://youtu.be/bXkewQ7WEdI)
 
@@ -313,7 +316,6 @@ _todo: _
 ## Mathematics: Algebra, Geometry and Trigonometry
 
 * [Distributive Property](https://www.youtube.com/watch?v=VZ0jG3W53nE)
-* [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
 * [Number Patterns](https://youtu.be/vV7C7bXm4VI)
 
 ### Algebra
