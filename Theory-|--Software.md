@@ -73,7 +73,11 @@ In order to control the flow of the electricity in an electronic circuit we send
 ### System Bus
 We can connect multiple logic gates in specific ways to control the flow of electricity in and out of multiple circuits, which is more commonly known as a system bus. A system bus is made up three parts, namely the: address bus, data bus and control bus. The address bus selects the target circuit containing the required logic (divide). The data bus sets the values for the target circuit's logic (dividend number and divisor number). The control bus tells the target circuit to execute its logic (to divide the dividend number by the divisor number and return the result) and then signal back once the logic has been executed so that we may retrieve the result/error. This is the foundation of how RAM stores/retrieves data and how the CPU executes a specific command and retrieves the result/error. [Registers and RAM](https://www.youtube.com/watch?v=fpnE6UAfbtU&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo&index=7) [[Wiki](https://en.wikipedia.org/wiki/System_bus)]
 
+### Machine Code (Intro)
+_todo: how the circuits execute programming logic | https://youtu.be/FZGugFqdr60_
+
 ## Hardware
+_todo: https://www.youtube.com/watch?v=p3q5zWCw8J4_
 
 ### Keyboard
 _todo_
@@ -105,17 +109,29 @@ _todo_
 ## Operating System
 An [operating system](https://en.wikipedia.org/wiki/Operating_system) (OS) is [system software](https://en.wikipedia.org/wiki/System_software) that manages computer hardware, software resources, and provides common services for [computer programs](https://en.wikipedia.org/wiki/Computer_program). It is responsible for handling the communication between hardware and software, as well as scheduling and managing the execution of [application software](https://en.wikipedia.org/wiki/Application_software) and [utility software](https://en.wikipedia.org/wiki/Utility_software).
 
-### Power-On Self Test
-The Power-On Self Test routines are immediate performed after a computer or other digital device is powered on. This process is performed by firmware/software, this then has important duties to perform, hardware to test and checking for problems related to the hardware. If any problem or error occur during the powering on procedure the Power-On Self Test(POST) has a unique beeping pattern, this then can point out the error involved. After a successful check by the Power-On Self Test it hands control over to the Basic Input and Output System(BIOS) and takes over. [POST and Boot Process](https://www.youtube.com/watch?v=PSnGuvylWBI&ab_channel=ARTDETAILS) [[Wiki](https://en.wikipedia.org/wiki/Power-on_self-test)]
+### Basic Input/Output System (BIOS)
+The BIOS is an interface that may be used to configure a bunch of hardware parameters of the machine itself.
+Including the sequence of disks/drives that the machine will scan for an operating system boot sector loader immediately after its power up sequence (Power-On Self Test).
+[BIOS Explained](https://www.youtube.com/watch?v=vsNW4sDj6j0&ab_channel=DellSupport)
+[[Wiki](https://en.wikipedia.org/wiki/BIOS)]
 
-### BIOS
-The BIOS(Basic Input and Output System) contains the software that boots the motherboard, check the installed devices and load the Operating System. After all the checks are done by the BIOS it then activates the Boot procedure. In other words BIOS is all things happening behind the scenes every time a computer or digital device is turned on. [BIOS Explained](https://www.youtube.com/watch?v=vsNW4sDj6j0&ab_channel=DellSupport) [[Wiki](https://en.wikipedia.org/wiki/BIOS)]
+### Power-On Self Test (POST)
+The moment electricity enters the motherboard, a.k.a power on, the very first thing that runs is the POST [firmware](https://en.wikipedia.org/wiki/Firmware), located inside of the BIOS chip.
+It tests the minimal key hardware required to boot the system up: keyboard, mouse, monitor, graphics card, RAM and CPU.
+If any error is found, it will trigger a unique beeping pattern to indicate the type of error.
+If no errors are found, then the BIOS will start checking the configured disks/drives for a boot sector in order to start the operating system boot sequence.
+[POST and Boot Process](https://www.youtube.com/watch?v=PSnGuvylWBI&ab_channel=ARTDETAILS)
+[[Wiki](https://en.wikipedia.org/wiki/Power-on_self-test)]
 
-### Boot Sector Code
-The Boot Sector is the area on a data storage device(e.g., hard disk, floppy disk, optical disc, etc.) which contain the machine code, this is then loaded into the RAM and then executed by the computer's built-in firmware. The Boot Sector Code is find in the Boot Sector, and is usually in the first sector of a hard drive so that it can be read instantly. The Boot Sector Code contains all the information to booting up a computer or digital device. [Boot Sector Games](https://www.youtube.com/watch?v=1UzTf0Qo37A) [[Wiki](https://en.wikipedia.org/wiki/Boot_sector)]
+### Boot Sector
+Is the first 4096 bytes, or 512 bytes for legacy systems, on a hard/floppy/optical/flash/rom disk which contains the machine code that will be used to execute the operating system's boot sequence.
+If the boot sector contains the [magic number](https://en.wikipedia.org/wiki/Magic_number_(programming)) 0xAA55 in the last two bytes of the sector then the BIOS will try to execute it.
+The boot sector loader, which is normally the program that resides in the boot sector, will load and transfer execution to the Operating System's Kernel.
+[Boot Sector Games](https://www.youtube.com/watch?v=1UzTf0Qo37A)
+[[Wiki](https://en.wikipedia.org/wiki/Boot_sector)]
 
 ### Kernel
-The Kernel is a computer program right at the heart of a computer's Operating System. The Kernel has complete control over everything in the system of a computer, it is the portion that's always resident in the memory. The Kernel is also one of the first programs that's loaded on startup. As for, it connects and controls the application software to the hardware of a computer. The Kernel is thus the central component of a computer system and is responsible for executing programs, another responsibility of the Kernel is deciding what running program should be allocated to the processors. [What is a kernel](https://www.youtube.com/watch?v=mycVSMyShk8&t=209s&ab_channel=AndroidAuthority) [[Wiki](https://en.wikipedia.org/wiki/Kernel_(operating_system))]
+Is a program, in raw machine code, right at the heart of a computer's Operating System. The Kernel has complete control over everything in the system of a computer, it is the portion that's always resident in the memory. The Kernel is also one of the first programs that's loaded on startup. As for, it connects and controls the application software to the hardware of a computer. The Kernel is thus the central component of a computer system and is responsible for executing programs, another responsibility of the Kernel is deciding what running program should be allocated to the processors. [What is a kernel](https://www.youtube.com/watch?v=mycVSMyShk8&t=209s&ab_channel=AndroidAuthority) [[Wiki](https://en.wikipedia.org/wiki/Kernel_(operating_system))]
 
 ### Drivers
 Drivers are software that allows a computer to communicate with the hardware or devices. Drivers provide a software interface to hardware devices, this enables the Operating System and other computer programs to access hardware functions. The main purpose of a driver is to act as a translator between hardware devices and the applications or Operating System that uses it. [What is a Software Driver](https://www.youtube.com/watch?v=t-aRlwLI-b0&ab_channel=Techquickie) [[Wiki](https://en.wikipedia.org/wiki/Device_driver)]
@@ -401,7 +417,6 @@ _todo: https://www.youtube.com/watch?v=502ILHjX9EE_
 ## Database
 ### Structures
 ### Queries
-### Indexes
 
 ## Network
 ### The Internet
@@ -427,7 +442,6 @@ _todo: https://www.youtube.com/watch?v=OmJ-4B-mS-Y_
 
 ## Architecture
 
-### Command Query Responsibility Segregation (CQRS)
 ### Service Oriented Architecture (SOA)
 ### Monolith
 ### Modules
@@ -455,11 +469,23 @@ _todo: https://www.youtube.com/watch?v=OmJ-4B-mS-Y_
 ### Ballmer Peak
 
 ## Database
+### Indexes
+_todo: efficiency | will have positive effect on total system load is easy to implement_
+
 ### Clusters
-_todo: resiliance_
+_todo: resilience | will have negative effect on total system load_
 
 ### Sharding
-_todo: performance_
+_todo: load balancing | will have positive effect on total system load is reasonably complex to implement_
+
+### Command Query Responsibility Segregation (CQRS)
+_todo: efficiency + load balancing | will have positive effect on total system load but is very complex to implement_
+
+## Network
+### Bandwidth
+_todo: physical/OS limitations_
+### Firewall
+### Proxy
 
 ## Security
 
@@ -494,7 +520,10 @@ You should now know around 20% of software theory that you will use 80% of the t
 ## Topics
 - Compression
 
-## Extra Videos
+## Playlists
+- https://www.youtube.com/watch?v=tpIctyqH29Q&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo&index=2
+
+## Videos
 - https://www.youtube.com/watch?v=qmfXyR7Z6Lk
 - https://www.youtube.com/watch?v=6avJHaC3C2U
 - https://www.youtube.com/watch?v=zIYkol851dU
