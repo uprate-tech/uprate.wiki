@@ -269,6 +269,30 @@ _todo_
 ### Time Series Database
 _todo_
 
+## Network
+_todo: https://www.youtube.com/watch?v=3QhU9jd03a0_
+
+### IP Address
+_todo: _
+
+### Packets
+_todo: _
+
+### Protocols
+
+#### TCP
+_todo: _
+
+#### UDP
+_todo: _
+
+### Routers
+_todo: _
+
+### Typology
+
+#### 
+
 # Mid-Level
 
 ## Mathematics: Algebra, Geometry and Trigonometry
