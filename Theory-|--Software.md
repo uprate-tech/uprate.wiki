@@ -132,10 +132,10 @@ _todo: https://www.youtube.com/watch?v=FJ5qLWP3Fqo_
 _todo: https://www.youtube.com/watch?v=KGMf314LUc0_
 
 ### Exponents
-_todo: _
+_todo: https://youtu.be/-zUmvpkhvW8_
 
 ### Roots
-_todo: _
+_todo: https://youtu.be/B4zejSI8zho_
 
 ## Programming
 
