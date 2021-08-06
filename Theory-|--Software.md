@@ -103,7 +103,7 @@ Drivers are software that allows a computer to communicate with the hardware or 
 
 # Low-Level
 
-## Arithmetic
+## Mathematics: Arithmetic
 _todo: https://www.youtube.com/watch?v=IwW0GJWKH98_
 
 ### Base-10
@@ -120,6 +120,9 @@ _todo: https://www.youtube.com/watch?v=FJ5qLWP3Fqo_
 
 ### Divide
 _todo: https://www.youtube.com/watch?v=KGMf314LUc0_
+
+### Exponents
+_todo: _
 
 ## Programming
 
@@ -226,6 +229,12 @@ _todo_
 
 ### Time Series Database
 _todo_
+
+# Mid-Level
+
+## Mathematics
+### Order Of Operations
+### Algebra
 
 # High-Level
 
