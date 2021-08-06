@@ -129,6 +129,12 @@ Drivers are software that allows a computer to communicate with the hardware or 
 * [Fractions](https://youtu.be/CA9XLJpQp3c)
   * [Equivalency](https://youtu.be/qDc_-GTipBk)
   * [Fractions Are Division]()
+  * [Types Of Fractions](https://youtu.be/17IgK9b6P2M)
+  * [Fractions and Decimals](https://youtu.be/Mst8iZjIpFE)
+  * [Converting Base-10 Fraction](https://youtu.be/_jcW-ZgpRbM)
+  * [Converting Any Fraction](https://youtu.be/Tceuvg9vjyc)
+  * [Comparing Fractions](https://youtu.be/KNdUJQ_qd4U)
+* Fraction Arithmetic
   * [Multiplication](https://youtu.be/qmfXyR7Z6Lk)
 
 #### Addition and Subtraction
