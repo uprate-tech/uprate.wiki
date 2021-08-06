@@ -43,27 +43,6 @@ So as you can see each step when starting from the foundation and working forwar
 * [Multiplication](https://www.youtube.com/watch?v=FJ5qLWP3Fqo)
 * [Division](https://www.youtube.com/watch?v=KGMf314LUc0)
 
-#### Order Of Operations
-_todo: https://www.youtube.com/watch?v=dAgfnK528RA_
-
-#### Distributive Property
-_todo: https://www.youtube.com/watch?v=VZ0jG3W53nE_
-
-#### Factoring
-_todo: https://youtu.be/0NvLtTwnUHs_
-
-#### Prime Factorization
-_todo: https://youtu.be/XGbOiYhHY2c_
-
-#### Number Patterns
-_todo: https://youtu.be/vV7C7bXm4VI_
-
-#### Scientific Notation
-_todo: https://youtu.be/bXkewQ7WEdI_
-
-#### Conventions
-_todo: https://youtu.be/2mejAHKMBiM_
-
 ## Electronics
 
 A computer system is built using electronic components so as a foundation we should completely understand how electronic components function in order to understand how software truly works. Once we have this foundation knowledge more complex topics like physical limits on network bandwidth, RAM size, Disk size and structure, etc will make more sense. And you will even find that questions from topics further down the chain can be answered by yourself using this foundation level knowledge. It is truly an empowering feeling once you reach this level of understanding. It is no longer about asking a mentor, senior or refering to stackoverflow but instead, more a question of how much time and effort you are will to spend in order to tumble through the rabbit hole yourself.
@@ -141,10 +120,18 @@ Drivers are software that allows a computer to communicate with the hardware or 
 
 # Low-Level
 
-## Mathematics: Exponents, Roots and Fractions
+## Mathematics: Arithmetic, Exponents, Roots and Fractions
 
-* sdfsdf
-  * sdfdsf
+### Arithmetic
+
+* [Order Of Operations](https://www.youtube.com/watch?v=dAgfnK528RA)
+* [Distributive Property](https://www.youtube.com/watch?v=VZ0jG3W53nE)
+* [Factoring](https://youtu.be/0NvLtTwnUHs)
+* [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
+* [Number Patterns](https://youtu.be/vV7C7bXm4VI)
+* [Scientific Notation](https://youtu.be/bXkewQ7WEdI)
+* [Conventions](https://youtu.be/2mejAHKMBiM)
+
 ### Exponents
 _todo: https://youtu.be/-zUmvpkhvW8_
 
