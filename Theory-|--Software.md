@@ -125,10 +125,7 @@ Drivers are software that allows a computer to communicate with the hardware or 
 
 ### Arithmetic
 
-* [Distributive Property](https://www.youtube.com/watch?v=VZ0jG3W53nE)
 * [Factoring](https://youtu.be/0NvLtTwnUHs)
-* [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
-* [Number Patterns](https://youtu.be/vV7C7bXm4VI)
 * [Scientific Notation](https://youtu.be/bXkewQ7WEdI)
 * [Conventions](https://youtu.be/2mejAHKMBiM)
 
@@ -288,6 +285,10 @@ _todo: _
 # Mid-Level
 
 ## Mathematics: Algebra, Geometry and Trigonometry
+
+* [Distributive Property](https://www.youtube.com/watch?v=VZ0jG3W53nE)
+* [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
+* [Number Patterns](https://youtu.be/vV7C7bXm4VI)
 
 #### Logarithm
 _todo: _
