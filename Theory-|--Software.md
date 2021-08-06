@@ -309,6 +309,26 @@ _todo: https://youtu.be/NybHckSEQBI_
 
 ## Programming: Paradigms, Methodologies
 
+## Paradigms
+_todo: https://en.wikipedia.org/wiki/Programming_paradigm_
+
+### Procedural
+_todo: https://en.wikipedia.org/wiki/Procedural_programming_
+
+### Object Oriented
+_todo: https://en.wikipedia.org/wiki/Object-oriented_programming_
+
+### Functional
+_todo: https://en.wikipedia.org/wiki/Functional_programming_
+
+### Logic
+_todo: https://en.wikipedia.org/wiki/Logic_programming_
+
+### Mathematical
+_todo: https://en.wikipedia.org/wiki/Mathematical_optimization_
+
+### Reactive
+_todo: https://en.wikipedia.org/wiki/Reactive_programming_
 
 # High-Level
 
