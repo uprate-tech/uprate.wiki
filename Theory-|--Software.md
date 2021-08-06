@@ -450,6 +450,16 @@ _todo: https://www.youtube.com/watch?v=OmJ-4B-mS-Y_
 ### Dilbert Principle
 ### Ballmer Peak
 
+## Database
+### Clusters
+_todo: resiliance_
+
+### Sharding
+_todo: performance_
+
+### Indexes
+_todo: 
+
 ## Security
 
 ### Open Web Application Security Project (OWASP)
@@ -477,6 +487,11 @@ _todo: remember headers/parameter not encrypt_
 
 # Completion
 You should now know around 20% of software theory that you will use 80% of the time, so do continue to learn and grow your knowledge base in both theory and practice. You should have seen by now that your theory knowledge does eventually start contributing towards improving your practical implementations. In the same way that a rocket scientist uses math and simulations to validate concepts before actually spending millions of dollars to build and launch a rocket, we in software also have techniques that we use to maximise the value of our processes to avoid wasting time and money: viability studies, the sprint, KISS, YAGNI, 80/20 rule, agile/scrum, etc.
+
+# Extras
+
+## Topics
+- Compression
 
 # Extra Videos
 - https://www.youtube.com/watch?v=qmfXyR7Z6Lk
