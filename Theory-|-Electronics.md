@@ -17,14 +17,14 @@ The capacitor is very commonly used in all types of electronic circuits, both fo
 ## Transistor
 The most common component used in computer systems is the transistor, and the reason for this is it's ability to quickly turn on and off based on an input signal. [Transistors Explained](https://www.youtube.com/watch?v=J4oO7PT_nzQ) [[Wiki](https://en.wikipedia.org/wiki/Transistor)]
 
-## Logic Gate (Intro)
+## Logic Gate
 We can connect multiple transistors in specific ways to control the flow of electricity given signals onto the appropriate transistor base pins, connecting transistors in this way is known as a logic gate. There are many different types of logic gates, but for now, I just want you to focus on understanding the AND gate in particular. [Making logic gates from transistors](https://www.youtube.com/watch?v=sTu3LwpF6XI) [[Wiki](https://en.wikipedia.org/wiki/AND_gate)]
 
-## Binary Code (Intro)
+## Binary Code
 In order to control the flow of the electricity in an electronic circuit we send instructions to the hardware which opens or closed specific electric pathways, using transistors, in order to do a task or even to represent a specific number in a sequence that the computer can understand. This is why binary code is often referred to as machine code/language since it is what all electronic devices us and understand, with the exception of quantum computers. [Why Do Computers Use 1s and 0s?](https://www.youtube.com/watch?v=Xpk67YzOn5w) [[Wiki](https://en.wikipedia.org/wiki/Binary_code)]
 
 ## System Bus
 We can connect multiple logic gates in specific ways to control the flow of electricity in and out of multiple circuits, which is more commonly known as a system bus. A system bus is made up three parts, namely the: address bus, data bus and control bus. The address bus selects the target circuit containing the required logic (divide). The data bus sets the values for the target circuit's logic (dividend number and divisor number). The control bus tells the target circuit to execute its logic (to divide the dividend number by the divisor number and return the result) and then signal back once the logic has been executed so that we may retrieve the result/error. This is the foundation of how RAM stores/retrieves data and how the CPU executes a specific command and retrieves the result/error. [Registers and RAM](https://www.youtube.com/watch?v=fpnE6UAfbtU&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo&index=7) [[Wiki](https://en.wikipedia.org/wiki/System_bus)]
 
-## Machine Code (Intro)
+## Machine Code
 _todo: how the circuits execute programming logic | https://youtu.be/FZGugFqdr60_
