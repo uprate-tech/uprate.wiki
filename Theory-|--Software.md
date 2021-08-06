@@ -94,3 +94,4 @@ Binary code is a term that most people have heard but very few truly understand 
 
 # Extras
 - https://www.youtube.com/watch?v=6avJHaC3C2U
+- https://www.youtube.com/watch?v=zIYkol851dU
