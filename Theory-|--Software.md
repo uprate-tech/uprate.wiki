@@ -125,34 +125,13 @@ Drivers are software that allows a computer to communicate with the hardware or 
 
 # Low-Level
 
-## Mathematics: Exponents, Roots, Fractions and Simplification
+## [Mathematics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics): [Basics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#basics)
 
-* [Exponents](https://youtu.be/-zUmvpkhvW8)
-* [Roots](https://youtu.be/B4zejSI8zho)
-* [Fractions](https://youtu.be/CA9XLJpQp3c)
-  * [Equivalency](https://youtu.be/qDc_-GTipBk)
-  * [Fractions Are Division]()
-  * [Types Of Fractions](https://youtu.be/17IgK9b6P2M)
-  * [Fractions and Decimals](https://youtu.be/Mst8iZjIpFE)
-  * [Converting Base-10 Fraction](https://youtu.be/_jcW-ZgpRbM)
-  * [Converting Any Fraction](https://youtu.be/Tceuvg9vjyc)
-  * [Comparing Fractions](https://youtu.be/KNdUJQ_qd4U)
-* Fraction Arithmetic
-  * [Multiplication](https://youtu.be/qmfXyR7Z6Lk)
-  * [Addition and Subtraction](https://youtu.be/5juto2ze8Lg)
-  * Common Denominator
-    * [Easiest Common Denominator (ECD)](https://youtu.be/N-Y0Kvcnw8g)
-    * [Least Common Denominator (LCD)](https://youtu.be/pZEmFSP3Z0I)
-  * [Division](https://youtu.be/4lkq3DgvmJo)
-* [Mixed Numbers](https://youtu.be/qk2oP6FZ6HA)
-  * [Addition](https://youtu.be/pynfj2bYRms)
-  * [Subtraction]()
-* Simplification
-  * [Factoring](https://youtu.be/0NvLtTwnUHs)
-  * [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
-  * [Simplifying Fractions](https://youtu.be/AtBUQH8Tkqc)
-  * [Conventions](https://youtu.be/2mejAHKMBiM)
-  * [Scientific Notation](https://youtu.be/bXkewQ7WEdI)
+* [Exponents](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#exponents)
+* [Roots](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#roots)
+* [Fractions](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#fractions)
+* [Mixed Numbers](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#mixed-numbers)
+* [Simplification](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#simplification)
 
 ### Statistics
 _todo: _
