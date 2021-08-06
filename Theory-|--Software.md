@@ -348,7 +348,9 @@ _todo: https://www.youtube.com/watch?v=aW2m-BtCJyE_
 ### Extreme Programming (XP)
 _todo: https://www.youtube.com/watch?v=kFM2Vcu-BRo_
 ### Defensive Programming
+_todo: _
 ### Feature-Driven Development (FDD)
+_todo: https://www.youtube.com/watch?v=U_Y4AU-sbL0_
 
 ### Rapid Application Development (RAD)
 
