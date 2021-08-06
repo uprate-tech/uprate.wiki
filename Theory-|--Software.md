@@ -56,6 +56,42 @@ We can connect multiple logic gates in specific ways to control the flow of elec
 
 ## Hardware
 
+### Keyboard
+
+_todo_
+
+### Mouse
+
+_todo_
+
+### Screen
+
+_todo_
+
+### Disk
+
+_todo_
+
+### Motherboard
+
+_todo_
+
+### Random Access Memory (RAM)(
+
+_todo_
+
+### Central Processing Unit (CPU)
+
+_todo_
+
+### Floating-point Unit (FPU)
+
+_todo_
+
+### Graphics Processing Unit (GPU)
+
+_todo_
+
 ## Operating System
 An [operating system](https://en.wikipedia.org/wiki/Operating_system) (OS) is [system software](https://en.wikipedia.org/wiki/System_software) that manages computer hardware, software resources, and provides common services for [computer programs](https://en.wikipedia.org/wiki/Computer_program). It is responsible for handling the communication between hardware and software, as well as scheduling and managing the execution of [application software](https://en.wikipedia.org/wiki/Application_software) and [utility software](https://en.wikipedia.org/wiki/Utility_software).
 
