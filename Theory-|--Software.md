@@ -103,25 +103,38 @@ Drivers are software that allows a computer to communicate with the hardware or 
 
 # Low-Level
 
-## Mathematics: Arithmetic
-_todo: https://www.youtube.com/watch?v=IwW0GJWKH98_
+## Mathematics: Numeracy, Arithmetic, Exponents and Square Roots
 
-### Base-10
-_todo: https://www.youtube.com/watch?v=fshyCNqHIbw_
+### Numeracy
 
-### Addition
+#### Place Value (Base-10)
+_todo: https://youtu.be/T5Qf0qSSJFI_
+
+#### Decimal Place Value
+_todo: https://youtu.be/KG6ILNOiMgM_
+
+#### Rounding
+_todo: https://youtu.be/fd-E18EqSVk_
+
+### Arithmetic
+_todo: https://youtu.be/IwW0GJWKH98_
+
+#### Addition
 _todo: https://www.youtube.com/watch?v=mAvuom42NyY_
 
-### Subtraction
+#### Subtraction
 _todo: https://www.youtube.com/watch?v=Y6M89-6106I_
 
-### Multiply
+#### Multiply
 _todo: https://www.youtube.com/watch?v=FJ5qLWP3Fqo_
 
-### Divide
+#### Divide
 _todo: https://www.youtube.com/watch?v=KGMf314LUc0_
 
 ### Exponents
+_todo: _
+
+### Square Roots
 _todo: _
 
 ## Programming
@@ -234,11 +247,22 @@ _todo_
 
 ## Mathematics: Algebra, Geometry and Trigonometry
 
-### Order Of Operations
+### Prerequisites
+
+#### Order Of Operations
 _todo: https://www.youtube.com/watch?v=dAgfnK528RA_
 
-### Distributive Property
+#### Distributive Property
 _todo: https://www.youtube.com/watch?v=VZ0jG3W53nE_
+
+#### Factoring
+_todo: https://youtu.be/0NvLtTwnUHs_
+
+#### Prime Factorization
+_todo: https://youtu.be/XGbOiYhHY2c_
+
+#### Number Patterns
+_todo: https://youtu.be/vV7C7bXm4VI_
 
 ### Algebra
 _todo: _
