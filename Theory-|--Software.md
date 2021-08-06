@@ -43,6 +43,7 @@ So as you can see each step when starting from the foundation and working forwar
 * [Multiplication](https://www.youtube.com/watch?v=FJ5qLWP3Fqo)
 * [Division](https://www.youtube.com/watch?v=KGMf314LUc0)
 * [Order Of Operations](https://www.youtube.com/watch?v=dAgfnK528RA)
+* [Decimal Arithmetic](https://youtu.be/kwh4SD1ToFc)
 
 ## Electronics
 
@@ -121,34 +122,22 @@ Drivers are software that allows a computer to communicate with the hardware or 
 
 # Low-Level
 
-## Mathematics: Arithmetic, Exponents, Roots and Fractions
+## Mathematics: Exponents, Roots, Fractions and Simplification
 
-### Arithmetic
-
-* [Factoring](https://youtu.be/0NvLtTwnUHs)
-* [Scientific Notation](https://youtu.be/bXkewQ7WEdI)
-* [Conventions](https://youtu.be/2mejAHKMBiM)
-
-### Exponents
-_todo: https://youtu.be/-zUmvpkhvW8_
-
-### Roots
-_todo: https://youtu.be/B4zejSI8zho_
-
-### Fractions
-_todo: https://youtu.be/CA9XLJpQp3c_
-
-#### Equivalency 
-_todo: https://youtu.be/qDc_-GTipBk_
-
-#### Fractions Are Division
-_todo: 
-
-#### Multiplication
-_todo: https://youtu.be/qmfXyR7Z6Lk_
+* [Exponents](https://youtu.be/-zUmvpkhvW8)
+* [Roots](https://youtu.be/B4zejSI8zho)
+* [Fractions](https://youtu.be/CA9XLJpQp3c)
+  * [Equivalency](https://youtu.be/qDc_-GTipBk)
+  * [Fractions Are Division]()
+  * [Multiplication](https://youtu.be/qmfXyR7Z6Lk)
 
 #### Addition and Subtraction
 _todo: https://youtu.be/5juto2ze8Lg_
+
+* Simplification
+  * [Factoring](https://youtu.be/0NvLtTwnUHs)
+  * [Conventions](https://youtu.be/2mejAHKMBiM)
+  * [Scientific Notation](https://youtu.be/bXkewQ7WEdI)
 
 ## Programming: Binary, Machine and Application Level Programming
 
