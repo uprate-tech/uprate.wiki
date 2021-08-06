@@ -5,199 +5,199 @@ Welcome to the Uprate Technologies software engineer theory course. This course 
 _**Note**_:
 _This course will simply give you the minimum amount of knowledge needed to connect the dots all the way from electronics to enterprise applications. But since there is more to learn in programming than one could fit into one lifetime, we would still recommend expanding your personal knowledge on each of these topics once you have mastered this entire course. Try to learn at least one new programming related thing every single work day for the rest of your career, as this is the only way to stay relevant in the ever changing field of programming._
 
-## Understanding And Discipline
+# Understanding And Discipline
 The first and most important rule of truly understanding any subject matter is to [RTFM](https://en.wikipedia.org/wiki/RTFM). Yes, you will never truly understand the subject matter if you lack the discipline to read the manual. Also one must truly understand what one has just learnt to put it into practice, so if the subject matter does not make sense to you after the first time you read it. Then ask a mentor, watch a couple of videos and/or read up on related topics and then re-read the manual until you truly understand the subject matter, even if you have to re-read it a couple of times.
 
-## Abstraction
+# Abstraction
 There is a basic concept, in engineering as a whole, that if you truly understand it will improve your rate of learning as well as your abilities to digest not just complex programs but complex systems in any form. That concept is called abstraction, and a very basic example of this concept is the English language. So simply put, abstraction is the idea of simple systems being built on top of each other to form a more complex system every time. But the opposite is also true and we can breakdown, most complex systems, into a series of smaller easier to digest topics.
 
-### Alphabet/Letters
+## Alphabet/Letters
 So in our example of the English language the alphabet, or letters, would be the foundation system. Letters on their own don't mean much, in fact we can't even use letter for basic caveman level communication.
 
-### Words
+## Words
 We create a second more complex system by grouping a bunch of letters together in a specific sequence to form words. This more complex system allows us to reference objects, actions, etc. which now enables a basic caveman level of communication.
 
-### Sentences
+## Sentences
 We create a third more complex system by grouping a bunch of words together in a specific sequence, separated by spaces and including punctuation, to form sentences. Sentences are short stories around objects, actions, etc. which brings context to a situation. This situational context now enables us to effectively communicate, transfer knowledge and understand subject matter around a topic. Allowing us to level up the complexity yet again.
 
-### Sarcasm
+## Sarcasm
 Sarcasm is the next level of abstraction whereby we answer a question with a statement that is obviously false in order to highlight the foolishness of the question itself, thereby implicitly and ironically answering the question. As an example, if someone asks if you "Need help carrying a fridge?" when you very clearly are struggling and need their immediate help, you would sarcastically reply "No thanks. I have always wondered what it would be like to be crushed by a fridge, and now I get to find out!". Now this is starting to become a lot more complex, and without first understanding letters, words and sentences there is no way you would be able to grasp sarcasm.
 
-### Result
+## Result
 So as you can see each step when starting from the foundation and working forward (letters, words, sentences, sarcasm) is pretty simple on its own. But now try to work backwards and see how much more complex the subject matter becomes. This is the nature of any abstract concept, it is always best to break the complex subject matter down into smaller, easier to digest, components. Granted this is not always pragmatic in practice I would highly recommend it whenever pragmatically possible.
 
-## Electronics
+# Electronics
 
 A computer system is built using electronic components so as a foundation we should completely understand how electronic components function in order to understand how software truly works. Once we have this foundation knowledge more complex topics like physical limits on network bandwidth, RAM size, Disk size and structure, etc will make more sense. And you will even find that questions from topics further down the chain can be answered by yourself using this foundation level knowledge. It is truly an empowering feeling once you reach this level of understanding. It is no longer about asking a mentor, senior or refering to stackoverflow but instead, more a question of how much time and effort you are will to spend in order to tumble through the rabbit hole yourself.
 
-### Electricity
+## Electricity
 Programming at its core is simply the ability to control the flow of electricity to achieve a specific result, so it is very important to have a clear understanding of what electricity is and how it works. [What is electricity?](https://www.youtube.com/watch?v=ru032Mfsfig) [[Wiki](https://en.wikipedia.org/wiki/Electricity)]
 
-### Circuits
+## Circuits
 It is important to understand how the flow of electricity is contained, such a contained/closed electric system is known as an electrical circuit. [Electrical Circuit](https://www.youtube.com/watch?v=k7aPL5cnYsM) [[Wiki](https://en.wikipedia.org/wiki/Electronic_circuit)]
 
-### Components
+## Components
 To force contained electricity to actually do something useful we need components that can manipulate the flow of the electricity through the circuit. [A simple guide to electronic components](https://www.youtube.com/watch?v=6Maq5IyHSuc) [[Wiki](https://en.wikipedia.org/wiki/Electronic_component)]
 
-### Capacitor
+## Capacitor
 The capacitor is very commonly used in all types of electronic circuits, both for smoothing power interruptions as well as storing a data bit, in the form of an electric charge, for a short time. [Capacitors Explained](https://www.youtube.com/watch?v=X4EUwTwZ110) [[Wiki](https://en.wikipedia.org/wiki/Capacitor)]
 
-### Transistor
+## Transistor
 The most common component used in computer systems is the transistor, and the reason for this is it's ability to quickly turn on and off based on an input signal. [Transistors Explained](https://www.youtube.com/watch?v=J4oO7PT_nzQ) [[Wiki](https://en.wikipedia.org/wiki/Transistor)]
 
-### Logic Gate (Intro)
+## Logic Gate (Intro)
 We can connect multiple transistors in specific ways to control the flow of electricity given signals onto the appropriate transistor base pins, connecting transistors in this way is known as a logic gate. There are many different types of logic gates, but for now, I just want you to focus on understanding the AND gate in particular. [Making logic gates from transistors](https://www.youtube.com/watch?v=sTu3LwpF6XI) [[Wiki](https://en.wikipedia.org/wiki/AND_gate)]
 
-### Binary Code (Intro)
+## Binary Code (Intro)
 In order to control the flow of the electricity in an electronic circuit we send instructions to the hardware which opens or closed specific electric pathways, using transistors, in order to do a task or even to represent a specific number in a sequence that the computer can understand. This is why binary code is often referred to as machine code/language since it is what all electronic devices us and understand, with the exception of quantum computers. [Why Do Computers Use 1s and 0s?](https://www.youtube.com/watch?v=Xpk67YzOn5w) [[Wiki](https://en.wikipedia.org/wiki/Binary_code)]
 
-### System Bus
+## System Bus
 We can connect multiple logic gates in specific ways to control the flow of electricity in and out of multiple circuits, which is more commonly known as a system bus. A system bus is made up three parts, namely the: address bus, data bus and control bus. The address bus selects the target circuit containing the required logic (divide). The data bus sets the values for the target circuit's logic (dividend number and divisor number). The control bus tells the target circuit to execute its logic (to divide the dividend number by the divisor number and return the result) and then signal back once the logic has been executed so that we may retrieve the result/error. This is the foundation of how RAM stores/retrieves data and how the CPU executes a specific command and retrieves the result/error. [Registers and RAM](https://www.youtube.com/watch?v=fpnE6UAfbtU&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo&index=7) [[Wiki](https://en.wikipedia.org/wiki/System_bus)]
 
-## Hardware
+# Hardware
 
-### Keyboard
+## Keyboard
 _todo_
 
-### Mouse
+## Mouse
 _todo_
 
-### Screen
+## Screen
 _todo_
 
-### Disk
+## Disk
 _todo_
 
-### Motherboard
+## Motherboard
 _todo_
 
-### Random Access Memory (RAM)(
+## Random Access Memory (RAM)(
 _todo_
 
-### Central Processing Unit (CPU)
+## Central Processing Unit (CPU)
 _todo_
 
-### Floating-point Unit (FPU)
+## Floating-point Unit (FPU)
 _todo_
 
-### Graphics Processing Unit (GPU)
+## Graphics Processing Unit (GPU)
 _todo_
 
-## Operating System
+# Operating System
 An [operating system](https://en.wikipedia.org/wiki/Operating_system) (OS) is [system software](https://en.wikipedia.org/wiki/System_software) that manages computer hardware, software resources, and provides common services for [computer programs](https://en.wikipedia.org/wiki/Computer_program). It is responsible for handling the communication between hardware and software, as well as scheduling and managing the execution of [application software](https://en.wikipedia.org/wiki/Application_software) and [utility software](https://en.wikipedia.org/wiki/Utility_software).
 
-### Power-On Self Test
+## Power-On Self Test
 The Power-On Self Test routines are immediate performed after a computer or other digital device is powered on. This process is performed by firmware/software, this then has important duties to perform, hardware to test and checking for problems related to the hardware. If any problem or error occur during the powering on procedure the Power-On Self Test(POST) has a unique beeping pattern, this then can point out the error involved. After a successful check by the Power-On Self Test it hands control over to the Basic Input and Output System(BIOS) and takes over. [POST and Boot Process](https://www.youtube.com/watch?v=PSnGuvylWBI&ab_channel=ARTDETAILS) [[Wiki](https://en.wikipedia.org/wiki/Power-on_self-test)]
 
-### BIOS
+## BIOS
 The BIOS(Basic Input and Output System) contains the software that boots the motherboard, check the installed devices and load the Operating System. After all the checks are done by the BIOS it then activates the Boot procedure. In other words BIOS is all things happening behind the scenes every time a computer or digital device is turned on. [BIOS Explained](https://www.youtube.com/watch?v=vsNW4sDj6j0&ab_channel=DellSupport) [[Wiki](https://en.wikipedia.org/wiki/BIOS)]
 
-### Boot Sector Code
+## Boot Sector Code
 The Boot Sector is the area on a data storage device(e.g., hard disk, floppy disk, optical disc, etc.) which contain the machine code, this is then loaded into the RAM and then executed by the computer's built-in firmware. The Boot Sector Code is find in the Boot Sector, and is usually in the first sector of a hard drive so that it can be read instantly. The Boot Sector Code contains all the information to booting up a computer or digital device. [Boot Sector Games](https://www.youtube.com/watch?v=1UzTf0Qo37A) [[Wiki](https://en.wikipedia.org/wiki/Boot_sector)]
 
-### Kernel
+## Kernel
 The Kernel is a computer program right at the heart of a computer's Operating System. The Kernel has complete control over everything in the system of a computer, it is the portion that's always resident in the memory. The Kernel is also one of the first programs that's loaded on startup. As for, it connects and controls the application software to the hardware of a computer. The Kernel is thus the central component of a computer system and is responsible for executing programs, another responsibility of the Kernel is deciding what running program should be allocated to the processors. [What is a kernel](https://www.youtube.com/watch?v=mycVSMyShk8&t=209s&ab_channel=AndroidAuthority) [[Wiki](https://en.wikipedia.org/wiki/Kernel_(operating_system))]
 
-### Drivers
+## Drivers
 Drivers are software that allows a computer to communicate with the hardware or devices. Drivers provide a software interface to hardware devices, this enables the Operating System and other computer programs to access hardware functions. The main purpose of a driver is to act as a translator between hardware devices and the applications or Operating System that uses it. [What is a Software Driver](https://www.youtube.com/watch?v=t-aRlwLI-b0&ab_channel=Techquickie) [[Wiki](https://en.wikipedia.org/wiki/Device_driver)]
 
-## Low-Level
+# Low-Level
 
-### Arithmetic
+## Arithmetic
 _todo: https://www.youtube.com/watch?v=IwW0GJWKH98_
 
-#### Base-10
+### Base-10
 _todo: https://www.youtube.com/watch?v=fshyCNqHIbw_
 
-#### Addition
+### Addition
 _todo: https://www.youtube.com/watch?v=mAvuom42NyY_
 
 ### Subtraction
 _todo: https://www.youtube.com/watch?v=Y6M89-6106I_
 
-#### Multiply
+### Multiply
 _todo: https://www.youtube.com/watch?v=FJ5qLWP3Fqo_
 
-#### Divide
+### Divide
 _todo: https://www.youtube.com/watch?v=KGMf314LUc0_
 
-### Low-Level Programming
+## Low-Level Programming
 
-#### Base-2
+### Base-2
 _todo_
 
-#### Binary Code
+### Binary Code
 Binary code is a term that most people have heard but very few truly understand it or how and why a computer uses it to execute logic in order to perform specific tasks. It is, with the exception of quantum computers, the only language that electronic devices can understand. So anything to do with computers like data input/output, processing and even drawing on your screen all use binary code to tell the device what to do and when to do it.
 
-#### Truth Table
+### Truth Table
 _todo_
 
-#### Logic Gate
+### Logic Gate
 _todo_
 
-#### Half Adder
+### Half Adder
 _todo_
 
-#### Full Adder
+### Full Adder
 _todo_
 
-#### Interrupt
+### Interrupt
 _todo_
 
-##### Hardware Interrupt
+#### Hardware Interrupt
 _todo_
 
-##### Software Interrupt
+#### Software Interrupt
 _todo_
 
-#### Machine Code
+### Machine Code
 _todo: binary_
 
-#### Assembly Code
+### Assembly Code
 _todo: translate_
 
-#### Compiled Code
+### Compiled Code
 _todo: transform_
 
-#### Byte Code
+### Byte Code
 _todo: adapter_
 
-#### Interpreted Code
+### Interpreted Code
 _todo: parser_
 
-#### Stack vs Heap
+### Stack vs Heap
 _todo: value vs reference type_
 
-#### Variables
+### Variables
 _todo: types of data_
 
-#### Pointers
+### Pointers
 _todo: memory addressing_
 
-#### Conditions
+### Conditions
 _todo: if, else if, else_
 
-#### Loops
+### Loops
 _todo: jumping to address_
 
-#### Functions
+### Functions
 _todo: jumping to address_
 
-#### Class
+### Class
 _todo: define variables, functions. Actually implement logic for functions_
 
-#### Interface
+### Interface
 _todo: define functions. Doesn't actually implement logic for functions only outlines their definitions_
 
-#### Inheritance
+### Inheritance
 _todo: polymorphism_
 
-#### Package/Library
+### Package/Library
 _todo: collection of routines_
 
-#### Framework
+### Framework
 _todo: collection of libraries_
 
-# Extras
+# Extra Videos
 - https://www.youtube.com/watch?v=6avJHaC3C2U
 - https://www.youtube.com/watch?v=zIYkol851dU
