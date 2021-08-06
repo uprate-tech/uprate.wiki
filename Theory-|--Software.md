@@ -136,7 +136,7 @@ Drivers are software that allows a computer to communicate with the hardware or 
   * [Comparing Fractions](https://youtu.be/KNdUJQ_qd4U)
 * Fraction Arithmetic
   * [Multiplication](https://youtu.be/qmfXyR7Z6Lk)
-  * [Simplifying Fractions]()
+  * [Simplifying Fractions](https://youtu.be/AtBUQH8Tkqc)
   * [Addition and Subtraction](https://youtu.be/5juto2ze8Lg)
   * 
 * Simplification
@@ -224,6 +224,13 @@ _todo: collection of libraries | https://en.wikipedia.org/wiki/Software_framewor
 ### Integration
 _todo: APIs | https://en.wikipedia.org/wiki/API_
 
+### Patterns
+_todo: design patterns_
+
+#### Adapter
+#### Singleton
+#### Observer
+
 ## Database
 
 ### Relational Database (SQL)
@@ -280,11 +287,12 @@ _todo: _
 
 ## Mathematics: Algebra, Geometry and Trigonometry
 
-### Statistics
-
 * [Distributive Property](https://www.youtube.com/watch?v=VZ0jG3W53nE)
 * [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
 * [Number Patterns](https://youtu.be/vV7C7bXm4VI)
+
+### Statistics
+_todo: _
 
 #### Logarithm
 _todo: _
@@ -292,28 +300,7 @@ _todo: _
 ### Algebra
 _todo: https://youtu.be/NybHckSEQBI_
 
-## Programming: Paradigms, Methodologies, Frameworks and Practices
-
-## Paradigms
-_todo: https://en.wikipedia.org/wiki/Programming_paradigm_
-
-### Procedural
-_todo: https://en.wikipedia.org/wiki/Procedural_programming_
-
-### Object Oriented
-_todo: https://en.wikipedia.org/wiki/Object-oriented_programming_
-
-### Functional
-_todo: https://en.wikipedia.org/wiki/Functional_programming_
-
-### Logic
-_todo: https://en.wikipedia.org/wiki/Logic_programming_
-
-### Mathematical
-_todo: https://en.wikipedia.org/wiki/Mathematical_optimization_
-
-### Reactive
-_todo: https://en.wikipedia.org/wiki/Reactive_programming_
+## Programming: Methodologies, Frameworks, Paradigms, Practices, Principles and Patterns
 
 ## Methodologies
 _todo: https://en.wikipedia.org/wiki/Software_development_process_
@@ -346,6 +333,27 @@ _todo: https://www.youtube.com/watch?v=U_Y4AU-sbL0_
 ### Rapid Application Development (RAD)
 ### Rational Unified Process (RUP)
 
+## Paradigms
+_todo: https://en.wikipedia.org/wiki/Programming_paradigm_
+
+### Procedural
+_todo: https://en.wikipedia.org/wiki/Procedural_programming_
+
+### Object Oriented
+_todo: https://en.wikipedia.org/wiki/Object-oriented_programming_
+
+### Functional
+_todo: https://en.wikipedia.org/wiki/Functional_programming_
+
+### Logic
+_todo: https://en.wikipedia.org/wiki/Logic_programming_
+
+### Mathematical
+_todo: https://en.wikipedia.org/wiki/Mathematical_optimization_
+
+### Reactive
+_todo: https://en.wikipedia.org/wiki/Reactive_programming_
+
 ## Practices
 
 ### Defensive Programming
@@ -376,6 +384,17 @@ _todo: https://www.youtube.com/watch?v=502ILHjX9EE_
 ##### Integration
 ##### End-To-End
 
+## Principles
+
+### You Ain't Gonna Need It (YAGNI)
+### Keep It Simple Stupid (KISS)
+### S.O.L.I.D
+### Don't Repeat Yourself (DRY)
+### Write Everything Twice (WET)
+### 80/20 Rule (Pareto)
+
+## Patterns
+
 ## Database
 ### Structures
 ### Queries
@@ -392,6 +411,34 @@ _todo: https://www.youtube.com/watch?v=OmJ-4B-mS-Y_
 ### Discrete Math
 ### Linear Algebra
 ### Calculus
+
+## Programming: Architecture and Management
+
+## Architecture
+
+### Command Query Responsibility Segregation (CQRS)
+### Service Oriented Architecture (SOA)
+### Monolith
+### Microservices
+### Modular
+
+## Management
+
+### Systems Development Life Cycle (SDLC)
+#### Phase 1: Requirement Analysis
+#### Phase 2: Feasibility Study
+#### Phase 3: Design
+#### Phase 4: Coding
+#### Phase 5: Testing
+#### Phase 6: Deployment
+#### Phase 7: Maintenance
+
+### Lean Startup
+#### Minimum Viable Product (MVP)
+
+### Bus Factor
+### Dilbert Principle
+### Ballmer Peak
 
 # Completion
 You should now know around 20% of software theory that you will use 80% of the time, so do continue to learn and grow your knowledge base in both theory and practice. You should have seen by now that your theory knowledge does eventually start contributing towards improving your practical implementations. In the same way that a rocket scientist uses math and simulations to validate concepts before actually spending millions of dollars to build and launch a rocket, we in software also have techniques that we use to maximise the value of our processes to avoid wasting time and money: viability studies, the sprint, KISS, YAGNI, 80/20 rule, agile/scrum, etc.
