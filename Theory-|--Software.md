@@ -342,6 +342,12 @@ _todo: _
 #### Scaled Agile Framework (SAFe)
 _todo: https://www.youtube.com/watch?v=aW2m-BtCJyE_
 
+### Waterfall
+_todo: https://www.youtube.com/watch?v=Y_A0E1ToC_I_
+
+### Spiral Model
+_todo: https://www.youtube.com/watch?v=mp22SDTnsQQ_
+
 ## Frameworks
 
 ### Dynamic Systems Development Method (DSDM)
@@ -353,9 +359,11 @@ _todo: https://www.youtube.com/watch?v=kFM2Vcu-BRo_
 _todo: https://www.youtube.com/watch?v=U_Y4AU-sbL0_
 
 ### Rapid Application Development (RAD)
+### Rational Unified Process (RUP)
 
 ## Practices
 
+### Defensive Programming
 ### Prototyping
 ### Backlogs
 ### Behaviour-Driven Development (BDD)
@@ -376,7 +384,6 @@ _todo: https://www.youtube.com/watch?v=U_Y4AU-sbL0_
 ### Velocity Tracking
 ### Product Ownership
 _todo: https://www.youtube.com/watch?v=502ILHjX9EE_
-### Defensive Programming
 
 # High-Level
 
