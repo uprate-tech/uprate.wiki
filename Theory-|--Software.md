@@ -307,7 +307,7 @@ _todo: _
 ### Algebra
 _todo: https://youtu.be/NybHckSEQBI_
 
-## Programming: Paradigms, Methodologies
+## Programming: Paradigms, Methodologies, Frameworks and Practices
 
 ## Paradigms
 _todo: https://en.wikipedia.org/wiki/Programming_paradigm_
@@ -329,6 +329,37 @@ _todo: https://en.wikipedia.org/wiki/Mathematical_optimization_
 
 ### Reactive
 _todo: https://en.wikipedia.org/wiki/Reactive_programming_
+
+## Methodologies
+_todo: https://en.wikipedia.org/wiki/Software_development_process_
+
+### Agile Development
+_todo: _
+
+#### Scrum
+#### Kanban
+#### Scrumban
+#### Scaled Agile Framework (SAFe)
+_todo: https://www.youtube.com/watch?v=aW2m-BtCJyE_
+
+## Frameworks
+
+### Dynamic Systems Development Method (DSDM)
+### Extreme Programming (XP)
+### Defensive Programming
+### Feature-Driven Development (FDD)
+### Rapid Application Development (RAD)
+
+## Practices
+
+### Prototyping
+### Acceptance Test-Driven Development
+### Test-Driven Development (TDD)
+### Story-Driven Development (SDD)
+### Domain-Driven Design (DDD)
+### Behaviour-Driven Development (BDD)
+### Product Ownership
+_todo: https://www.youtube.com/watch?v=502ILHjX9EE_
 
 # High-Level
 
