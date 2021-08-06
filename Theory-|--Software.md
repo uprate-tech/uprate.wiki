@@ -136,10 +136,9 @@ Drivers are software that allows a computer to communicate with the hardware or 
   * [Comparing Fractions](https://youtu.be/KNdUJQ_qd4U)
 * Fraction Arithmetic
   * [Multiplication](https://youtu.be/qmfXyR7Z6Lk)
-
-#### Addition and Subtraction
-_todo: https://youtu.be/5juto2ze8Lg_
-
+  * [Simplifying Fractions]()
+  * [Addition and Subtraction](https://youtu.be/5juto2ze8Lg)
+  * 
 * Simplification
   * [Factoring](https://youtu.be/0NvLtTwnUHs)
   * [Conventions](https://youtu.be/2mejAHKMBiM)
@@ -280,6 +279,8 @@ _todo: _
 # Mid-Level
 
 ## Mathematics: Algebra, Geometry and Trigonometry
+
+### Statistics
 
 * [Distributive Property](https://www.youtube.com/watch?v=VZ0jG3W53nE)
 * [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
