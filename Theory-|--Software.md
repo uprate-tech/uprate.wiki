@@ -134,7 +134,7 @@ _todo: https://www.youtube.com/watch?v=KGMf314LUc0_
 ### Exponents
 _todo: _
 
-### Square Roots
+### Roots
 _todo: _
 
 ## Programming
