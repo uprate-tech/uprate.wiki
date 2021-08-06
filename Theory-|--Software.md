@@ -216,7 +216,7 @@ _todo: collection of libraries_
 
 ## Database
 
-### Relational Database
+### Relational Database (SQL)
 _todo_
 
 ### Document Database (NoSQL)
