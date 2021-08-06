@@ -267,6 +267,9 @@ _todo: https://youtu.be/vV7C7bXm4VI_
 #### Scientific Notation
 _todo: https://youtu.be/bXkewQ7WEdI_
 
+#### Conventions
+_todo: https://youtu.be/2mejAHKMBiM_
+
 #### Logarithm
 _todo: _
 
