@@ -30,31 +30,18 @@ So as you can see each step when starting from the foundation and working forwar
 
 ## Mathematics: Numeracy and Arithmetic
 
-### Numeracy
+### [Numeracy](https://www.youtube.com/watch?v=zTlR9amvk1U)
 
-#### Place Value (Base-10)
-_todo: https://youtu.be/T5Qf0qSSJFI_
+* [Place Value (Base-10)](https://youtu.be/T5Qf0qSSJFI)
+* [Decimal Place Value](https://youtu.be/KG6ILNOiMgM)
+* [Rounding](https://youtu.be/fd-E18EqSVk)
 
-#### Decimal Place Value
-_todo: https://youtu.be/KG6ILNOiMgM_
+### [Arithmetic](https://youtu.be/IwW0GJWKH98)
 
-#### Rounding
-_todo: https://youtu.be/fd-E18EqSVk_
-
-### Arithmetic
-_todo: https://youtu.be/IwW0GJWKH98_
-
-#### Addition
-_todo: https://www.youtube.com/watch?v=mAvuom42NyY_
-
-#### Subtraction
-_todo: https://www.youtube.com/watch?v=Y6M89-6106I_
-
-#### Multiply
-_todo: https://www.youtube.com/watch?v=FJ5qLWP3Fqo_
-
-#### Divide
-_todo: https://www.youtube.com/watch?v=KGMf314LUc0_
+* [Addition](https://www.youtube.com/watch?v=mAvuom42NyY)
+* [Subtraction](https://www.youtube.com/watch?v=Y6M89-6106I)
+* [Multiplication](https://www.youtube.com/watch?v=FJ5qLWP3Fqo)
+* [Division](https://www.youtube.com/watch?v=KGMf314LUc0)
 
 #### Order Of Operations
 _todo: https://www.youtube.com/watch?v=dAgfnK528RA_
@@ -154,8 +141,10 @@ Drivers are software that allows a computer to communicate with the hardware or 
 
 # Low-Level
 
-## Mathematics: Numeracy, Arithmetic, Exponents, Roots and Fractions
+## Mathematics: Exponents, Roots and Fractions
 
+* sdfsdf
+  * sdfdsf
 ### Exponents
 _todo: https://youtu.be/-zUmvpkhvW8_
 
@@ -164,6 +153,18 @@ _todo: https://youtu.be/B4zejSI8zho_
 
 ### Fractions
 _todo: https://youtu.be/CA9XLJpQp3c_
+
+#### Equivalency 
+_todo: https://youtu.be/qDc_-GTipBk_
+
+#### Fractions Are Division
+_todo: 
+
+#### Multiplication
+_todo: https://youtu.be/qmfXyR7Z6Lk_
+
+#### Addition and Subtraction
+_todo: https://youtu.be/5juto2ze8Lg_
 
 ## Programming: Binary, Machine and Application Level Programming
 
