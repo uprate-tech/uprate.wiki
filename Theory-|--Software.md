@@ -103,7 +103,7 @@ Drivers are software that allows a computer to communicate with the hardware or 
 
 # Low-Level
 
-## Mathematics: Numeracy, Arithmetic, Exponents and Square Roots
+## Mathematics: Numeracy, Arithmetic, Exponents, Roots and Fractions
 
 ### Numeracy
 
