@@ -131,11 +131,37 @@ _todo: https://www.youtube.com/watch?v=FJ5qLWP3Fqo_
 #### Divide
 _todo: https://www.youtube.com/watch?v=KGMf314LUc0_
 
+#### Order Of Operations
+_todo: https://www.youtube.com/watch?v=dAgfnK528RA_
+
+#### Distributive Property
+_todo: https://www.youtube.com/watch?v=VZ0jG3W53nE_
+
+#### Factoring
+_todo: https://youtu.be/0NvLtTwnUHs_
+
+#### Prime Factorization
+_todo: https://youtu.be/XGbOiYhHY2c_
+
+#### Number Patterns
+_todo: https://youtu.be/vV7C7bXm4VI_
+
+#### Scientific Notation
+_todo: https://youtu.be/bXkewQ7WEdI_
+
+#### Conventions
+_todo: https://youtu.be/2mejAHKMBiM_
+
 ### Exponents
 _todo: https://youtu.be/-zUmvpkhvW8_
 
 ### Roots
 _todo: https://youtu.be/B4zejSI8zho_
+
+### Fractions
+_todo: https://youtu.be/CA9XLJpQp3c_
+
+#### 
 
 ## Programming
 
@@ -247,34 +273,11 @@ _todo_
 
 ## Mathematics: Algebra, Geometry and Trigonometry
 
-### Prerequisites
-
-#### Order Of Operations
-_todo: https://www.youtube.com/watch?v=dAgfnK528RA_
-
-#### Distributive Property
-_todo: https://www.youtube.com/watch?v=VZ0jG3W53nE_
-
-#### Factoring
-_todo: https://youtu.be/0NvLtTwnUHs_
-
-#### Prime Factorization
-_todo: https://youtu.be/XGbOiYhHY2c_
-
-#### Number Patterns
-_todo: https://youtu.be/vV7C7bXm4VI_
-
-#### Scientific Notation
-_todo: https://youtu.be/bXkewQ7WEdI_
-
-#### Conventions
-_todo: https://youtu.be/2mejAHKMBiM_
-
 #### Logarithm
 _todo: _
 
 ### Algebra
-_todo: _
+_todo: https://youtu.be/NybHckSEQBI_
 
 # High-Level
 
