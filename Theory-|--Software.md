@@ -42,6 +42,7 @@ So as you can see each step when starting from the foundation and working forwar
 * [Subtraction](https://www.youtube.com/watch?v=Y6M89-6106I)
 * [Multiplication](https://www.youtube.com/watch?v=FJ5qLWP3Fqo)
 * [Division](https://www.youtube.com/watch?v=KGMf314LUc0)
+* [Order Of Operations](https://www.youtube.com/watch?v=dAgfnK528RA)
 
 ## Electronics
 
@@ -124,7 +125,6 @@ Drivers are software that allows a computer to communicate with the hardware or 
 
 ### Arithmetic
 
-* [Order Of Operations](https://www.youtube.com/watch?v=dAgfnK528RA)
 * [Distributive Property](https://www.youtube.com/watch?v=VZ0jG3W53nE)
 * [Factoring](https://youtu.be/0NvLtTwnUHs)
 * [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
