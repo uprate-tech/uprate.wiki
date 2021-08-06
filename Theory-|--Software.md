@@ -124,7 +124,7 @@ _todo: https://www.youtube.com/watch?v=KGMf314LUc0_
 ## Programming
 
 ### Base-2
-_todo_
+_todo: https://www.youtube.com/watch?v=irljV4SFGd4_
 
 ### Binary Code
 Binary code is a term that most people have heard but very few truly understand it or how and why a computer uses it to execute logic in order to perform specific tasks. It is, with the exception of quantum computers, the only language that electronic devices can understand. So anything to do with computers like data input/output, processing and even drawing on your screen all use binary code to tell the device what to do and when to do it.
