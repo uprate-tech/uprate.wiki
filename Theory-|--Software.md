@@ -119,7 +119,7 @@ _todo: https://www.youtube.com/watch?v=Y6M89-6106I_
 _todo: https://www.youtube.com/watch?v=FJ5qLWP3Fqo_
 
 #### Divide
-_todo: _
+_todo: https://www.youtube.com/watch?v=KGMf314LUc0_
 
 ### Low-Level Programming
 
