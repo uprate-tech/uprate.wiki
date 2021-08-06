@@ -198,6 +198,11 @@ _todo: collection of routines_
 ### Framework
 _todo: collection of libraries_
 
+# High-Level
+
+## Mathematics
+_todo: https://www.youtube.com/watch?v=OmJ-4B-mS-Y_
+
 # Extra Videos
 - https://www.youtube.com/watch?v=qmfXyR7Z6Lk
 - https://www.youtube.com/watch?v=6avJHaC3C2U
