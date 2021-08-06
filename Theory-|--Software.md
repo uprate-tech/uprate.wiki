@@ -333,7 +333,13 @@ _todo: https://en.wikipedia.org/wiki/Reactive_programming_
 ## Methodologies
 _todo: https://en.wikipedia.org/wiki/Software_development_process_
 
-### Agile Development
+### Waterfall
+_todo: https://www.youtube.com/watch?v=Y_A0E1ToC_I_
+
+### Spiral
+_todo: https://www.youtube.com/watch?v=mp22SDTnsQQ_
+
+### Agile
 _todo: _
 
 #### Scrum
@@ -341,12 +347,6 @@ _todo: _
 #### Scrumban
 #### Scaled Agile Framework (SAFe)
 _todo: https://www.youtube.com/watch?v=aW2m-BtCJyE_
-
-### Waterfall
-_todo: https://www.youtube.com/watch?v=Y_A0E1ToC_I_
-
-### Spiral Model
-_todo: https://www.youtube.com/watch?v=mp22SDTnsQQ_
 
 ## Frameworks
 
