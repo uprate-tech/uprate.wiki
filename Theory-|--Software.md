@@ -453,20 +453,26 @@ _todo: https://www.youtube.com/watch?v=OmJ-4B-mS-Y_
 ## Security
 
 ### Open Web Application Security Project (OWASP)
+### Exploits
 ### Cross Site Request Forgery (CSRF)
 ### Cross Site Scripting (XSS)
-### Cross-Origin Resource Sharing (CORS)
 ### Code Cave
 ### Memory Leak Exploit
 ### Distributed Denial Of Service (DDOS)
-### Sequential Identifiers
+### Bruteforce Attack
+_todo: find sequential data attribute and keep counting up until data is spoofed_
+### Injection Attacks
+_todo: inject data that may cause system error to return indicating a vulnarability_
+### Counter Measures
+#### Cross-Origin Resource Sharing (CORS)
+#### Non-Sequential Public Identifiers
 _todo: don't use sequential identifiers in public facing data, like URLs
-### Hashing
-#### SHA512
-### Encryption
-#### Bcrypt
-#### TLS
-### HTTPS
+#### Hashing
+##### SHA512
+#### Encryption
+##### Bcrypt
+##### TLS
+#### HTTPS
 _todo: remember headers/parameter not encrypt_
 
 # Completion
