@@ -25,7 +25,10 @@ _todo_
 ### Central Processing Unit (CPU)
 _todo_
 
-### Floating-point Unit (FPU)
+#### Arithmetic Processing Unit (ALU)
+_todo_
+
+#### Floating-point Processing Unit (FPU)
 _todo_
 
 ### Graphics Processing Unit (GPU)
