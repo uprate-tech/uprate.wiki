@@ -232,10 +232,16 @@ _todo_
 
 # Mid-Level
 
-## Mathematics
+## Mathematics: Algebra, Geometry and Trigonometry
+
 ### Order Of Operations
 _todo: https://www.youtube.com/watch?v=dAgfnK528RA_
+
+### Distributive Property
+_todo: https://www.youtube.com/watch?v=VZ0jG3W53nE_
+
 ### Algebra
+_todo: _
 
 # High-Level
 
