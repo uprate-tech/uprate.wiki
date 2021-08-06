@@ -128,18 +128,52 @@ _todo_
 _todo_
 
 ### Machine Code
-_todo_
+_todo: binary_
 
 ### Assembly Code
-_todo_
+_todo: translate_
 
 ### Compiled Code
-_todo_
+_todo: transform_
 
 ### Byte Code
-_todo_
+_todo: adapter_
 
+### Interpreted Code
+_todo: parser_
 
+### Stack vs Heap
+_todo: value vs reference type_
+
+### Variables
+_todo: types of data_
+
+### Pointers
+_todo: memory addressing_
+
+### Conditions
+_todo: if, else if, else_
+
+### Loops
+_todo: jumping to address_
+
+### Functions
+_todo: jumping to address_
+
+### Class
+_todo: define variables, functions. Actually implement logic for functions_
+
+### Interface
+_todo: define functions. Doesn't actually implement logic for functions only outlines their definitions_
+
+### Inheritance
+_todo: polymorphism_
+
+### Package/Library
+_todo: collection of routines_
+
+### Framework
+_todo: collection of libraries_
 
 # Extras
 - https://www.youtube.com/watch?v=6avJHaC3C2U
