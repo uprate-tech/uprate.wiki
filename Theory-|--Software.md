@@ -17,7 +17,7 @@ The function of taking a simple concept and expanding on top of that knowledge t
 - [Numeracy](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#numeracy)
 - [Arithmetic](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#arithmetic)
 
-## [Electronics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Electronics)
+## [Electronics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Electronics): [Fundamentals](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Electronics#fundamentals)
 
 - [Electricity](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Electronics#electricity)
 - [Circuits](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Electronics#circuits)
