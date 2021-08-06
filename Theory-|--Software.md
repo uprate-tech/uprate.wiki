@@ -144,6 +144,15 @@ Drivers are software that allows a computer to communicate with the hardware or 
   * [Conventions](https://youtu.be/2mejAHKMBiM)
   * [Scientific Notation](https://youtu.be/bXkewQ7WEdI)
 
+### Statistics
+_todo: _
+
+#### Logarithm
+_todo: _
+
+#### Big O Notation
+_todo: _
+
 ## Programming: Binary, Machine and Application Level Programming
 
 ### Base-2
@@ -291,12 +300,6 @@ _todo: _
 * [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
 * [Number Patterns](https://youtu.be/vV7C7bXm4VI)
 
-### Statistics
-_todo: _
-
-#### Logarithm
-_todo: _
-
 ### Algebra
 _todo: https://youtu.be/NybHckSEQBI_
 
@@ -398,6 +401,7 @@ _todo: https://www.youtube.com/watch?v=502ILHjX9EE_
 ## Database
 ### Structures
 ### Queries
+### Indexes
 
 ## Network
 ### The Internet
@@ -456,9 +460,6 @@ _todo: resiliance_
 
 ### Sharding
 _todo: performance_
-
-### Indexes
-_todo: 
 
 ## Security
 
