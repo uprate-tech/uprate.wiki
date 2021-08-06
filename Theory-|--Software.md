@@ -198,6 +198,35 @@ _todo: collection of routines_
 ### Framework
 _todo: collection of libraries_
 
+## Database
+
+### Relational Database
+_todo_
+
+### Document Database (NoSQL)
+_todo_
+
+### Columnar Database
+_todo_
+
+### Wide Column Database
+_todo_
+
+### Object-oriented Database
+_todo_
+
+### Key-value Database
+_todo_
+
+### Hierarchical Database
+_todo_
+
+### Graph Database
+_todo_
+
+### Time Series Database
+_todo_
+
 # High-Level
 
 ## Mathematics
