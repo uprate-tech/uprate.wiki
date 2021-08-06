@@ -57,39 +57,30 @@ We can connect multiple logic gates in specific ways to control the flow of elec
 ## Hardware
 
 ### Keyboard
-
 _todo_
 
 ### Mouse
-
 _todo_
 
 ### Screen
-
 _todo_
 
 ### Disk
-
 _todo_
 
 ### Motherboard
-
 _todo_
 
 ### Random Access Memory (RAM)(
-
 _todo_
 
 ### Central Processing Unit (CPU)
-
 _todo_
 
 ### Floating-point Unit (FPU)
-
 _todo_
 
 ### Graphics Processing Unit (GPU)
-
 _todo_
 
 ## Operating System
@@ -110,10 +101,24 @@ The Kernel is a computer program right at the heart of a computer's Operating Sy
 ### Drivers
 Drivers are software that allows a computer to communicate with the hardware or devices. Drivers provide a software interface to hardware devices, this enables the Operating System and other computer programs to access hardware functions. The main purpose of a driver is to act as a translator between hardware devices and the applications or Operating System that uses it. [What is a Software Driver](https://www.youtube.com/watch?v=t-aRlwLI-b0&ab_channel=Techquickie) [[Wiki](https://en.wikipedia.org/wiki/Device_driver)]
 
-### Machine Code
+## Low-Level Programming
+
+### Binary Code
+Binary code is a term that most people have heard but very few truly understand it or how and why a computer uses it to execute logic in order to perform specific tasks. It is, with the exception of quantum computers, the only language that electronic devices can understand. So anything to do with computers like data input/output, processing and even drawing on your screen all use binary code to tell the device what to do and when to do it.
+
+### Truth Table
 _todo_
 
-### Interrupts
+### Logic Gate
+_todo_
+
+### Half Adder
+_todo_
+
+### Full Adder
+_todo_
+
+### Interrupt
 _todo_
 
 #### Hardware Interrupt
@@ -122,11 +127,19 @@ _todo_
 #### Software Interrupt
 _todo_
 
-## Low-Level Programming
+### Machine Code
 _todo_
 
-### Binary Code
-Binary code is a term that most people have heard but very few truly understand it or how and why a computer uses it to execute logic in order to perform specific tasks. It is, with the exception of quantum computers, the only language that electronic devices can understand. So anything to do with computers like data input/output, processing and even drawing on your screen all use binary code to tell the device what to do and when to do it.
+### Assembly Code
+_todo_
+
+### Compiled Code
+_todo_
+
+### Byte Code
+_todo_
+
+
 
 # Extras
 - https://www.youtube.com/watch?v=6avJHaC3C2U
