@@ -264,6 +264,9 @@ _todo: https://youtu.be/XGbOiYhHY2c_
 #### Number Patterns
 _todo: https://youtu.be/vV7C7bXm4VI_
 
+#### Logarithm
+_todo: _
+
 ### Algebra
 _todo: _
 
