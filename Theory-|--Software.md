@@ -493,7 +493,7 @@ You should now know around 20% of software theory that you will use 80% of the t
 ## Topics
 - Compression
 
-# Extra Videos
+## Extra Videos
 - https://www.youtube.com/watch?v=qmfXyR7Z6Lk
 - https://www.youtube.com/watch?v=6avJHaC3C2U
 - https://www.youtube.com/watch?v=zIYkol851dU
