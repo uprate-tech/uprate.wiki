@@ -103,7 +103,8 @@ Drivers are software that allows a computer to communicate with the hardware or 
 
 ## Low-Level
 
-### Mathematics
+### Arithmetic
+_todo: https://www.youtube.com/watch?v=IwW0GJWKH98_
 
 #### Base-10
 _todo: https://www.youtube.com/watch?v=fshyCNqHIbw_
@@ -112,13 +113,13 @@ _todo: https://www.youtube.com/watch?v=fshyCNqHIbw_
 _todo: https://www.youtube.com/watch?v=mAvuom42NyY_
 
 ### Subtraction
-_todo_
+_todo: https://www.youtube.com/watch?v=Y6M89-6106I_
 
 #### Multiply
-_todo_
+_todo: https://www.youtube.com/watch?v=FJ5qLWP3Fqo_
 
 #### Divide
-_todo_
+_todo: _
 
 ### Low-Level Programming
 
