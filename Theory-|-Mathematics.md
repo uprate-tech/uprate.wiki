@@ -36,7 +36,7 @@
     * [Easiest Common Denominator (ECD)](https://youtu.be/N-Y0Kvcnw8g)
     * [Least Common Denominator (LCD)](https://youtu.be/pZEmFSP3Z0I)
   * [Division](https://youtu.be/4lkq3DgvmJo)
-* [Mixed Numbers](https://youtu.be/qk2oP6FZ6HA)
+### [Mixed Numbers](https://youtu.be/qk2oP6FZ6HA)
   * [Addition](https://youtu.be/pynfj2bYRms)
   * [Subtraction]()
 ### Simplification
