@@ -264,6 +264,9 @@ _todo: https://youtu.be/XGbOiYhHY2c_
 #### Number Patterns
 _todo: https://youtu.be/vV7C7bXm4VI_
 
+#### Scientific Notation
+_todo: https://youtu.be/bXkewQ7WEdI_
+
 #### Logarithm
 _todo: _
 
