@@ -345,10 +345,10 @@ _todo: https://www.youtube.com/watch?v=aW2m-BtCJyE_
 ## Frameworks
 
 ### Dynamic Systems Development Method (DSDM)
+
 ### Extreme Programming (XP)
 _todo: https://www.youtube.com/watch?v=kFM2Vcu-BRo_
-### Defensive Programming
-_todo: _
+
 ### Feature-Driven Development (FDD)
 _todo: https://www.youtube.com/watch?v=U_Y4AU-sbL0_
 
@@ -357,13 +357,26 @@ _todo: https://www.youtube.com/watch?v=U_Y4AU-sbL0_
 ## Practices
 
 ### Prototyping
-### Acceptance Test-Driven Development
-### Test-Driven Development (TDD)
-### Story-Driven Development (SDD)
-### Domain-Driven Design (DDD)
+### Backlogs
 ### Behaviour-Driven Development (BDD)
+### Continuous Integration (CI)
+### Cross-Functional Team
+### Daily Stand-up / Daily Scrum
+### Domain-Driven Design (DDD)
+### Iterative And Incremental Development (IID)
+### Pair Programming
+### Planning Poker
+### Refactoring
+### Retrospective
+### Specification By Example (SBE)
+### Story-Driven Development (SDD)
+### Test-Driven Development (TDD)
+### Timeboxing
+### User Story
+### Velocity Tracking
 ### Product Ownership
 _todo: https://www.youtube.com/watch?v=502ILHjX9EE_
+### Defensive Programming
 
 # High-Level
 
