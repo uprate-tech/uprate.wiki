@@ -161,9 +161,7 @@ _todo: https://youtu.be/B4zejSI8zho_
 ### Fractions
 _todo: https://youtu.be/CA9XLJpQp3c_
 
-#### 
-
-## Programming
+## Programming: Binary, Machine and Application Level Programming
 
 ### Base-2
 _todo: https://www.youtube.com/watch?v=irljV4SFGd4_
@@ -290,8 +288,7 @@ _todo: _
 _todo: _
 
 ### Typology
-
-#### 
+_todo: _
 
 # Mid-Level
 
@@ -302,6 +299,9 @@ _todo: _
 
 ### Algebra
 _todo: https://youtu.be/NybHckSEQBI_
+
+## Programming
+
 
 # High-Level
 
