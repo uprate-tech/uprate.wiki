@@ -120,81 +120,81 @@ _todo_
 #### Divide
 _todo_
 
-## Low-Level Programming
+### Low-Level Programming
 
-### Base-2
+#### Base-2
 _todo_
 
-### Binary Code
+#### Binary Code
 Binary code is a term that most people have heard but very few truly understand it or how and why a computer uses it to execute logic in order to perform specific tasks. It is, with the exception of quantum computers, the only language that electronic devices can understand. So anything to do with computers like data input/output, processing and even drawing on your screen all use binary code to tell the device what to do and when to do it.
 
-### Truth Table
+#### Truth Table
 _todo_
 
-### Logic Gate
+#### Logic Gate
 _todo_
 
-### Half Adder
+#### Half Adder
 _todo_
 
-### Full Adder
+#### Full Adder
 _todo_
 
-### Interrupt
+#### Interrupt
 _todo_
 
-#### Hardware Interrupt
+##### Hardware Interrupt
 _todo_
 
-#### Software Interrupt
+##### Software Interrupt
 _todo_
 
-### Machine Code
+#### Machine Code
 _todo: binary_
 
-### Assembly Code
+#### Assembly Code
 _todo: translate_
 
-### Compiled Code
+#### Compiled Code
 _todo: transform_
 
-### Byte Code
+#### Byte Code
 _todo: adapter_
 
-### Interpreted Code
+#### Interpreted Code
 _todo: parser_
 
-### Stack vs Heap
+#### Stack vs Heap
 _todo: value vs reference type_
 
-### Variables
+#### Variables
 _todo: types of data_
 
-### Pointers
+#### Pointers
 _todo: memory addressing_
 
-### Conditions
+#### Conditions
 _todo: if, else if, else_
 
-### Loops
+#### Loops
 _todo: jumping to address_
 
-### Functions
+#### Functions
 _todo: jumping to address_
 
-### Class
+#### Class
 _todo: define variables, functions. Actually implement logic for functions_
 
-### Interface
+#### Interface
 _todo: define functions. Doesn't actually implement logic for functions only outlines their definitions_
 
-### Inheritance
+#### Inheritance
 _todo: polymorphism_
 
-### Package/Library
+#### Package/Library
 _todo: collection of routines_
 
-### Framework
+#### Framework
 _todo: collection of libraries_
 
 # Extras
