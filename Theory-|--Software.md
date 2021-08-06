@@ -452,9 +452,22 @@ _todo: https://www.youtube.com/watch?v=OmJ-4B-mS-Y_
 
 ## Security
 
+### Open Web Application Security Project (OWASP)
 ### Cross Site Request Forgery (CSRF)
 ### Cross Site Scripting (XSS)
-### Cross-Origin Resource Sharing 
+### Cross-Origin Resource Sharing (CORS)
+### Code Cave
+### Memory Leak Exploit
+### Distributed Denial Of Service (DDOS)
+### Sequential Identifiers
+_todo: don't use sequential identifiers in public facing data, like URLs
+### Hashing
+#### SHA512
+### Encryption
+#### Bcrypt
+#### TLS
+### HTTPS
+_todo: remember headers/parameter not encrypt_
 
 # Completion
 You should now know around 20% of software theory that you will use 80% of the time, so do continue to learn and grow your knowledge base in both theory and practice. You should have seen by now that your theory knowledge does eventually start contributing towards improving your practical implementations. In the same way that a rocket scientist uses math and simulations to validate concepts before actually spending millions of dollars to build and launch a rocket, we in software also have techniques that we use to maximise the value of our processes to avoid wasting time and money: viability studies, the sprint, KISS, YAGNI, 80/20 rule, agile/scrum, etc.
