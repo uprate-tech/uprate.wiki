@@ -457,7 +457,8 @@ You should now know around 20% of software theory that you will use 80% of the t
 # Extras
 
 ## Topics
-- Compression
+- Compression Algorithm
+- Sorting Algorithm
 
 ## Playlists
 - https://www.youtube.com/watch?v=tpIctyqH29Q&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo&index=2
