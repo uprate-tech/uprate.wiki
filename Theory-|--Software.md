@@ -34,7 +34,7 @@ The function of taking a simple concept and expanding on top of that knowledge t
 _todo: https://www.youtube.com/watch?v=p3q5zWCw8J4_
 
 ### Keyboard
-The Keyboard send information through to a keyboard controller and a AT-Keyboard jack on a AT-mainboard. The keyboard controller is a device that interfaces a keyboard to a computer. This then has a function that when a key is pressed and released it informs the computer. The keyboard controller then raises a interrupt as soon as the data from the keyboard arrives and the CPU can then handle the input. [1# So how does a PS/2 keyboard interface work?](https://www.youtube.com/watch?v=7aXbh9VUB3U&list=WL&index=2&ab_channel=BenEater) [2# Keyboard interface software](https://www.youtube.com/watch?v=dL0GO9SeBh0&ab_channel=BenEater) [[Wiki](https://en.wikipedia.org/wiki/Keyboard_controller_(computing))]
+The Keyboard send information through to a keyboard controller and a AT-Keyboard jack on a AT-mainboard. The keyboard controller is a device that interfaces a keyboard to a computer. This then has a function that when a key is pressed and released it informs the computer. The keyboard controller then raises a interrupt as soon as the data from the keyboard arrives and the CPU can then handle the input. [1# So how does a PS/2 keyboard interface work?](https://www.youtube.com/watch?v=7aXbh9VUB3U&list=WL&index=2&ab_channel=BenEater), [2# Keyboard interface software](https://www.youtube.com/watch?v=dL0GO9SeBh0&ab_channel=BenEater) [[Wiki](https://en.wikipedia.org/wiki/Keyboard_controller_(computing))]
 
 ### Mouse
 _todo_
