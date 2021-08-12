@@ -42,7 +42,7 @@ As explained with the keyboard above, the mouse works on the same concept. There
 Video Graphic Array(VGA) was the first introduced display. This receives signals from the video display controller, this signals then forms a display on the VGA interface which we as users then see. This signals are captured through a VGA adapter and the output are seen on the screen. [How VGA Works](https://www.youtube.com/watch?v=5exFKr-JJtg) [[Wiki](https://en.wikipedia.org/wiki/Video_Graphics_Array#Technical_details)]
 
 ### Disk
-_todo_
+A Disk, or Hard disk drive as known now, is an electro-magnetic data storage device. It stores data magnetically on a rotating platter coated with magnetic material, this then is paired with magnetic heads which read and write the data to the rotating disk. Data is accessed in a random-access manner. The data is stored on the hard drive as strings of bits that converted into magnetic current, and data is read by using a magnetic reader that converts its back to bits. [How do hard drives work?](https://www.youtube.com/watch?v=wteUW2sL7bc) [[Wiki](https://en.wikipedia.org/wiki/Hard_disk_drive)]
 
 ### Motherboard
 _todo_
