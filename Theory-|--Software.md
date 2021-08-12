@@ -45,8 +45,7 @@ Video Graphic Array(VGA) was the first introduced display. This receives signals
 A Disk, or Hard disk drive as known now, is an electro-magnetic data storage device. It stores data magnetically on a rotating platter coated with magnetic material, this then is paired with magnetic heads which read and write the data to the rotating disk. Data is accessed in a random-access manner. The data is stored on the hard drive as strings of bits that converted into magnetic current, and data is read by using a magnetic reader that converts its back to bits. [How do hard drives work?](https://www.youtube.com/watch?v=wteUW2sL7bc) [[Wiki](https://en.wikipedia.org/wiki/Hard_disk_drive)]
 
 ### Motherboard
-_todo_
-
+The Motherboard is the backbone of any Computer or digital device. It contains all the slots for the hardware/components that needs to be installed on the motherboard and makes communication between all this components possible through circuits on the board. The motherboard itself has no processing power, this is why it relays on other processors like the CPU and the GPU to do the actual work. The communication between all the components are possible through printed circuits on the board that send and receive signals. [What is a Motherboard](https://www.youtube.com/watch?v=nQIB5qcl3R8) [[Wiki](https://en.wikipedia.org/wiki/Motherboard)]
 ### Random Access Memory (RAM)(
 _todo_
 
