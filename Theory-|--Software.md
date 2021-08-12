@@ -37,8 +37,7 @@ _todo: https://www.youtube.com/watch?v=p3q5zWCw8J4_
 The Keyboard send information through to a keyboard controller and a AT-Keyboard jack on a AT-mainboard. The keyboard controller is a device that interfaces a keyboard to a computer. This then has a function that when a key is pressed and released it informs the computer. The keyboard controller then raises a interrupt as soon as the data from the keyboard arrives and the CPU can then handle the input. [1# So how does a PS/2 keyboard interface work?](https://www.youtube.com/watch?v=7aXbh9VUB3U&list=WL&index=2&ab_channel=BenEater), [2# PS/2 Keyboard Read Out](https://www.youtube.com/watch?v=waeLQvtQZoU&ab_channel=Slu4) [[Wiki](https://en.wikipedia.org/wiki/Keyboard_controller_(computing))]
 
 ### Mouse
-_todo_
-
+As explained with the keyboard above, the mouse works on the same concept. There is a light sensor in the mouse, that then tracks the movement of the mouse on a x-and-y axis. This movement is then represented by light. This light then comes in the form of light and dark spots, which then is converted into binary. Newer mice turns this movement into electronic signals that in turn are used to move the pointer. A interrupt is also triggered by a controller which then gives the input to the CPU to handle, and to preform output, which we as users see. [How the Computer Mouse Works](https://www.youtube.com/watch?v=F8cpLd6KJWI) [[Wiki](https://en.wikipedia.org/wiki/Computer_mouse#Operation)]
 ### Screen
 _todo_
 
