@@ -39,7 +39,7 @@ The Keyboard send information through to a keyboard controller and a AT-Keyboard
 ### Mouse
 As explained with the keyboard above, the mouse works on the same concept. There is a light sensor in the mouse, that then tracks the movement of the mouse on a x-and-y axis. This movement is then represented by light. This light then comes in the form of light and dark spots, which then is converted into binary. Newer mice turns this movement into electronic signals that in turn are used to move the pointer. A interrupt is also triggered by a controller which then gives the input to the CPU to handle, and to preform output, which we as users see. [How the Computer Mouse Works](https://www.youtube.com/watch?v=F8cpLd6KJWI) [[Wiki](https://en.wikipedia.org/wiki/Computer_mouse#Operation)]
 ### Screen
-_todo_
+Video Graphic Array(VGA) was the first introduced display. This receives signals from the video display controller, which then convert the signal that was send to a interface. This signals then forms a display on the VGA interface which we as users then see. This signals are captured through a VGA adapter and the output are seen on the screen. [How VGA Works](https://www.youtube.com/watch?v=5exFKr-JJtg) [[Wiki](https://en.wikipedia.org/wiki/Video_Graphics_Array#Technical_details)]
 
 ### Disk
 _todo_
