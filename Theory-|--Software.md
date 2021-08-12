@@ -46,8 +46,8 @@ A Disk, or Hard disk drive as known now, is an electro-magnetic data storage dev
 
 ### Motherboard
 The Motherboard is the backbone of any Computer or digital device. It contains all the slots for the hardware/components that needs to be installed on the motherboard and makes communication between all this components possible through circuits on the board. The motherboard itself has no processing power, this is why it relays on other processors like the CPU and the GPU to do the actual work. The communication between all the components are possible through printed circuits on the board that send and receive signals. [What is a Motherboard](https://www.youtube.com/watch?v=nQIB5qcl3R8) [[Wiki](https://en.wikipedia.org/wiki/Motherboard)]
-### Random Access Memory (RAM)(
-_todo_
+### Random Access Memory (RAM)
+RAM is a temporary memory that can be read and changes at any giving moment. This stores data and machine code. RAM only works when the computer or device has power, as soon as the power is cut all the data on the RAM, that was not stored on your permanent memory like your hard drive, is then lost. The data stored is small amounts of data the CPU and the GPU need to access quickly so the computer runs smoothly. [What Is RAM and What Does It Do?](https://www.youtube.com/watch?v=-aQOv3T7P8E) [[Wiki](https://en.wikipedia.org/wiki/Random-access_memory)]
 
 ### Central Processing Unit (CPU)
 _todo_
