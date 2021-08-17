@@ -37,6 +37,3 @@ Engineers quickly found that electric circuits started growing to massive sizes 
 
 ### Breadboard
 Since breadboards are used very often in electronics explanations it is very advantageous to know how they work. [How to Use a Breadboard](https://www.youtube.com/watch?v=6WReFkfrUIk) [[Wiki](https://en.wikipedia.org/wiki/Breadboard)]
-
-### Machine Code
-_todo: how the circuits execute programming logic | https://youtu.be/FZGugFqdr60
