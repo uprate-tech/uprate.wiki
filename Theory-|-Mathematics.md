@@ -17,6 +17,9 @@
 * [Order Of Operations](https://www.youtube.com/watch?v=dAgfnK528RA)
 * [Decimal Arithmetic](https://youtu.be/kwh4SD1ToFc)
 
+### Simplification
+  * [Scientific Notation](https://youtu.be/bXkewQ7WEdI)
+
 ## Basics
 
 ### [Exponents](https://youtu.be/-zUmvpkhvW8)
@@ -44,4 +47,3 @@
   * [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
   * [Simplifying Fractions](https://youtu.be/AtBUQH8Tkqc)
   * [Conventions](https://youtu.be/2mejAHKMBiM)
-  * [Scientific Notation](https://youtu.be/bXkewQ7WEdI)
