@@ -52,8 +52,8 @@
 ### Statistics
 _todo: _
 
-#### Logarithm
-_todo: _
+* [Logarithm: Part 1](https://youtu.be/ntBWrcbAhaY)
+* [Logarithm: Part 2](https://youtu.be/MEAwyRUsX2o)
 
 #### Big O Notation
 _todo: _
