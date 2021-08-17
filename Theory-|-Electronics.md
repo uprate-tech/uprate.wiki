@@ -22,9 +22,6 @@ The capacitor is very commonly used in all types of electronic circuits, both fo
 ### Transistor
 The most common component used in computer systems is the transistor, and the reason for this is it's ability to quickly turn on and off based on an input signal. [Transistors Explained](https://www.youtube.com/watch?v=J4oO7PT_nzQ) [[Wiki](https://en.wikipedia.org/wiki/Transistor)]
 
-### Breadboards
-Since breadboards are used very often in electronics explanations it is very advantageous to know how they work. [How to Use a Breadboard](https://www.youtube.com/watch?v=6WReFkfrUIk) [[Wiki](https://en.wikipedia.org/wiki/Breadboard)]
-
 ### Logic Gate
 We can connect multiple transistors in specific ways to control the flow of electricity given signals onto the appropriate transistor base pins, connecting transistors in this way is known as a logic gate. There are many different types of logic gates, but for now, I just want you to focus on understanding the AND gate in particular. [Making logic gates from transistors](https://www.youtube.com/watch?v=sTu3LwpF6XI) [[Wiki](https://en.wikipedia.org/wiki/AND_gate)]
 
@@ -34,5 +31,12 @@ In order to control the flow of the electricity in an electronic circuit we send
 ### System Bus
 We can connect multiple logic gates in specific ways to control the flow of electricity in and out of multiple circuits, which is more commonly known as a system bus. A system bus is made up three parts, namely the: address bus, data bus and control bus. The address bus selects the target circuit containing the required logic (divide). The data bus sets the values for the target circuit's logic (dividend number and divisor number). The control bus tells the target circuit to execute its logic (to divide the dividend number by the divisor number and return the result) and then signal back once the logic has been executed so that we may retrieve the result/error. This is the foundation of how RAM stores/retrieves data and how the CPU executes a specific command and retrieves the result/error. [Registers and RAM](https://www.youtube.com/watch?v=fpnE6UAfbtU&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo&index=7) [[Wiki](https://en.wikipedia.org/wiki/System_bus)]
 
+### Integrated Circuit (IC)
+Engineers quickly found that electric circuits started growing to massive sizes and most of it seemed to contain patterns within. So emerged the idea of mass producing reusable circuits as blocks, a.k.a integrated circuits, and then just linking up multiple of these blocks to form fully functional logic circuits which reduced size, reduced cost and increase time to deliver.
+[Integrated Circuits & Moore's Law](https://www.youtube.com/watch?v=6-tKOHICqrI) [[Wiki]](https://en.wikipedia.org/wiki/Integrated_circuit)
+
+### Breadboard
+Since breadboards are used very often in electronics explanations it is very advantageous to know how they work. [How to Use a Breadboard](https://www.youtube.com/watch?v=6WReFkfrUIk) [[Wiki](https://en.wikipedia.org/wiki/Breadboard)]
+
 ### Machine Code
-_todo: how the circuits execute programming logic | https://youtu.be/FZGugFqdr60_
+_todo: how the circuits execute programming logic | https://youtu.be/FZGugFqdr60
