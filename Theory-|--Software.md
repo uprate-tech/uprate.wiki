@@ -63,15 +63,6 @@ The function of taking a simple concept and expanding on top of that knowledge t
 - [Mixed Numbers](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#mixed-numbers)
 - [Simplification](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#simplification)
 
-### Statistics
-_todo: _
-
-#### Logarithm
-_todo: _
-
-#### Big O Notation
-_todo: _
-
 ## Programming: Binary, Machine and Application Level Programming
 
 ### Base-2
