@@ -33,23 +33,33 @@ The function of taking a simple concept and expanding on top of that knowledge t
 
 ## [Hardware](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware) : [Fundamentals](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware)
 
+- [Keyboard](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#keyboard)
+- [Mouse](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#mouse)
+- [Display](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#display)
+- [Disk](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#disk)
+- [Motherboard](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#motherboard)
+- [Random Access Memory (RAM)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#random-access-memory-ram)
+- [Central Processing Unit (CPU)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#central-processing-unit-cpu)
+- [Floating-point Unit (FPU)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#floating-point-unit-fpu)
+- [Graphics Processing Unit (GPU)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#graphics-processing-unit-gpu)
+
+## [Operating System](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System) : [Operating System](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware)
+
 - [Basic Input/Output System (BIOS)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#basic-inputoutput-system-bios)
 - [Power-On Self Test (POST)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#power-on-self-test-post)
 - [Boot Sector](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#boot-sector)
 - [Kernel](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#kernel)
 - [Drivers](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#drivers)
 
-## [Operating System](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System) : [Operating System](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware)
-
 # Low-Level
 
 ## [Mathematics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics): [Basics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#basics)
 
-* [Exponents](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#exponents)
-* [Roots](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#roots)
-* [Fractions](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#fractions)
-* [Mixed Numbers](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#mixed-numbers)
-* [Simplification](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#simplification)
+- [Exponents](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#exponents)
+- [Roots](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#roots)
+- [Fractions](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#fractions)
+- [Mixed Numbers](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#mixed-numbers)
+- [Simplification](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#simplification)
 
 ### Statistics
 _todo: _
