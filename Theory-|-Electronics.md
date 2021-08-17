@@ -23,7 +23,7 @@ The capacitor is very commonly used in all types of electronic circuits, both fo
 The most common component used in computer systems is the transistor, and the reason for this is it's ability to quickly turn on and off based on an input signal. [Transistors Explained](https://www.youtube.com/watch?v=J4oO7PT_nzQ) [[Wiki](https://en.wikipedia.org/wiki/Transistor)]
 
 ### Breadboards
-Since breadboards are used very often in electronics explanations, so is a great piece of foundation level knowledge since it will apply much more in future knowledge building. [How to Use a Breadboard](https://www.youtube.com/watch?v=6WReFkfrUIk) [[Wiki](https://en.wikipedia.org/wiki/Breadboard)]
+Since breadboards are used very often in electronics explanations it is very advantageous to know how they work. [How to Use a Breadboard](https://www.youtube.com/watch?v=6WReFkfrUIk) [[Wiki](https://en.wikipedia.org/wiki/Breadboard)]
 
 ### Logic Gate
 We can connect multiple transistors in specific ways to control the flow of electricity given signals onto the appropriate transistor base pins, connecting transistors in this way is known as a logic gate. There are many different types of logic gates, but for now, I just want you to focus on understanding the AND gate in particular. [Making logic gates from transistors](https://www.youtube.com/watch?v=sTu3LwpF6XI) [[Wiki](https://en.wikipedia.org/wiki/AND_gate)]
