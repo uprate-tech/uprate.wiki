@@ -39,6 +39,7 @@ The function of taking a simple concept and expanding on top of that knowledge t
 - [Disk](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#disk)
 - [Motherboard](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#motherboard)
 - [Random Access Memory (RAM)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#random-access-memory-ram)
+- [Instruction Set Architectures (ISA)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#instruction-set-architectures-isa)
 - [Central Processing Unit (CPU)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#central-processing-unit-cpu)
 - [Floating-point Unit (FPU)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#floating-point-unit-fpu)
 - [Graphics Processing Unit (GPU)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#graphics-processing-unit-gpu)
