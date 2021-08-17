@@ -22,7 +22,7 @@ The Motherboard is the backbone of any Computer or digital device. It contains a
 ### Random Access Memory (RAM)
 RAM is a temporary memory that can be read and changes at any giving moment. This stores data and machine code. RAM only works when the computer or device has power, as soon as the power is cut all the data on the RAM, that was not stored on your permanent memory like your hard drive, is then lost. The data stored is small amounts of data the CPU and the GPU need to access quickly so the computer runs smoothly. [What Is RAM and What Does It Do?](https://www.youtube.com/watch?v=-aQOv3T7P8E) [[Wiki](https://en.wikipedia.org/wiki/Random-access_memory)]
 
-### Instruction Set Architectures
+### Instruction Set Architectures (ISA)
 An instruction set is the layer of physical components that are set out in such a way that a program may utilise in order to execute useful electronic circuits to do a sequence of operations in order to form complex behaviour in the computer.
 [Instruction Set Architectures](https://www.youtube.com/watch?v=1KTW32xSs_k) [[Wiki](https://en.wikipedia.org/wiki/Instruction_set_architecture)]
 
