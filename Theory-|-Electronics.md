@@ -33,7 +33,7 @@ We can connect multiple logic gates in specific ways to control the flow of elec
 
 ### Integrated Circuit (IC)
 Engineers quickly found that electric circuits started growing to massive sizes and most of it seemed to contain patterns within. So emerged the idea of mass producing reusable circuits as blocks, a.k.a integrated circuits, and then just linking up multiple of these blocks to form fully functional logic circuits which reduced size, reduced cost and increase time to deliver.
-[Integrated Circuits & Moore's Law](https://www.youtube.com/watch?v=6-tKOHICqrI) [[Wiki]](https://en.wikipedia.org/wiki/Integrated_circuit)
+[Integrated Circuits & Moore's Law](https://www.youtube.com/watch?v=6-tKOHICqrI) [[Wiki](https://en.wikipedia.org/wiki/Integrated_circuit)]
 
 ### Breadboard
 Since breadboards are used very often in electronics explanations it is very advantageous to know how they work. [How to Use a Breadboard](https://www.youtube.com/watch?v=6WReFkfrUIk) [[Wiki](https://en.wikipedia.org/wiki/Breadboard)]
