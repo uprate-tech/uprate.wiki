@@ -47,3 +47,13 @@
   * [Prime Factorization](https://youtu.be/XGbOiYhHY2c)
   * [Simplifying Fractions](https://youtu.be/AtBUQH8Tkqc)
   * [Conventions](https://youtu.be/2mejAHKMBiM)
+
+
+### Statistics
+_todo: _
+
+#### Logarithm
+_todo: _
+
+#### Big O Notation
+_todo: _
