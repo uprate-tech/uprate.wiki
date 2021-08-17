@@ -51,7 +51,10 @@
 
 ### Statistics
 _todo: _
+* Percentages
+* Ratios
 
+### Logarithm
 * [Logarithm: Part 1](https://youtu.be/ntBWrcbAhaY)
 * [Logarithm: Part 2](https://youtu.be/MEAwyRUsX2o)
 
