@@ -13,7 +13,8 @@ The first and most important rule of truly understanding any subject matter is t
 ## [Abstraction](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Abstraction)
 The function of taking a simple concept and expanding on top of that knowledge to form a more complex concept until it is understood and becomes simple. Then we can take that second, now simple, concept and expand on that to form a more complex concept until it is understood and becomes simple. And then repeating this again and again infinitely until we have uncovered the very fabric of life, physics, mathematics and the universe as a whole.
 
-## [Mathematics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics): [Fundamentals](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#fundamentals)
+## [Mathematics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics): [Fundamentals](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics)
+
 - [Numeracy](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#numeracy)
 - [Arithmetic](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#arithmetic)
 
@@ -30,8 +31,15 @@ The function of taking a simple concept and expanding on top of that knowledge t
 - [System Bus](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Electronics#system-bus)
 - [Machine Code](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Electronics#machine-code)
 
-## [Hardware](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware)
-## [Operating System](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System)
+## [Hardware](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware) : [Fundamentals](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware)
+
+- [Basic Input/Output System (BIOS)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#basic-inputoutput-system-bios)
+- [Power-On Self Test (POST)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#power-on-self-test-post)
+- [Boot Sector](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#boot-sector)
+- [Kernel](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#kernel)
+- [Drivers](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#drivers)
+
+## [Operating System](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System) : [Operating System](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware)
 
 # Low-Level
 
