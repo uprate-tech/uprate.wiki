@@ -100,7 +100,7 @@ _todo_
 _todo_
 
 ### Machine Code
-_todo: binary_
+_todo: binary | https://www.youtube.com/watch?v=HWpi9n2H3kE_
 
 ### Assembly Code
 _todo: translate_
