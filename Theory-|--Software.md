@@ -62,6 +62,7 @@ The function of taking a simple concept and expanding on top of that knowledge t
 - [Fractions](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#fractions)
 - [Mixed Numbers](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#mixed-numbers)
 - [Simplification](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#simplification)
+- [Statistics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics#statistics)
 
 ## Programming: Binary, Machine and Application Level Programming
 
