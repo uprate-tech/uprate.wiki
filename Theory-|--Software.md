@@ -43,7 +43,7 @@ The function of taking a simple concept and expanding on top of that knowledge t
 - [Floating-point Unit (FPU)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#floating-point-unit-fpu)
 - [Graphics Processing Unit (GPU)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware#graphics-processing-unit-gpu)
 
-## [Operating System](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System) : [Operating System](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware)
+## [Operating System](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System) : [Fundamentals](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware)
 
 - [Basic Input/Output System (BIOS)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#basic-inputoutput-system-bios)
 - [Power-On Self Test (POST)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#power-on-self-test-post)
