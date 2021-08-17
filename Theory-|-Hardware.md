@@ -1,6 +1,6 @@
 # Hardware
-_todo: https://www.youtube.com/watch?v=p3q5zWCw8J4_
-also read up on [electronics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Electronics) first
+The main purpose of all hardware is to convert signals or data from the physical space into the virtual space and vice-versa.
+[How a computer works](https://www.youtube.com/watch?v=p3q5zWCw8J4) [[Wiki](https://en.wikipedia.org/wiki/Computer_hardware)]
 
 ## Fundamentals
 
