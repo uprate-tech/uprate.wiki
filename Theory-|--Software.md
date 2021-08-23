@@ -73,7 +73,7 @@ _todo: https://www.youtube.com/watch?v=irljV4SFGd4_
 Binary code is a term that most people have heard but very few truly understand it or how and why a computer uses it to execute logic in order to perform specific tasks. It is, with the exception of quantum computers, the only language that electronic devices can understand. So anything to do with computers like data input/output, processing and even drawing on your screen all use binary code to tell the device what to do and when to do it.
 
 ### Truth Table
-_todo_
+A Truth Table is a mathematical table thats used in logic, specifically in connection with boolean values and functions. This table gives all the functional valuess of a logical expression on each of its functional arguments, meaning it shows all the possible outcomes for the combinations that can be used. Its mainly used to show wheter a expression is true or false. [Truth Tables Tutorial](https://www.youtube.com/watch?v=VCEYeB3bRW0) [[Wiki](https://en.wikipedia.org/wiki/Truth_table)]
 
 ### Logic Gate
 _todo_
