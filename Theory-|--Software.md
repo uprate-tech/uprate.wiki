@@ -77,7 +77,7 @@ Binary code is a term that most people have heard but very few truly understand 
 A Truth Table is a mathematical table that is used in logic, specifically in connection with Boolean values and functions. This table gives all the functional values of a logical expression on each of its functional arguments, meaning it shows all the possible outcomes for the combinations that can be used. Its mainly used to show whether a expression is true or false. [Truth Tables Tutorial](https://www.youtube.com/watch?v=VCEYeB3bRW0) [[Wiki](https://en.wikipedia.org/wiki/Truth_table)]
 
 ### Logic Gate
-_todo_
+The logic gate is an model of computation or a physical device implementing and boolean function. There is a spesific logical operation that is performed on one or more binary inputs that produce a single binary output. There are a lot of types, some of the types thats mostly used is the AND-gate and also the OR-gate. [Boolean Logic & Logic Gates: Crash Course Computer Science](https://www.youtube.com/watch?v=gI-qXk7XojA) [[Wiki](https://en.wikipedia.org/wiki/Logic_gate)]
 
 ### Half Adder
 _todo_
