@@ -68,7 +68,7 @@ The function of taking a simple concept and expanding on top of that knowledge t
 
 ### Base-2
 In the Base-2 binary system there are two digits mainly used namely 0 and 1. The binary system mentioned here is often used in computer programming. Because of its easy implementation it is used in digital electronic circuits using logic gates.
-[Base 2 (Binary Number System, Conversions & Arithmetic)](https://www.youtube.com/watch?v=irljV4SFGd4) [[Wiki}(https://en.wikipedia.org/wiki/Binary_number)]
+[Binary Number System, Conversions & Arithmetic](https://www.youtube.com/watch?v=irljV4SFGd4) [[Wiki](https://en.wikipedia.org/wiki/Binary_number)]
 
 ### Binary Code
 Binary code is a term that most people have heard but very few truly understand it or how and why a computer uses it to execute logic in order to perform specific tasks. It is, with the exception of quantum computers, the only language that electronic devices can understand. So anything to do with computers like data input/output, processing and even drawing on your screen all use binary code to tell the device what to do and when to do it.
