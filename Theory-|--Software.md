@@ -67,13 +67,14 @@ The function of taking a simple concept and expanding on top of that knowledge t
 ## Programming: Binary, Machine and Application Level Programming
 
 ### Base-2
-_todo: https://www.youtube.com/watch?v=irljV4SFGd4_
+In the Base-2 binary system there are two digits mainly used namely 0 and 1. The binary system mentioned here is often used in computer programming. Because of its easy implementation it is used in digital electronic circuits using logic gates.
+[Base 2 (Binary Number System, Conversions & Arithmetic)](https://www.youtube.com/watch?v=irljV4SFGd4)[[Wiki}(https://en.wikipedia.org/wiki/Binary_number)]
 
 ### Binary Code
 Binary code is a term that most people have heard but very few truly understand it or how and why a computer uses it to execute logic in order to perform specific tasks. It is, with the exception of quantum computers, the only language that electronic devices can understand. So anything to do with computers like data input/output, processing and even drawing on your screen all use binary code to tell the device what to do and when to do it.
 
 ### Truth Table
-A Truth Table is a mathematical table thats used in logic, specifically in connection with boolean values and functions. This table gives all the functional valuess of a logical expression on each of its functional arguments, meaning it shows all the possible outcomes for the combinations that can be used. Its mainly used to show wheter a expression is true or false. [Truth Tables Tutorial](https://www.youtube.com/watch?v=VCEYeB3bRW0) [[Wiki](https://en.wikipedia.org/wiki/Truth_table)]
+A Truth Table is a mathematical table that is used in logic, specifically in connection with Boolean values and functions. This table gives all the functional values of a logical expression on each of its functional arguments, meaning it shows all the possible outcomes for the combinations that can be used. Its mainly used to show whether a expression is true or false. [Truth Tables Tutorial](https://www.youtube.com/watch?v=VCEYeB3bRW0) [[Wiki](https://en.wikipedia.org/wiki/Truth_table)]
 
 ### Logic Gate
 _todo_
