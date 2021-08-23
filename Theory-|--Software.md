@@ -80,7 +80,7 @@ A Truth Table is a mathematical table that is used in logic, specifically in con
 The logic gate is an model of computation or a physical device implementing and boolean function. There is a spesific logical operation that is performed on one or more binary inputs that produce a single binary output. There are a lot of types, some of the types thats mostly used is the AND-gate and also the OR-gate. [Boolean Logic & Logic Gates: Crash Course Computer Science](https://www.youtube.com/watch?v=gI-qXk7XojA) [[Wiki](https://en.wikipedia.org/wiki/Logic_gate)]
 
 ### Half Adder
-_todo_
+Adder are used in digital circuits and perform addition of numbers, and are used in the arithmetic logic units or ALU. They are also used in the other parts of the processor where they can be used to calculate addresses, increment and decrement operators and similar operations. The Half adder adds two single binary digits and have two outputs, the sum and carry. The carry signal is the overflow to the next binary digit of a multi-digit addition. It also uses logical gates to perform the specific task. [Half Adder](https://www.youtube.com/watch?v=thkTzdnkL5U)  [[Wiki](https://en.wikipedia.org/wiki/Adder_(electronics))]
 
 ### Full Adder
 _todo_
