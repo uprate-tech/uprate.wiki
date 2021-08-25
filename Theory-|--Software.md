@@ -83,7 +83,8 @@ The logic gate is an model of computation or a physical device implementing and 
 Adder are used in digital circuits and perform addition of numbers, and are used in the arithmetic logic units or ALU. They are also used in the other parts of the processor where they can be used to calculate addresses, increment and decrement operators and similar operations. The Half adder adds two single binary digits and have two outputs, the sum and carry. The carry signal is the overflow to the next binary digit of a multi-digit addition after the Sum of the binaries was performed. It also uses logical gates to perform the specific task. [Half Adder](https://www.youtube.com/watch?v=thkTzdnkL5U)  [[Wiki](https://en.wikipedia.org/wiki/Adder_(electronics))]
 
 ### Full Adder
-_todo_
+As explained above what a adder is and the functions, now lets have a look at the Full Adder. The Full Adder adds binary numbers and accounts for values thats been carried in as well as out. A one-bit full-adder adds three one-bit numbers, often written as A, B, and C, and B are the operands, and Cin is a bit carried in from the previous less-significant stage. A full adder can be implemented using NAND gates. [What is Full Adder](https://www.youtube.com/watch?v=m0C3-JWWvcc&ab_channel=PracticalNinjas) [[Wiki](https://en.wikipedia.org/wiki/Adder_(electronics))]
+
 
 ### Interrupt
 _todo_
