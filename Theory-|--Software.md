@@ -90,10 +90,10 @@ As explained above what a adder is and the functions, now lets have a look at th
 An Interrupt is triggerd by the processor in a computer when a event is in need of action. An interrupt condition alerts the processor and serves as a request for the processor to interrupt the currently executing code when permitted, so that the event can be processed in a timely manner. [An Introduction to Interrupts](https://en.wikipedia.org/wiki/Interrupt) [[Wiki](https://en.wikipedia.org/wiki/Interrupt#Hardware_interrupts)]
 
 #### Hardware Interrupt
-_todo_
+[[Wiki](https://en.wikipedia.org/wiki/Interrupt#Hardware_interrupts)]
 
 #### Software Interrupt
-_todo_
+[[Wiki](https://en.wikipedia.org/wiki/Interrupt#Software_interrupts)]
 
 ### Machine Code
 _todo: binary | https://www.youtube.com/watch?v=HWpi9n2H3kE_
