@@ -119,7 +119,7 @@ What is heap?
 The heap is a memory used by programming languages to store global variables. By default, all global variable are stored in heap memory space. It supports Dynamic memory allocation. The heap is not managed automatically for you and is not as tightly managed by the CPU. It is more like a free-floating region of memory.[What is heap?](https://www.youtube.com/watch?v=IX3fDYz0WyM) [[Wiki](https://en.wikipedia.org/wiki/Heap_(data_structure))]
 
 ### Variables
-_todo: types of data_
+A variable is a memory location. It has a name that is associated with that location. The memory location is used to hold data. The key difference when comparing a constant to a variable is that the value associated with a variable name may change during program execution. Variables are data values that can change when the user is asked a question, for example, their age. Variables may change during program execution.[What are variables?](https://www.youtube.com/watch?v=ghCbURMWBD8) [[Wiki](https://en.wikipedia.org/wiki/Variable_(computer_science)#:~:text=In%20computer%20programming%2C%20a%20variable,and%20etc...).)]
 
 ### Pointers
 _todo: memory addressing_
