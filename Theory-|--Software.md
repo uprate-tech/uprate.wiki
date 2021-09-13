@@ -96,7 +96,7 @@ A hardware interrupt is an electronic alerting signal sent to the processor from
 A software interrupt is a type of interrupt that is caused either by a special instruction in the instruction set or by an exceptional condition in the processor itself. A software interrupt is invoked by software, unlike a hardware interrupt, and is considered one of the ways to communicate with the kernel or to invoke system calls, especially during error or exception handling. A software interrupt is an interrupt that is caused by software, usually by a program in user mode. [What is a software interrupt?](https://www.youtube.com/watch?v=KqgMGZyiLnU) [[Wiki](https://en.wikipedia.org/wiki/Interrupt#Software_interrupts)]
 
 ### Machine Code
-_todo: binary | https://www.youtube.com/watch?v=HWpi9n2H3kE_
+Machine code is sometimes referred to as machine language or object code, machine code is a collection of binary digits or bits that the computer reads and interprets. Machine code is the only language a computer is capable of understanding. Binary code is how computers communicate and represent data; letters, numbers, and pictures, basically everything that you see on a computer is made up of different combinations of 0's and 1's. [What is machine code?](https://www.youtube.com/watch?v=HWpi9n2H3kE_) [[Wiki](https://en.wikipedia.org/wiki/Machine_code)]
 
 ### Assembly Code
 _todo: translate_
