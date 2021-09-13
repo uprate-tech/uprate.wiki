@@ -90,10 +90,10 @@ As explained above what a adder is and the functions, now lets have a look at th
 An Interrupt is triggerd by the processor in a computer when a event is in need of action. An interrupt condition alerts the processor and serves as a request for the processor to interrupt the currently executing code when permitted, so that the event can be processed in a timely manner. [An Introduction to Interrupts](https://en.wikipedia.org/wiki/Interrupt) [[Wiki](https://en.wikipedia.org/wiki/Interrupt#Hardware_interrupts)]
 
 #### Hardware Interrupt
-[Hardware Interrupt](https://www.youtube.com/watch?v=DlEa8kd7n3Q&ab_channel=BenEater) [[Wiki](https://en.wikipedia.org/wiki/Interrupt#Hardware_interrupts)]
+A hardware interrupt is an electronic alerting signal sent to the processor from an external device, like a disk controller or an external hardware device. For example, when we press a key on the keyboard or move the mouse, they trigger hardware interrupts which cause the processor to read the keystroke or mouse position. [Hardware Interrupt](https://www.youtube.com/watch?v=DlEa8kd7n3Q&ab_channel=BenEater) [[Wiki](https://en.wikipedia.org/wiki/Interrupt#Hardware_interrupts)]
 
 #### Software Interrupt
-[[Wiki](https://en.wikipedia.org/wiki/Interrupt#Software_interrupts)]
+A software interrupt is a type of interrupt that is caused either by a special instruction in the instruction set or by an exceptional condition in the processor itself. A software interrupt is invoked by software, unlike a hardware interrupt, and is considered one of the ways to communicate with the kernel or to invoke system calls, especially during error or exception handling. A software interrupt is an interrupt that is caused by software, usually by a program in user mode. [What is a software interrupt?](https://www.youtube.com/watch?v=KqgMGZyiLnU) [[Wiki](https://en.wikipedia.org/wiki/Interrupt#Software_interrupts)]
 
 ### Machine Code
 _todo: binary | https://www.youtube.com/watch?v=HWpi9n2H3kE_
