@@ -113,10 +113,10 @@ Interpreted code, also known as an interpreted language is a programming languag
 
 ### Stack vs Heap
 What is stack?
-A stack is a special area of computer’s memory which stores temporary variables created by a function. In stack, variables are declared, stored and initialized during runtime. It is a temporary storage memory. When the computing task is complete, the memory of the variable will be automatically erased. The stack section mostly contains methods, local variable, and reference variables.[What is stack?](https://www.youtube.com/watch?v=FNZ5o9S9prU) [[Wiki](https://en.wikipedia.org/wiki/Stack_abstract_data_type)]
+A stack is a special area of computer’s memory which stores temporary variables created by a function. In stack, variables are declared, stored and initialized during runtime. It is a temporary storage memory. When the computing task is complete, the memory of the variable will be automatically erased. The stack section mostly contains methods, local variable, and reference variables.[What is stack?](https://www.youtube.com/watch?v=FNZ5o9S9prU) [[Wiki]()]
 
 What is heap? 
-The heap is a memory used by programming languages to store global variables. By default, all global variable are stored in heap memory space. It supports Dynamic memory allocation. The heap is not managed automatically for you and is not as tightly managed by the CPU. It is more like a free-floating region of memory.[What is heap?](https://www.youtube.com/watch?v=IX3fDYz0WyM) [[Wiki](https://en.wikipedia.org/wiki/Heap_data_structure)]
+The heap is a memory used by programming languages to store global variables. By default, all global variable are stored in heap memory space. It supports Dynamic memory allocation. The heap is not managed automatically for you and is not as tightly managed by the CPU. It is more like a free-floating region of memory.[What is heap?](https://www.youtube.com/watch?v=IX3fDYz0WyM) [[Wiki](https://en.wikipedia.org/wiki/Heap_(data_structure))]
 
 ### Variables
 _todo: types of data_
