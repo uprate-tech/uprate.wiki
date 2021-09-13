@@ -99,19 +99,24 @@ A software interrupt is a type of interrupt that is caused either by a special i
 Machine code is sometimes referred to as machine language or object code, machine code is a collection of binary digits or bits that the computer reads and interprets. Machine code is the only language a computer is capable of understanding. Binary code is how computers communicate and represent data; letters, numbers, and pictures, basically everything that you see on a computer is made up of different combinations of 0's and 1's. [What is machine code?](https://www.youtube.com/watch?v=HWpi9n2H3kE_) [[Wiki](https://en.wikipedia.org/wiki/Machine_code)]
 
 ### Assembly Code
-_todo: translate_
+An assembly language is a programming language that can be used to directly tell the computer what to do. An assembly language is almost exactly like the machine code that a computer can understand, except that it uses words in place of numbers.[What is assembly code?](https://www.youtube.com/watch?v=DqDNlRQ70HM) [[Wiki](https://en.wikipedia.org/wiki/Assembly_language)]
 
 ### Compiled Code
-_todo: transform_
+Compiled code is a set of files that must be linked together and with one master list of steps in order for it to run as a program. It is basically a programming language whose implementations are typically compilers (translators that generate machine code from source code), and not interpreters (step-by-step executors of source code, where no pre-runtime translation takes place). [What is compiled code?](https://www.youtube.com/watch?v=p0-qgrcd7H8) [[Wiki](https://en.wikipedia.org/wiki/Compiled_language)]
+
 
 ### Byte Code
-_todo: adapter_
+Bytecode is program code that has been compiled from source code into low-level code designed for a software interpreter. It may be executed by a virtual machine (such as a JVM) or further compiled into machine code, which is recognized by the processor. It is an object-oriented programming (OOP) code compiled to run on a virtual machine (VM) instead of a central processing unit (CPU). [What is byte code?](https://www.youtube.com/watch?v=MfTS9u57c3I) [[Wiki](https://en.wikipedia.org/wiki/Bytecode)]
 
 ### Interpreted Code
-_todo: parser_
+Interpreted code, also known as an interpreted language is a programming language which is generally interpreted, without compiling a program into machine instructions. It is one where the instructions are not directly executed by the target machine, but instead read and executed by some other program. In this language, once the program is compiled it is expressed in the instructions of the target machine. [What is interpreted code?](https://www.youtube.com/watch?v=SHlKqXz0EwM) [[Wiki](https://en.wikipedia.org/wiki/Interpreter_(computing))]
 
 ### Stack vs Heap
-_todo: value vs reference type_
+What is stack?
+A stack is a special area of computer’s memory which stores temporary variables created by a function. In stack, variables are declared, stored and initialized during runtime. It is a temporary storage memory. When the computing task is complete, the memory of the variable will be automatically erased. The stack section mostly contains methods, local variable, and reference variables.[What is stack?](https://www.youtube.com/watch?v=FNZ5o9S9prU) [[Wiki](https://en.wikipedia.org/wiki/Stack_(abstract_data_type)]
+
+What is heap? 
+The heap is a memory used by programming languages to store global variables. By default, all global variable are stored in heap memory space. It supports Dynamic memory allocation. The heap is not managed automatically for you and is not as tightly managed by the CPU. It is more like a free-floating region of memory.[What is heap?](https://www.youtube.com/watch?v=IX3fDYz0WyM) [[Wiki](https://en.wikipedia.org/wiki/Heap_(data_structure)]
 
 ### Variables
 _todo: types of data_
