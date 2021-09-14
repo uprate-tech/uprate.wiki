@@ -92,7 +92,7 @@ _coming soon_
 
 ### Scrum
 
-https://www.youtube.com/watch?v=xcC0LmkzG9g
+https://www.youtube.com/watch?v=XU0llRltyFM
 
 https://www.youtube.com/watch?v=xcC0LmkzG9g
 
