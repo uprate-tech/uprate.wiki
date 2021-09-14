@@ -90,6 +90,12 @@ _coming soon_
 ### Quick Wins
 _coming soon_
 
+### Scrum
+
+https://www.youtube.com/watch?v=xcC0LmkzG9g
+
+https://www.youtube.com/watch?v=xcC0LmkzG9g
+
 
 
 ### Daily
