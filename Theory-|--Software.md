@@ -122,13 +122,13 @@ The heap is a memory used by programming languages to store global variables. By
 A variable is a memory location. It has a name that is associated with that location. The memory location is used to hold data. The key difference when comparing a constant to a variable is that the value associated with a variable name may change during program execution. Variables are data values that can change when the user is asked a question, for example, their age. Variables may change during program execution.[What are variables?](https://www.youtube.com/watch?v=ghCbURMWBD8) [[Wiki](https://en.wikipedia.org/wiki/Variable_(computer_science))]
 
 ### Pointers
-_todo: memory addressing_
+A pointer is a variable that stores a memory address. Pointers are used to store the addresses of other variables or memory items. Pointers are very useful for another type of parameter passing, usually referred to as Pass By Address. Pointers are essential for dynamic memory allocation.[What are pointers?](https://www.youtube.com/watch?v=HfQTXWEcTUQ) [[Wiki](https://en.wikipedia.org/wiki/Pointer_(computer_programming))]
 
 ### Conditions
-_todo: if, else if, else_
+Conditions are statements that are created by the programmer which evaluates actions in the program and evaluates if it's true or false. If-then-else statement allows conditional execution based on the evaluation of an expression.[What are conditions?](https://www.youtube.com/watch?v=ETFSlAIFypA&t=246s) [[Wiki](https://en.wikipedia.org/wiki/Conditional_(computer_programming))]
 
 ### Loops
-_todo: jumping to address_
+Loops are a programming element that repeat a portion of code a set number of times until the desired process is complete. Repetitive tasks are common in programming, and loops are essential to save time and minimize errors. In a loop structure, the loop asks a question. If the answer requires action, it is executed. The same question is asked again and again until no further action is required.[What is a loop?](https://www.youtube.com/watch?v=nGWX9Vwh9c0) [[Wiki](https://en.wikipedia.org/wiki/For_loop)]
 
 ### Functions
 _todo: jumping to address_
