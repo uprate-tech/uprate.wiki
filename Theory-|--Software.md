@@ -131,7 +131,7 @@ Conditions are statements that are created by the programmer which evaluates act
 Loops are a programming element that repeat a portion of code a set number of times until the desired process is complete. Repetitive tasks are common in programming, and loops are essential to save time and minimize errors. In a loop structure, the loop asks a question. If the answer requires action, it is executed. The same question is asked again and again until no further action is required.[What is a loop?](https://www.youtube.com/watch?v=nGWX9Vwh9c0) [[Wiki](https://en.wikipedia.org/wiki/For_loop)]
 
 ### Functions
-Functions (also called 'procedures' in some programming languages and 'methods' in most object oriented programming languages) are a set of instructions bundled together to achieve a specific outcome. Functions are a good alternative to having repeating blocks of code in a program.[What are functions?](https://www.youtube.com/watch?v=VXlh-qJpfw0) [[Wiki](https://en.wikipedia.org/wiki/Functional_programming)
+Functions (also called 'procedures' in some programming languages and 'methods' in most object oriented programming languages) are a set of instructions bundled together to achieve a specific outcome. Functions are a good alternative to having repeating blocks of code in a program.[What are functions?](https://www.youtube.com/watch?v=VXlh-qJpfw0) [[Wiki](https://en.wikipedia.org/wiki/Functional_programming)]
 
 ### Class
 _todo: define variables, functions. Actually implement logic for functions_
