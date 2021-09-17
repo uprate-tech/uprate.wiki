@@ -134,13 +134,13 @@ Loops are a programming element that repeat a portion of code a set number of ti
 Functions (also called 'procedures' in some programming languages and 'methods' in most object oriented programming languages) are a set of instructions bundled together to achieve a specific outcome. Functions are a good alternative to having repeating blocks of code in a program.[What are functions?](https://www.youtube.com/watch?v=VXlh-qJpfw0) [[Wiki](https://en.wikipedia.org/wiki/Functional_programming)]
 
 ### Class
-_todo: define variables, functions. Actually implement logic for functions_
+A class is used in object-oriented programming to describe one or more objects. It serves as a template for creating, or instantiating, specific objects within a program. While each object is created from a single class, one class can be used to instantiate multiple objects.[What is a class?](https://www.youtube.com/watch?v=8yjkWGRlUmY) [[Wiki](https://en.wikipedia.org/wiki/Class_(computer_programming)#:~:text=From%20Wikipedia%2C%20the%20free%20encyclopedia,(member%20functions%20or%20methods).)]
 
 ### Interface
-_todo: define functions. Doesn't actually implement logic for functions only outlines their definitions_
+An interface is a description of the actions that an object can do... for example when you flip a light switch, the light goes on, you don't care how, just that it does. In Object Oriented Programming, an Interface is a description of all functions that an object must have in order to be an "X". Again, as an example, anything that "ACTS LIKE" a light, should have a turn_on() method and a turn_off() method. The purpose of interfaces is to allow the computer to enforce these properties and to know that an object of TYPE T (whatever the interface is) must have functions called X,Y,Z.[What is an interface?](https://www.youtube.com/watch?v=h8pm8MMNmho) [[Wiki](https://en.wikipedia.org/wiki/Interface_(computing))]
 
 ### Inheritance
-_todo: polymorphism_
+Inheritance is a mechanism in which one class acquires the property of another class. For example, a child inherits the traits of his/her parents. With inheritance, we can reuse the fields and methods of the existing class. Hence, inheritance facilitates reusability and is an important concept of OOPs.[Inheritance](https://www.youtube.com/watch?v=ajOYOxCanhE) [[Wiki](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming))]
 
 ### Package/Library
 _todo: collection of routines_
