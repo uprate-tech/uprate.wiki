@@ -149,7 +149,7 @@ A library is a collection of precompiled routines that a program can use. The ro
 A framework, or software framework, is a platform for developing software applications. It provides a foundation on which software developers can build programs for a specific platform. For example, a framework may include predefined classes and functions that can be used to process input, manage hardware devices, and interact with system software. [What is a framework?](https://www.youtube.com/watch?v=VhO343rYXHk&t=8s) [[Wiki](https://en.wikipedia.org/wiki/Software_framework_)]
 
 ### Integration
-_todo: APIs | https://en.wikipedia.org/wiki/API_
+ https://en.wikipedia.org/wiki/API_
 
 ### Patterns
 _todo: design patterns_
