@@ -149,14 +149,19 @@ A library is a collection of precompiled routines that a program can use. The ro
 A framework, or software framework, is a platform for developing software applications. It provides a foundation on which software developers can build programs for a specific platform. For example, a framework may include predefined classes and functions that can be used to process input, manage hardware devices, and interact with system software. [What is a framework?](https://www.youtube.com/watch?v=VhO343rYXHk&t=8s) [[Wiki](https://en.wikipedia.org/wiki/Software_framework_)]
 
 ### Integration
- https://en.wikipedia.org/wiki/API_
+It is the connection of data, applications, APIs, and devices across your IT organization to be more efficient, productive, and agile. Integration in software engineering means combining software parts (so-called subsystems) into one system. [What is integration?](https://www.youtube.com/watch?v=CDRGkE-YyBU)  [[Wiki](https://en.wikipedia.org/wiki/System_integration)
 
 ### Patterns
-_todo: design patterns_
+A design pattern provides a general reusable solution for the common problems that occur in software design. The pattern typically shows relationships and interactions between classes or objects. The idea is to speed up the development process by providing well-tested, proven development/design paradigms. Design patterns are programming language independent strategies for solving a common problem. That means a design pattern represents an idea, not a particular implementation. By using design patterns, you can make your code more flexible, reusable, and maintainable. Design patterns are meant for common problem-solving. [Design patterns](https://www.youtube.com/watch?v=Hz1GGUmS7a4) [[Wiki](https://en.wikipedia.org/wiki/Software_design_pattern)]
 
 #### Adapter
+The adapter design pattern allows otherwise incompatible classes to work together by converting the interface of one class into an interface expected by the clients. Adapter pattern works as a bridge between two incompatible interfaces. This type of design pattern comes under structural pattern as this pattern combines the capability of two independent interfaces. [Adapter](https://www.youtube.com/watch?v=qG286LQM6BU) [[Wiki](https://en.wikipedia.org/wiki/Adapter_pattern)]
+
 #### Singleton
+The singleton pattern is a software design pattern that restricts the instantiation of a class to one "single" instance. This is useful when exactly one object is needed to coordinate actions across the system. Singleton Design Pattern is basically limiting our class so that whoever is using that class can only create 1 instance from that class. [Singleton](https://www.youtube.com/watch?v=sJ-c3BA-Ypo) [[Wiki](https://en.wikipedia.org/wiki/Singleton_pattern)]
+
 #### Observer
+The intent of this design pattern is to provide a loose coupling between an observable subject and one or more observers. A subject notifies it observers whenever its (the subject's) state changes. When notified by the subject, the observers also change in response to the change in the subject. [Observer](https://www.youtube.com/watch?v=962_zxxfvpU) [[Wiki](https://en.wikipedia.org/wiki/Observer_pattern#:~:text=The%20observer%20pattern%20is%20a,calling%20one%20of%20their%20methods.)]
 
 ## Database
 
