@@ -143,10 +143,10 @@ An interface is a description of the actions that an object can do... for exampl
 Inheritance is a mechanism in which one class acquires the property of another class. For example, a child inherits the traits of his/her parents. With inheritance, we can reuse the fields and methods of the existing class. Hence, inheritance facilitates reusability and is an important concept of OOPs. [Inheritance](https://www.youtube.com/watch?v=ajOYOxCanhE) [[Wiki](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming))]
 
 ### Package/Library
-_todo: collection of routines_
+A library is a collection of precompiled routines that a program can use. The routines, sometimes called modules, are stored in object format. Libraries are particularly useful for storing frequently used routines because you do not need to explicitly link them to every program that uses them. [Libraries](https://www.youtube.com/watch?v=ERGA4PaaUrE) [[Wiki](https://en.wikipedia.org/wiki/Library_(computing))]
 
 ### Framework
-_todo: collection of libraries | https://en.wikipedia.org/wiki/Software_framework_
+A framework, or software framework, is a platform for developing software applications. It provides a foundation on which software developers can build programs for a specific platform. For example, a framework may include predefined classes and functions that can be used to process input, manage hardware devices, and interact with system software. [What is a framework?](https://www.youtube.com/watch?v=VhO343rYXHk&t=8s) [[Wiki](https://en.wikipedia.org/wiki/Software_framework_)]
 
 ### Integration
 _todo: APIs | https://en.wikipedia.org/wiki/API_
