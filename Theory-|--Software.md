@@ -191,24 +191,26 @@ A hierarchical database is a data model in which data is stored in the form of r
 A graph database, also referred to as a semantic database, is a software application designed to store, query and modify network graphs. It can be defined as a specialized, single-purpose platform for creating and manipulating graphs. Graphs contain nodes, edges, and properties, all of which are used to represent and store data in a way that relational databases are not equipped to do. [Graph database](https://www.youtube.com/watch?v=IuwAAfAMfdg) [[Wiki](https://en.wikipedia.org/wiki/Graph_database)]
 
 ### Time Series Database
-_todo_
+A time-series database (TSDB) is a computer system that is designed to store and retrieve data records that are part of a “time series,” which is a set of data points that are associated with timestamps. The timestamps provide a critical context for each of the data points in how they are related to others. A time-series database lets you store large volumes of timestamped data in a format that allows fast insertion and fast retrieval to support complex analysis on that data. [Time-series database](https://www.youtube.com/watch?v=1mLp6TYjOdA) [[Wiki](https://en.wikipedia.org/wiki/Time_series_database)]
 
 ## Network
-_todo: https://www.youtube.com/watch?v=3QhU9jd03a0_
+A network is a collection of computers, servers, mainframes, network devices, peripherals, or other devices connected to allow data sharing. An example of a network is the Internet, which connects millions of people all over the world. A computer network is two or more computers that are connected with one another for the purpose of communicating data electronically. [Network](https://www.youtube.com/watch?v=GqRwpFKBbPM) [[Wiki](https://en.wikipedia.org/wiki/Computer_network)]
 
 ### IP Address
-_todo: _
+An IP address is a unique address that identifies a device on the internet or a local network. IP stands for "Internet Protocol," which is the set of rules governing the format of data sent via the internet or local network. IP addresses are the identifier that allows information to be sent between devices on a network: they contain location information and make devices accessible for communication. The internet needs a way to differentiate between different computers, routers, and websites. IP addresses provide a way of doing so and form an essential part of how the internet works. [IP Address explained](https://www.youtube.com/watch?v=7_-qWlvQQtY) [[Wiki](https://en.wikipedia.org/wiki/IP_address)]
 
 ### Packets
-_todo: _
+A packet is collection of data that can be used by computers which need to communicate with each other, usually as part of a network. The packets carry the data in the protocols that the Internet uses: Transmission Control Protocol/Internet Protocol (TCP/IP). Each packet contains part of the body of your message. [What are packets?](https://www.youtube.com/watch?v=BoDuyW4pZmo) [[Wiki](https://en.wikipedia.org/wiki/Network_packet)]
 
 ### Protocols
+A network protocol is an established set of rules that determine how data is transmitted between different devices in the same network. Essentially, it allows connected devices to communicate with each other, regardless of any differences in their internal processes, structure or design. [What is a protocol?](https://www.youtube.com/watch?v=fK7oAc_V-Kk) [[Wiki](https://en.wikipedia.org/wiki/Communication_protocol#:~:text=A%20communication%20protocol%20is%20a,and%20possible%20error%20recovery%20methods.)]
 
 #### TCP
-_todo: _
+TCP stands for Transmission Control Protocol, it is a communications standard that enables application programs and computing devices to exchange messages over a network. It is designed to send packets across the internet and ensure the successful delivery of data and messages over networks. It can also be defined as a connection-oriented communications protocol that facilitates the exchange of messages between computing devices in a network. It is the most common protocol in networks that use the Internet Protocol (IP); together they are sometimes referred to as TCP/IP. [Transmission Control Protocol](https://www.youtube.com/watch?v=614QGgw_FA4) [[Wiki](https://en.wikipedia.org/wiki/Transmission_Control_Protocol#:~:text=From%20Wikipedia%2C%20the%20free%20encyclopedia,referred%20to%20as%20TCP%2FIP.)]
 
 #### UDP
-_todo: _
+UDP stands for User Datagram Protocol, it is a communications protocol that is primarily used for establishing low-latency and loss-tolerating connections between applications on the internet. It speeds up transmissions by enabling the transfer of data before an agreement is provided by the receiving party. [User Datagram Protocol](https://www.youtube.com/watch?v=zFS0FaSqvcQ) [[Wiki](https://en.wikipedia.org/wiki/User_Datagram_Protocol)]
+
 
 ### Routers
 _todo: _
