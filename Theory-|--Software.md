@@ -211,12 +211,12 @@ TCP stands for Transmission Control Protocol, it is a communications standard th
 #### UDP
 UDP stands for User Datagram Protocol, it is a communications protocol that is primarily used for establishing low-latency and loss-tolerating connections between applications on the internet. It speeds up transmissions by enabling the transfer of data before an agreement is provided by the receiving party. [User Datagram Protocol](https://www.youtube.com/watch?v=zFS0FaSqvcQ) [[Wiki](https://en.wikipedia.org/wiki/User_Datagram_Protocol)]
 
-
 ### Routers
-_todo: _
+A router is a device that connects two or more packet-switched networks or subnetworks. It serves two primary functions: managing traffic between these networks by forwarding data packets to their intended IP addresses, and allowing multiple devices to use the same Internet connection. [Routers](https://www.youtube.com/watch?v=6AqZRbcWKQA) [[Wiki(https://en.wikipedia.org/wiki/Router_(computing))]
 
-### Typology
-_todo: _
+### Topology
+Network topology refers to the manner in which the links and nodes of a network are arranged to relate to each other. Topologies are categorized as either physical network topology, which is the physical signal transmission medium, or logical network topology, which refers to the manner in which data travels through the network between devices, independent of physical connection of the devices. Logical network topology examples include twisted pair Ethernet, which is categorized as a logical bus topology, and token ring, which is categorized as a logical ring topology. [Topology](https://www.youtube.com/watch?v=zbqrNg4C98U) [[Wiki](https://en.wikipedia.org/wiki/Network_topology)]
+
 
 # Mid-Level
 
