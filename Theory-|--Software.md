@@ -164,30 +164,31 @@ The singleton pattern is a software design pattern that restricts the instantiat
 The intent of this design pattern is to provide a loose coupling between an observable subject and one or more observers. A subject notifies it observers whenever its (the subject's) state changes. When notified by the subject, the observers also change in response to the change in the subject. [Observer](https://www.youtube.com/watch?v=962_zxxfvpU) [[Wiki](https://en.wikipedia.org/wiki/Observer_pattern#:~:text=The%20observer%20pattern%20is%20a,calling%20one%20of%20their%20methods.)]
 
 ## Database
+A database is an organized collection of structured information, or data, typically stored electronically in a computer system. A database is usually controlled by a database management system (DBMS). Together, the data and the DBMS, along with the applications that are associated with them, are referred to as a database system, often shortened to just database. Data within the most common types of databases in operation today is typically modeled in rows and columns in a series of tables to make processing and data querying efficient. The data can then be easily accessed, managed, modified, updated, controlled, and organized. Most databases use structured query language (SQL) for writing and querying data. [Database](https://www.youtube.com/watch?v=cA4c0yda8Hs) [[Wiki](https://en.wikipedia.org/wiki/Database)]
 
 ### Relational Database (SQL)
-_todo_
+A relational database is a type of database that stores and provides access to data points that are related to one another. Relational databases are based on the relational model, an intuitive, straightforward way of representing data in tables. In a relational database, each row in the table is a record with a unique ID called the key. The columns of the table hold attributes of the data, and each record usually has a value for each attribute, making it easy to establish the relationships among data points. SQL allows the joining of tables using a few lines of code, with a structure most nontechnical employees can learn quickly. [What is a relational database?](https://www.youtube.com/watch?v=dbJMCmtLZuc) [[Wiki](https://simple.wikipedia.org/wiki/Relational_database)]
 
 ### Document Database (NoSQL)
-_todo_
+A document database or a NoSQL document is a type of nonrelational database that is designed to store and query data as JSON-like documents. Document databases make it easier for developers to store and query data in a database by using the same document-model format they use in their application code. It is a modern way to store data in JSON format rather than simple rows and columns. It allows you to express data in its natural form the way it's meant to be. [What is a document database?](https://www.youtube.com/watch?v=nigPkP6QeTk) [[Wiki](https://en.wikipedia.org/wiki/NoSQL)]
 
 ### Columnar Database
-_todo_
+A columnar database is a database management system (DBMS) that stores data in columns instead of rows. The purpose of a columnar database is to efficiently write and read data to and from hard disk storage in order to speed up the time it takes to return a query. [Columnar Database](https://www.youtube.com/watch?v=8KGVFB3kVHQ) [[Wiki](https://en.wikipedia.org/wiki/Column-oriented_DBMS)]
 
 ### Wide Column Database
-_todo_
+A wide-column store (or extensible record stores) is a type of NoSQL database. It uses tables, rows, and columns, but unlike a relational database, the names and format of the columns can vary from row to row in the same table. A wide-column store can be interpreted as a two-dimensional key–value store. [What is a wide column database?](https://www.youtube.com/watch?v=XSTem-uRrKU) [[Wiki](https://en.wikipedia.org/wiki/Wide-column_store)]
 
 ### Object-oriented Database
-_todo_
+An object-oriented database (OOD) is a database system that can work with complex data objects — that is, objects that mirror those used in object-oriented programming languages. They allow the integration of databases, operating systems, spreadsheets, languages, AI systems, word processors, and other objects or applications. They enable the referential sharing of products and applications, which is accomplished through inheritance and object identity. Object Oriented Databases represent data in the form of objects like in Object Oriented Programming. [Object-oriented database](https://www.youtube.com/watch?v=fyTMM1_KP9o) [[Wiki](https://en.wikipedia.org/wiki/Object_database)] 
 
 ### Key-value Database
-_todo_
+A key-value database is a type of nonrelational database that uses a simple key-value method to store data. A key-value database stores data as a collection of key-value pairs in which a key serves as a unique identifier. Both keys and values can be anything, ranging from simple objects to complex compound objects. [Key-value database](https://www.youtube.com/watch?v=XroDCGGED04) [[Wiki](https://en.wikipedia.org/wiki/Key%E2%80%93value_database)]
 
 ### Hierarchical Database
-_todo_
+A hierarchical database is a data model in which data is stored in the form of records and organized into a tree-like structure, or parent-child structure, in which one parent node can have many child nodes connected through links. Hierarchical relationships exist where one item of data is the parent of another item. [What are hierarchical databases?](https://www.youtube.com/watch?v=Rk5S3VWhuZw) [[Wiki](https://en.wikipedia.org/wiki/Hierarchical_database_model)]
 
 ### Graph Database
-_todo_
+A graph database, also referred to as a semantic database, is a software application designed to store, query and modify network graphs. It can be defined as a specialized, single-purpose platform for creating and manipulating graphs. Graphs contain nodes, edges, and properties, all of which are used to represent and store data in a way that relational databases are not equipped to do. [Graph database](https://www.youtube.com/watch?v=IuwAAfAMfdg) [[Wiki](https://en.wikipedia.org/wiki/Graph_database)]
 
 ### Time Series Database
 _todo_
