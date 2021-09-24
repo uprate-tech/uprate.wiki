@@ -133,6 +133,9 @@ Loops are a programming element that repeat a portion of code a set number of ti
 ### Functions
 Functions (also called 'procedures' in some programming languages and 'methods' in most object oriented programming languages) are a set of instructions bundled together to achieve a specific outcome. Functions are a good alternative to having repeating blocks of code in a program. [Functions explained](https://www.youtube.com/watch?v=VXlh-qJpfw0) [[Wiki](https://en.wikipedia.org/wiki/Functional_programming)]
 
+### Recursion
+__todo__
+
 ### Class
 A class is used in object-oriented programming to describe one or more objects. It serves as a template for creating, or instantiating, specific objects within a program. While each object is created from a single class, one class can be used to instantiate multiple objects. [What is a class?](https://www.youtube.com/watch?v=8yjkWGRlUmY) [[Wiki](https://en.wikipedia.org/wiki/Class_(computer_programming)#:~:text=From%20Wikipedia%2C%20the%20free%20encyclopedia,(member%20functions%20or%20methods).)]
 
