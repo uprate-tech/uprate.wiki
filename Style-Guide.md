@@ -20,12 +20,16 @@ Indent code with two spaces
 </body>
 ```
 
+***
+
 Line between element and content
 ```html
 <span>
   content
 </span>
 ```
+
+***
 
 Line between containers but not between elements
 ```html
@@ -72,6 +76,8 @@ Classes over inline styling
   {{ errMsg }}
 </span>
 ```
+
+***
 
 Class name should be for intent not outcome
 
