@@ -58,7 +58,7 @@ Line between containers but not between elements
 </body>
 ```
 
-## Styling
+### Styling
 
 Classes over inline styling
 
