@@ -4,7 +4,7 @@ Use this document as a guideline for how your code should look, we do try to alw
 
 ### Spacing
 
-Indent code with two spaces
+Indent with two spaces
 ```html
 <body>
 
@@ -96,6 +96,53 @@ Correct:
 ## Syntactically Awesome Style Sheets (Sass)
 https://sass-lang.com/documentation
 We use the Scassy CSS (SCSS) variation of Sass
+
+### Comments
+
+Every modifier group must have a comment explaining its intended use
+```SCSS
+/* A container that will house a field validation error message, normally immediately follows the field input element */
+span.error {
+  color: red;
+}
+```
+
+### Spacing
+Indent with two spaces
+```SCSS
+/* A container that will house a field validation error message, normally immediately follows the field input element */
+span.error {
+..color: red;
+}
+```
+
+Every style modifier must be on a new line
+```SCSS
+/* A container that will house a field validation error message, normally immediately follows the field input element */
+span.error {
+  color: red;
+  font-size: small;
+}
+```
+
+Space between sub groups and style modifiers, style modifiers before sub groups
+```SCSS
+/* A container that will house a field validation error message, normally immediately follows the field input element */
+span.error {
+  color: red;
+  font-size: small;
+  
+  /* A hyperlink inside of the error message */
+  a {
+    color: darkred;
+  }
+  
+  /* An icon inside of the error message */
+  i.icon {
+    color: darkred;
+  }
+}
+```
 
 ## Typescript
 Try to use typescript over javascript wherever possible
