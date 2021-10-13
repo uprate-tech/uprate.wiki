@@ -111,6 +111,7 @@ span.error {
 ### Naming
 
 Class name should be for intent not outcome
+
 **_Incorrect:_**
 ```scss
 /* A container that will house a field validation error message, normally immediately follows the field input element */
