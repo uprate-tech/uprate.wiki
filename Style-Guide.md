@@ -1,6 +1,7 @@
 Use this document as a guideline for how your code should look, we do try to always follow best practices so you should always be able to use the automatic code formatter built into Jetbrains IDEs `ctrl + alt + l`
 
 ## HyperText Markup Language (HTML)
+These styling rules must be applied to all HTML based work including, but not limited to, Ionic and Vuetify.
 
 ### Spacing
 
