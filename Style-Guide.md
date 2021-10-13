@@ -108,6 +108,24 @@ span.error {
 }
 ```
 
+### Naming
+
+Class name should be for intent not outcome
+**_Incorrect:_**
+```scss
+/* A container that will house a field validation error message, normally immediately follows the field input element */
+span.red-text {
+  color: red;
+}
+```
+**_Correct:_**
+```scss
+/* A container that will house a field validation error message, normally immediately follows the field input element */
+span.error {
+  color: red;
+}
+```
+
 ### Spacing
 Indent with two spaces
 ```SCSS
