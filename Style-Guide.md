@@ -1,6 +1,6 @@
 Use this document as a guideline for how your code should look, we do try to always follow best practices so you should always be able to use the automatic code formatter built into Jetbrains IDEs `ctrl + alt + l`
 
-## HTML
+## HyperText Markup Language (HTML)
 
 ### Spacing
 
@@ -92,3 +92,16 @@ Correct:
   {{ errMsg }}
 </span>
 ```
+
+## Syntactically Awesome Style Sheets (Sass)
+https://sass-lang.com/documentation
+We use the Scassy CSS (SCSS) variation of Sass
+
+## Typescript
+Try to use typescript over javascript wherever possible
+
+## Javascript
+Only use Javascript if typescript is not available, like in legacy systems
+
+## Golang
+We use the functional paradigm instead of Object-Oriented-Programming (OOP), it does go against the grain but has many advantages especially considering the growing popularity of serverless functions.
