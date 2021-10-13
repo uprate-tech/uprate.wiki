@@ -1,5 +1,7 @@
-# Guide
-Use this document as a guideline for how your HTML code should look. We do try to always follow best practices so you should always be able to use the automatic code formatter built into Jetbrains IDEs `ctrl + alt + l`
+# Style Guide
+Use this document as a guideline for how your code should look, we do try to always follow best practices so you should always be able to use the automatic code formatter built into Jetbrains IDEs `ctrl + alt + l`
+
+## HTML
 
 ## Spacing
 
