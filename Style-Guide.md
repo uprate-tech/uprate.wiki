@@ -3,7 +3,7 @@ Use this document as a guideline for how your code should look, we do try to alw
 
 ## HTML
 
-## Spacing
+### Spacing
 
 Indent code with two spaces
 ```html
