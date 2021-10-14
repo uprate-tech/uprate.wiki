@@ -175,4 +175,4 @@ Try to use typescript over javascript wherever possible
 Only use Javascript if typescript is not available, like in legacy systems
 
 ## Golang
-We use the functional paradigm instead of Object-Oriented-Programming (OOP), it does go against the grain but has many advantages especially considering the growing popularity of serverless functions.
+We use the functional paradigm instead of Object-Oriented-Programming (OOP), it is pretty common for Golang but does go against the norm of programming in general. The reason we use it is because it has many advantages over OOP especially considering the growing popularity of serverless functions.
