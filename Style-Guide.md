@@ -5,7 +5,9 @@ These styling rules must be applied to all HTML based work including, but not li
 
 ### Spacing
 
-Indent with two spaces
+***
+
+#### Indent with two spaces
 ```html
 <body>
 
@@ -22,7 +24,7 @@ Indent with two spaces
 
 ***
 
-Line between element and content
+#### Line between element and content
 ```html
 <span>
   content
@@ -31,7 +33,7 @@ Line between element and content
 
 ***
 
-Line between containers but not between elements
+#### Empty line between containers but not between elements
 ```html
 <body>
 
@@ -61,7 +63,9 @@ Line between containers but not between elements
 
 ### Styling
 
-Classes over inline styling
+***
+
+#### Classes over inline styling
 
 **_Incorrect:_**
 ```html
@@ -79,7 +83,7 @@ Classes over inline styling
 
 ***
 
-Class name should be for intent not outcome
+#### Class name should be for intent not outcome
 
 **_Incorrect:_**
 ```html
