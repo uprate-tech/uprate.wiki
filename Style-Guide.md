@@ -24,6 +24,28 @@ These styling rules must be applied to all HTML based work including, but not li
 
 ***
 
+#### Line between element and attributes
+```html
+<span
+  class="success"
+  id="testSpan"
+  v-if="true"
+>
+  content
+</span>
+```
+
+***
+
+#### Line between element open tag and close tag
+_Even when no content between element open tag and close tag_
+```html
+<span>
+</span>
+```
+
+***
+
 #### Line between element and content
 ```html
 <span>
