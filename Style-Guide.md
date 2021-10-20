@@ -25,10 +25,12 @@ These styling rules must be applied to all HTML based work including, but not li
 ***
 
 #### Line between element and attributes
+_Even when the attribute has no value_
 ```html
 <span
   class="success"
   id="testSpan"
+  large
   v-if="true"
 >
   content
