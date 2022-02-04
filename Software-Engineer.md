@@ -98,6 +98,12 @@ git push
     - [ ] Assign the chore as a blocker for this feature and write a comment to explain why it is blocked.
     - [ ] Mark the feature as unstarted.
     - [ ] **Pick up a new feature.**
+- [ ] Once you have a clear understanding of feature requires, expectations, architecture and scope:
+  - [ ] Draft a mini action plan for how and when you will deliver the sub-tasks. *[ backwards compatibility and feature flags should be considered as well ]*
+    - [ ] Ensure that you take into account backwards compatibility and feature flags, if at all possible
+  - [ ] Time-box each sub-task in your action plan
+  - [ ] Communicate this action plan, including time-boxes, to your team leader
+
 
 ## Methodologies
 
