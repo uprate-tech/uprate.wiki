@@ -83,7 +83,21 @@ git push
 - [ ] **Mark story as finished.**
 
 ### Building a Feature
-_coming soon_
+- [ ] Open Pivotal Tracker project backlog.
+- [ ] Grab the top most feature that seems to be the lowest effort and breakage risk for the highest reward [ Quick Wins ].
+- [ ] Start the feature so that nobody else grabs it.
+- [ ] Review the feature:
+  - [ ] Does description contain a clear requirements statement? [why]
+  - [ ] Does description contain a clear exceptions statement? [what]
+  - [ ] Does feature contain a clear sub-tasks to complete? [how]
+  - [ ] Are there relevant labels for affected areas?
+  - [ ] Are there any videos, sketches, wire-frames or prototypes in the feature comments?
+  - [ ] If no to any of the above:
+    - [ ] Create a chore: `Feature grooming required, ticket scope not clearly defined #175037991`.
+    - [ ] Assign the chore to the project manager.
+    - [ ] Assign the chore as a blocker for this feature and write a comment to explain why it is blocked.
+    - [ ] Mark the feature as unstarted.
+    - [ ] **Pick up a new feature.**
 
 ## Methodologies
 
