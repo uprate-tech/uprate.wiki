@@ -49,7 +49,7 @@ The function of taking a simple concept and expanding on top of that knowledge t
 
 - [Basic Input/Output System (BIOS)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#basic-inputoutput-system-bios)
 - [Power-On Self Test (POST)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#power-on-self-test-post)
-- MODERN SYSTEM (UEFI, SECURE BOOT, FAST BOOT) _todo_
+- MODERN SYSTEM (UEFI, FAST BOOT) _todo_
 - [Boot Sector](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#boot-sector)
 - [Kernel](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#kernel)
 - [Drivers](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#drivers)
@@ -402,6 +402,7 @@ _todo: physical/OS limitations_
 
 ## Security
 
+### EUFI (Secure Boot)
 ### Open Web Application Security Project (OWASP)
 ### Exploits
 ### Cross Site Request Forgery (CSRF)
