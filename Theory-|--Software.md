@@ -48,8 +48,8 @@ The function of taking a simple concept and expanding on top of that knowledge t
 ## [Operating System](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System) : [Fundamentals](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Hardware)
 
 - [Basic Input/Output System (BIOS)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#basic-inputoutput-system-bios)
-- UEFI __todo__
 - [Power-On Self Test (POST)](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#power-on-self-test-post)
+- MODERN SYSTEM (UEFI, SECURE BOOT, FAST BOOT) _todo_
 - [Boot Sector](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#boot-sector)
 - [Kernel](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#kernel)
 - [Drivers](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Operating-System#drivers)
