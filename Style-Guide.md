@@ -93,14 +93,18 @@ _Even when no content between element open tag and close tag_
 
 **_Incorrect:_**
 ```html
-<span style="color:red">
+<span
+  style="color:red"
+>
   {{ errMsg }}
 </span>
 ```
 
 **_Correct:_**
 ```html
-<span class="error">
+<span
+  class="error"
+>
   {{ errMsg }}
 </span>
 ```
@@ -111,13 +115,17 @@ _Even when no content between element open tag and close tag_
 
 **_Incorrect:_**
 ```html
-<span class="red-text">
+<span
+  class="red-text"
+>
   {{ errMsg }}
 </span>
 ```
 Correct:
 ```html
-<span class="error">
+<span
+  class="error"
+>
   {{ errMsg }}
 </span>
 ```
@@ -131,7 +139,8 @@ We use the Scassy CSS (SCSS) variation of Sass
 Every modifier group must have a comment explaining its intended use
 ```SCSS
 /* A container that will house a field validation error message, normally immediately follows the field input element */
-span.error {
+span.error
+{
   color: red;
 }
 ```
@@ -143,14 +152,16 @@ Class name should be for intent not outcome
 **_Incorrect:_**
 ```scss
 /* A container that will house a field validation error message, normally immediately follows the field input element */
-span.red-text {
+span.red-text
+{
   color: red;
 }
 ```
 **_Correct:_**
 ```scss
 /* A container that will house a field validation error message, normally immediately follows the field input element */
-span.error {
+span.error
+{
   color: red;
 }
 ```
@@ -159,7 +170,8 @@ span.error {
 Indent with two spaces
 ```SCSS
 /* A container that will house a field validation error message, normally immediately follows the field input element */
-span.error {
+span.error
+{
 ..color: red;
 }
 ```
@@ -167,7 +179,8 @@ span.error {
 Every style modifier must be on a new line
 ```SCSS
 /* A container that will house a field validation error message, normally immediately follows the field input element */
-span.error {
+span.error
+{
   color: red;
   font-size: small;
 }
@@ -176,17 +189,20 @@ span.error {
 Space between sub groups and style modifiers, style modifiers before sub groups
 ```SCSS
 /* A container that will house a field validation error message, normally immediately follows the field input element */
-span.error {
+span.error
+{
   color: red;
   font-size: small;
   
   /* A hyperlink inside of the error message */
-  a {
+  a
+  {
     color: darkred;
   }
   
   /* An icon inside of the error message */
-  i.icon {
+  i.icon
+  {
     color: darkred;
   }
 }
