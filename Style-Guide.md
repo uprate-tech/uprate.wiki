@@ -139,7 +139,7 @@ We use the Scassy CSS (SCSS) variation of Sass
 Every modifier group must have a comment explaining its intended use
 ```SCSS
 /* A container that will house a field validation error message, normally immediately follows the field input element */
-span.error
+span.field-validation-error
 {
   color: red;
 }
@@ -160,7 +160,7 @@ span.red-text
 **_Correct:_**
 ```scss
 /* A container that will house a field validation error message, normally immediately follows the field input element */
-span.error
+span.field-validation-error
 {
   color: red;
 }
@@ -170,7 +170,7 @@ span.error
 Indent with two spaces
 ```SCSS
 /* A container that will house a field validation error message, normally immediately follows the field input element */
-span.error
+span.field-validation-error
 {
 ..color: red;
 }
@@ -179,7 +179,7 @@ span.error
 Every style modifier must be on a new line
 ```SCSS
 /* A container that will house a field validation error message, normally immediately follows the field input element */
-span.error
+span.field-validation-error
 {
   color: red;
   font-size: small;
@@ -189,7 +189,7 @@ span.error
 Space between sub groups and style modifiers, style modifiers before sub groups
 ```SCSS
 /* A container that will house a field validation error message, normally immediately follows the field input element */
-span.error
+span.field-validation-error
 {
   color: red;
   font-size: small;
