@@ -271,7 +271,7 @@ _todo: https://en.wikipedia.org/wiki/Programming_paradigm_
 ### Procedural
 _todo: https://en.wikipedia.org/wiki/Procedural_programming_
 
-### Object Oriented
+### Object Oriented Programming (OOP)
 _todo: https://en.wikipedia.org/wiki/Object-oriented_programming_
 
 ### Functional
@@ -291,7 +291,6 @@ _todo: https://en.wikipedia.org/wiki/Reactive_programming_
 ### Defensive Programming
 ### Prototyping
 ### Backlogs
-### Object Oriented Programming (OOP)
 ### Behaviour-Driven Development (BDD)
 ### Continuous Integration (CI)
 ### Cross-Functional Team
