@@ -342,6 +342,7 @@ _todo: https://www.youtube.com/watch?v=502ILHjX9EE_
 #### Cascading Style Sheets (CSS)
 #### Javascript
 #### Web Assembly
+### Open Systems Interconnection (OSI)
 
 # High-Level
 
@@ -365,7 +366,7 @@ _todo: https://www.youtube.com/watch?v=OmJ-4B-mS-Y_
 
 ## Management
 
-### Systems Development Life Cycle (SDLC)
+### Software Development Life Cycle (SDLC)
 #### Phase 1: Requirement Analysis
 #### Phase 2: Feasibility Study
 #### Phase 3: Design
