@@ -232,129 +232,132 @@ A branch of mathematics focused on the study of shapes, sizes, and spatial relat
 [[Wiki](https://en.wikipedia.org/wiki/Geometry)]
 [[Wiki](https://en.wikipedia.org/wiki/Trigonometry)]
 
-## Programming: Methodologies, Frameworks, Paradigms, Practices, Principles and Patterns
-
-## Methodologies
-Software methodologies are structured approaches used in software development to plan, manage, and execute projects efficiently. They encompass processes, practices, and guidelines for teams to follow throughout the software development lifecycle. Examples include Agile, Waterfall, Scrum, and DevOps. Each methodology offers distinct principles, roles, and practices tailored to different project requirements and team dynamics. These methodologies help improve collaboration, productivity, and product quality by providing frameworks for organizing tasks, allocating resources, and mitigating risks during software development.
-[[Wiki](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)]
+## Programming: SDLC, Methodologies, Frameworks, Paradigms, Practices, Principles and Patterns
 
 ### Software Development Life Cycle (SDLC)
-_todo: https://en.wikipedia.org/wiki/Software_development_process_
-#### Phase 1: Requirement Analysis
-#### Phase 2: Feasibility Study
+The Software Development Life Cycle (SDLC) is a structured process used in software engineering to design, develop, test, deploy, and maintain software systems. It consists of several phases, including requirements gathering, system design, implementation, testing, deployment, and maintenance. SDLC methodologies like Waterfall, Agile, and Spiral guide teams through these stages, each with its own set of activities, deliverables, and objectives. The SDLC ensures systematic and organized development, helping teams deliver high-quality software products that meet user needs and business objectives.
+[Software Development Life Cycle: Explained](https://www.youtube.com/watch?v=SaCYkPD4_K0)
+[[Wiki](https://en.wikipedia.org/wiki/Systems_development_life_cycle)]
+
+#### Phase 1: Planning
+#### Phase 2: Analysis
 #### Phase 3: Design
 #### Phase 4: Coding
 #### Phase 5: Testing
 #### Phase 6: Deployment
-#### Phase 7: Maintenance
 
-### Waterfall
+### Methodologies
+Software methodologies are structured approaches used in software development to plan, manage, and execute projects efficiently. They encompass processes, practices, and guidelines for teams to follow throughout the software development lifecycle. Examples include Agile, Waterfall, Scrum, and DevOps. Each methodology offers distinct principles, roles, and practices tailored to different project requirements and team dynamics. These methodologies help improve collaboration, productivity, and product quality by providing frameworks for organizing tasks, allocating resources, and mitigating risks during software development.
+[[Wiki](https://en.wikipedia.org/wiki/Software_development_process)]
+
+#### Waterfall
 The Waterfall Methodology is a linear software development approach where progress flows sequentially through defined phases: requirements, design, implementation, testing, deployment, and maintenance. Each phase must be completed before moving to the next, resembling a waterfall cascading down. It emphasizes thorough upfront planning and documentation, making it suitable for projects with stable requirements. However, it lacks flexibility for changes mid-project and may lead to delayed feedback.
 [Waterfall model definition and example](https://www.youtube.com/watch?v=Y_A0E1ToC_I)
 [[Wiki](https://en.wikipedia.org/wiki/Waterfall_model)]
 
-### Spiral
+#### Spiral
 The Spiral Methodology is an iterative software development approach that combines elements of both waterfall and prototyping models. It involves cyclically repeating four main phases: planning, risk analysis, engineering, and evaluation. Each iteration adds new features or refines existing ones based on stakeholder feedback and risk analysis. This approach allows for flexibility in accommodating changing requirements while managing risks effectively. The Spiral Model is particularly suitable for large, complex projects with uncertain or evolving requirements.
 [Spiral Process](https://www.youtube.com/watch?v=mp22SDTnsQQ)
 [[Wiki](https://en.wikipedia.org/wiki/Spiral_model)]
 
-### Agile
+#### Agile
 The Agile Methodology is an iterative software development approach that prioritizes adaptability, collaboration, and customer satisfaction. It emphasizes delivering working software in short, frequent iterations, enabling teams to respond quickly to changing requirements and feedback. Agile methodologies, such as Scrum and Kanban, promote close collaboration between cross-functional teams, continuous improvement, and flexibility in responding to evolving customer needs. This approach fosters transparency, reduces project risks, and enhances overall product quality and customer satisfaction.
 [What Is Agile Methodology?](https://www.youtube.com/watch?v=8eVXTyIZ1Hs)
 [[Wiki](https://en.wikipedia.org/wiki/Agile_software_development)]
 
-#### Scrum
+##### Scrum
 The Scrum framework is an Agile methodology used in software development to manage complex projects. It emphasizes iterative and incremental development, with short time-boxed periods called sprints. During each sprint, a cross-functional team works on a set of prioritized tasks to deliver a potentially shippable product increment. Scrum relies on regular meetings, such as daily stand-ups, sprint planning, sprint review, and sprint retrospective, to foster collaboration, transparency, and continuous improvement. This framework enables teams to adapt to changing requirements and deliver high-quality software efficiently.
 [Introduction to Scrum - 7 Minutes](https://www.youtube.com/watch?v=9TycLR0TqFA)
 [[Wiki](https://en.wikipedia.org/wiki/Scrum_(software_development))]
 
-#### Kanban
+##### Kanban
 The Kanban framework is an Agile methodology used in software development to visualize, manage, and optimize workflows. It emphasizes incremental improvements and flexibility in responding to changing priorities. Kanban utilizes a visual board with columns representing different stages of the workflow and cards representing individual tasks. Teams limit work in progress to maintain flow and focus on completing tasks efficiently. This framework promotes transparency, collaboration, and continuous delivery by providing a clear overview of work items and their status.
 [Intro to Kanban in Under 5 Minutes](https://www.youtube.com/watch?v=R8dYLbJiTUE)
 [[Wiki](https://en.wikipedia.org/wiki/Kanban_(development))]
 
-#### Scrumban
+##### Scrumban
 Scrumban is an Agile methodology that blends principles from Scrum and Kanban frameworks. It combines Scrum's iterative development and time-boxed sprints with Kanban's focus on continuous flow and flexibility. Scrumban allows teams to adapt to changing requirements and priorities more effectively by incorporating elements like visual boards, limiting work in progress, and continuous improvement. This framework promotes collaboration, transparency, and efficiency by providing a balance between structured planning and adaptive execution, making it suitable for teams seeking the benefits of both Scrum and Kanban.
 [What is Scrumban?](https://www.youtube.com/watch?v=kiI3IweyAeQ)
 [[Wiki](https://en.wikipedia.org/wiki/Scrumban)]
 
-#### Scaled Agile Framework (SAFe)
+##### Scaled Agile Framework (SAFe)
 The Scaled Agile Framework (SAFe) is an Agile methodology designed for large-scale software development projects. It provides a structured approach to scaling Agile practices across multiple teams and departments within an organization. SAFe incorporates principles from Agile, Lean, and DevOps to promote alignment, collaboration, and value delivery at scale. It offers various levels, including portfolio, program, and team, each with defined roles, ceremonies, and artifacts to coordinate work efficiently while maintaining agility. SAFe enables organizations to scale Agile practices while addressing complex challenges associated with large-scale software development initiatives.
 [SAFe Explained in Five Minutes](https://www.youtube.com/watch?v=aW2m-BtCJyE)
 [[Wiki](https://en.wikipedia.org/wiki/Scaled_agile_framework)]
 
-## Frameworks
+### Frameworks
+[[Wiki](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)]
 
-### Dynamic Systems Development Method (DSDM)
+#### Dynamic Systems Development Method (DSDM)
 
-### Extreme Programming (XP)
+#### Extreme Programming (XP)
 _todo: https://www.youtube.com/watch?v=kFM2Vcu-BRo_
 
-### Feature-Driven Development (FDD)
+#### Feature-Driven Development (FDD)
 _todo: https://www.youtube.com/watch?v=U_Y4AU-sbL0_
 
-### Rapid Application Development (RAD)
-### Rational Unified Process (RUP)
+#### Rapid Application Development (RAD)
+#### Rational Unified Process (RUP)
 
-## Paradigms
+### Paradigms
 _todo: https://en.wikipedia.org/wiki/Programming_paradigm_
 
-### Procedural
+#### Procedural
 _todo: https://en.wikipedia.org/wiki/Procedural_programming_
 
-### Object Oriented Programming (OOP)
+#### Object Oriented Programming (OOP)
 _todo: https://en.wikipedia.org/wiki/Object-oriented_programming_
 
-### Functional
+#### Functional
 _todo: https://en.wikipedia.org/wiki/Functional_programming_
 
-### Logic
+#### Logic
 _todo: https://en.wikipedia.org/wiki/Logic_programming_
 
-### Mathematical
+#### Mathematical
 _todo: https://en.wikipedia.org/wiki/Mathematical_optimization_
 
-### Reactive
+#### Reactive
 _todo: https://en.wikipedia.org/wiki/Reactive_programming_
 
-## Practices
+### Practices
 
-### Defensive Programming
-### Prototyping
-### Backlogs
-### Behaviour-Driven Development (BDD)
-### Continuous Integration (CI)
-### Cross-Functional Team
-### Daily Stand-up / Daily Scrum
-### Domain-Driven Design (DDD)
-### Iterative And Incremental Development (IID)
-### Pair Programming
-### Planning Poker
-### Refactoring
-### Retrospective
-### Specification By Example (SBE)
-### Story-Driven Development (SDD)
-### Test-Driven Development (TDD)
-### Timeboxing
-### User Story
-### Velocity Tracking
-### Product Ownership
+#### Defensive Programming
+#### Prototyping
+#### Backlogs
+#### Behaviour-Driven Development (BDD)
+#### Continuous Integration (CI)
+#### Cross-Functional Team
+#### Daily Stand-up / Daily Scrum
+#### Domain-Driven Design (DDD)
+#### Iterative And Incremental Development (IID)
+#### Pair Programming
+#### Planning Poker
+#### Refactoring
+#### Retrospective
+#### Specification By Example (SBE)
+#### Story-Driven Development (SDD)
+#### Test-Driven Development (TDD)
+#### Timeboxing
+#### User Story
+#### Velocity Tracking
+#### Product Ownership
 _todo: https://www.youtube.com/watch?v=502ILHjX9EE_
-#### Code Smells
-#### Technical Debt
-#### Automated Testing
-##### Unit
-##### Integration
-##### End-To-End
+##### Code Smells
+##### Technical Debt
+##### Automated Testing
+###### Unit
+###### Integration
+###### End-To-End
 
-## Principles
+### Principles
 
-### You Ain't Gonna Need It (YAGNI)
-### Keep It Simple Stupid (KISS)
-### S.O.L.I.D
-### Don't Repeat Yourself (DRY)
-### Write Everything Twice (WET)
-### 80/20 Rule (Pareto)
+#### You Ain't Gonna Need It (YAGNI)
+#### Keep It Simple Stupid (KISS)
+#### S.O.L.I.D
+#### Don't Repeat Yourself (DRY)
+#### Write Everything Twice (WET)
+#### 80/20 Rule (Pareto)
 
 ## Design Patterns
 A design pattern provides a general reusable solution for the common problems that occur in software design. The pattern typically shows relationships and interactions between classes or objects. The idea is to speed up the development process by providing well-tested, proven development/design paradigms. Design patterns are programming language independent strategies for solving a common problem. That means a design pattern represents an idea, not a particular implementation. By using design patterns, you can make your code more flexible, reusable, and maintainable. Design patterns are meant for common problem-solving.
