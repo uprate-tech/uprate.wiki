@@ -33,6 +33,7 @@ Sarcasm represents a higher level of abstraction where we respond to a question 
 Starting from the foundation and progressing forward from letters, words, sentences and eventually sarcasm appears straightforward. However, working backward reveals increasing complexity. This is typical of abstract concepts; breaking down complex subjects into smaller, digestible components is advisable, albeit not always practical. Nonetheless, whenever feasible, this approach enhances comprehension and problem-solving.
 
 ## Fundamentals
+Mathematics, electronics, hardware, and operating systems are fundamental pillars of software development. Mathematics provides the logic and algorithms, electronics and hardware enable computation, and the operating system serves as the platform for software execution. Understanding these topics is essential for developing efficient and reliable software solutions that leverage the capabilities of underlying hardware while meeting user requirements and system constraints.
 
 ### Mathematics
 
