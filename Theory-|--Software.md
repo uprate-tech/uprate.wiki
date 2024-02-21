@@ -239,12 +239,23 @@ The Software Development Life Cycle (SDLC) is a structured process used in softw
 [Software Development Life Cycle: Explained](https://www.youtube.com/watch?v=SaCYkPD4_K0)
 [[Wiki](https://en.wikipedia.org/wiki/Systems_development_life_cycle)]
 
-#### Phase 1: Planning
-#### Phase 2: Analysis
-#### Phase 3: Design
-#### Phase 4: Coding
-#### Phase 5: Testing
-#### Phase 6: Deployment
+#### Phase 1: Planning & Analysis
+The Planning & Analysis phase of the Software Development Life Cycle (SDLC) involves defining project goals, scope, and requirements. It combines initial planning with thorough analysis to establish project feasibility and gather user needs. Activities include stakeholder meetings, requirement gathering, and feasibility studies. This phase lays the foundation for the subsequent development stages by ensuring alignment between project objectives and user expectations. Outputs include project plans, requirement documents, and feasibility reports, guiding the direction of the software development process.
+
+#### Phase 2: Design
+In the Design phase of the Software Development Life Cycle (SDLC), teams create a blueprint for the software system based on the requirements gathered in the previous phase. This involves designing the system architecture, data structures, algorithms, and user interface. Design decisions focus on scalability, maintainability, and efficiency. Outputs include architectural diagrams, data models, and prototypes, which guide developers in implementing the software. The Design phase ensures that the system is well-structured and aligned with the project's goals before moving on to development.
+
+#### Phase 3: Development
+During the Development phase of the Software Development Life Cycle (SDLC), software engineers write code according to the specifications outlined in the design phase. This involves translating design documents into functional software components, following coding standards and best practices. Developers collaborate closely, addressing any issues that arise and ensuring code quality through testing and peer reviews. The output of this phase is executable software that will undergo further testing and refinement in subsequent phases.
+
+#### Phase 4: Testing (QA)
+In the Testing phase of the Software Development Life Cycle (SDLC), the software is rigorously evaluated to identify defects and ensure it meets requirements. This involves various testing techniques such as unit testing, integration testing, system testing, and acceptance testing. Testers execute test cases, report bugs, and verify fixes to ensure the software's quality and reliability. The goal is to uncover and rectify any issues before deployment, ensuring that the software performs as intended and meets user expectations.
+
+#### Phase 5: Deployment
+During the Deployment phase of the Software Development Life Cycle (SDLC), the software is released and made available for users. This involves transferring the completed software from the development environment to the production environment. Deployment activities may include installation, configuration, and data migration. Teams also conduct final checks to ensure the software functions correctly in the production environment. The goal is to deploy the software smoothly, minimizing downtime and disruptions while ensuring a seamless transition for users.
+
+#### Phase 6: Maintenance
+In the Maintenance phase of the Software Development Life Cycle (SDLC), the software is monitored, updated, and improved to address defects, enhance features, and adapt to changing requirements. This involves ongoing support, bug fixes, and updates to ensure the software remains reliable and efficient throughout its lifecycle. Maintenance activities may include troubleshooting, performance optimization, and incorporating user feedback. The goal is to sustain the software's usability, stability, and value over time, maximizing its lifespan and user satisfaction.
 
 ### Methodologies
 Software methodologies are structured approaches used in software development to plan, manage, and execute projects efficiently. They encompass processes, practices, and guidelines for teams to follow throughout the software development lifecycle. Examples include Agile, Waterfall, Scrum, and DevOps. Each methodology offers distinct principles, roles, and practices tailored to different project requirements and team dynamics. These methodologies help improve collaboration, productivity, and product quality by providing frameworks for organizing tasks, allocating resources, and mitigating risks during software development.
