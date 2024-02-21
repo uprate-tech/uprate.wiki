@@ -41,10 +41,22 @@ Basic mathematics lays the groundwork for understanding and solving fundamental 
 #### Numeracy
 Math numeracy is the ability to understand and work with numbers effectively in various real-life situations. It involves skills such as counting, measuring, estimating, and interpreting data, enabling individuals to make informed decisions and solve practical problems.
 [What do we mean by numeracy?](https://www.youtube.com/watch?v=zTlR9amvk1U)
+[[Wiki](https://en.wikipedia.org/wiki/Numeracy)]
 
-* [Place Value (Base-10)](https://youtu.be/T5Qf0qSSJFI)
-* [Decimal Place Value](https://youtu.be/KG6ILNOiMgM)
-* [Rounding](https://youtu.be/fd-E18EqSVk)
+##### Base-10
+The base-10 value system, or decimal system, uses 10 digits (0-9) to represent numbers. Each digit's position signifies a power of 10, with the rightmost digit representing ones, the next representing tens, and so forth. For instance, the number 543 represents (5 × 100) + (4 × 10) + (3 × 1). This system is widely used in everyday arithmetic and mathematics, making it the standard numerical system for human communication and calculation.
+[Place Value (Base-10)](https://youtu.be/T5Qf0qSSJFI)
+[[Wiki](https://en.wikipedia.org/wiki/Positional_notation)]
+
+##### Decimal
+Decimal values are numerical representations using the base-10 system, employing digits 0 through 9. Each digit's position represents a power of 10, with the rightmost digit denoting ones, the next tens, and so forth. Decimal values can include a decimal point to indicate fractional parts, such as tenths, hundredths, etc. For example, in the value 3.14, the "3" is in the ones place, "1" in the tenths, and "4" in the hundredths, forming a complete numerical value.
+[Decimal Place Value](https://youtu.be/KG6ILNOiMgM)
+[[Wiki](https://en.wikipedia.org/wiki/Decimal)]
+
+##### Rounding
+Rounding in mathematics involves adjusting a number to a specific degree of accuracy. The ceiling operation rounds up to the nearest integer, ensuring the result is greater than or equal to the original value. Conversely, the floor operation rounds down, ensuring the result is less than or equal to the original value. The round operation adjusts to the nearest integer, with 0.5 and above rounding up and below 0.5 rounding down. These operations enable precision control in calculations.
+[Rounding](https://youtu.be/fd-E18EqSVk)
+[[Wiki](https://en.wikipedia.org/wiki/Rounding)]
 
 #### [Arithmetic](https://youtu.be/IwW0GJWKH98)
 
