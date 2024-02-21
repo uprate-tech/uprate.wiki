@@ -135,7 +135,9 @@ Loops are a programming element that repeat a portion of code a set number of ti
 Functions (also called 'procedures' in some programming languages and 'methods' in most object oriented programming languages) are a set of instructions bundled together to achieve a specific outcome. Functions are a good alternative to having repeating blocks of code in a program. [Functions explained](https://www.youtube.com/watch?v=VXlh-qJpfw0) [[Wiki](https://en.wikipedia.org/wiki/Functional_programming)]
 
 ### Recursion
-__todo__
+A technique where a function calls itself to solve a problem by breaking it down into smaller, similar subproblems. Each recursive call operates on a smaller portion of the original problem until a base case is reached, terminating the recursion. This approach is commonly used for tasks that can be divided into simpler instances, like traversing data structures, calculating factorials, or searching algorithms. Recursion can offer elegant solutions but requires careful handling to avoid infinite loops and excessive memory usage.
+[Recursion in 100 Seconds](https://www.youtube.com/watch?v=rf60MejMz3E)
+[[Wiki](https://en.wikipedia.org/wiki/Recursion_(computer_science))]
 
 ### Class
 A class is used in object-oriented programming to describe one or more objects. It serves as a template for creating, or instantiating, specific objects within a program. While each object is created from a single class, one class can be used to instantiate multiple objects. [What is a class?](https://www.youtube.com/watch?v=8yjkWGRlUmY) [[Wiki](https://en.wikipedia.org/wiki/Class_(computer_programming)#:~:text=From%20Wikipedia%2C%20the%20free%20encyclopedia,(member%20functions%20or%20methods).)]
@@ -230,7 +232,16 @@ Network topology refers to the manner in which the links and nodes of a network 
 * [Number Patterns](https://youtu.be/vV7C7bXm4VI)
 
 ### Algebra
-_todo: https://youtu.be/NybHckSEQBI_
+A branch of mathematics that deals with symbols and the rules for manipulating these symbols to solve equations and understand relationships between quantities. It encompasses various concepts such as variables, constants, coefficients, and operations like addition, subtraction, multiplication, and division. Algebraic techniques are used to analyze patterns, model real-world situations, and solve problems across different disciplines, including science, engineering, economics, and computer science. It forms the foundation for advanced mathematical studies and problem-solving skills.
+[Algebra Basics: What Is Algebra?](https://www.youtube.com/watch?v=NybHckSEQBI)
+[[Wiki](https://en.wikipedia.org/wiki/Algebra)]
+
+### Geometry and Trigonometry
+A branch of mathematics focused on the study of shapes, sizes, and spatial relationships. It explores properties of points, lines, angles, surfaces, and solids in two-dimensional and three-dimensional spaces. Key concepts include congruence, similarity, symmetry, and transformations like translations, rotations, and reflections. Geometry is fundamental in various fields such as architecture, engineering, art, and physics, providing tools to describe and analyze the physical world and solve practical problems related to measurement, design, and visualization.
+[Geometry - Part 1](https://youtube.com/playlist?list=PLUPEBWbAHUsxuIbsAS--B6cobarm2bty2&si=psmWGcuamNeLJ9nB)
+[Geometry - Part 2](https://youtube.com/playlist?list=PLUPEBWbAHUsyDKTIYm4a_hUTgJqwI9q5C&si=h13RQrSCR9plEA2l)
+[[Wiki](https://en.wikipedia.org/wiki/Geometry)]
+[[Wiki](https://en.wikipedia.org/wiki/Trigonometry)]
 
 ## Programming: Methodologies, Frameworks, Paradigms, Practices, Principles and Patterns
 
@@ -429,7 +440,7 @@ _todo: don't use sequential identifiers in public facing data, like URLs
 _todo: remember headers/parameter not encrypt_
 
 # Completion
-You should now know around 20% of software theory that you will use 80% of the time, so do continue to learn and grow your knowledge base in both theory and practice. You should have seen by now that your theory knowledge does eventually start contributing towards improving your practical implementations. In the same way that a rocket scientist uses math and simulations to validate concepts before actually spending millions of dollars to build and launch a rocket, we in software also have techniques that we use to maximise the value of our processes to avoid wasting time and money: viability studies, the sprint, KISS, YAGNI, 80/20 rule, agile/scrum, etc.
+You should now know around 80% of software theory that you will use 20% of the time, so do continue to learn and grow your knowledge base in both theory and practice. You should have seen by now that your theory knowledge does eventually start contributing towards improving your practical implementations. In the same way that a rocket scientist uses math and simulations to validate concepts before actually spending millions of dollars to build and launch a rocket, we in software also have techniques that we use to maximise the value of our processes to avoid wasting time and money: viability studies, the sprint, KISS, YAGNI, 80/20 rule, agile/scrum, etc.
 
 # Extras
 
