@@ -4,7 +4,7 @@ Welcome to the Uprate Technologies software engineer theory course. This course 
 [Map of Computer Science](https://www.youtube.com/watch?v=SzJ46YA_RaA)
 
 _**Note**_:
-_This course will simply give you the minimum amount of knowledge needed to connect the dots all the way from electronics to enterprise applications. But since there is more to learn in programming than one could fit into one lifetime, we would still recommend expanding your personal knowledge on each of these topics once you have mastered this entire course. Try to learn at least one new programming related thing every single work day for the rest of your career, as this is the only way to stay relevant in the ever changing field of programming._
+_This course will simply give you the minimum amount of knowledge needed to connect the dots all the way from electronics to enterprise applications. But since there is more to learn in programming than you could fit into one lifetime, it is still recommended that you expand your personal knowledge on each of these topics once you have mastered this entire course. Try to learn at least one new programming related thing every week for the rest of your career, as this is the only way to stay relevant in the ever changing field of programming._
 
 # Prerequisites
 
