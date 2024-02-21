@@ -1,15 +1,15 @@
 # Introduction
 
-Welcome to the Uprate Technologies software engineer theory course. This course is for software engineers of any experience level that would like a deeper understanding of how science, hardware, software and business work in tandem to produce valuable software solutions.
+Welcome to the Uprate Technologies software engineer theory course. Designed for software engineers at any experience level, this course offers a comprehensive exploration of the synergy between science, hardware, software, and business in delivering impactful software solutions.
 [Map of Computer Science](https://www.youtube.com/watch?v=SzJ46YA_RaA)
 
 _**Note**_:
-_This course will simply give you the minimum amount of knowledge needed to connect the dots all the way from electronics to enterprise applications. But since there is more to learn in programming than you could fit into one lifetime, it is still recommended that you expand your personal knowledge on each of these topics once you have mastered this entire course. Try to learn at least one new programming related thing every week for the rest of your career, as this is the only way to stay relevant in the ever changing field of programming._
+_This course provides the essential knowledge to connect the dots from electronics to enterprise applications. However, programming encompasses more than one lifetime's worth of learning. Once you've mastered this course, continue expanding your understanding of each topic. Aim to learn one new programming-related concept weekly throughout your career to stay relevant in the constantly evolving field of programming._
 
 # Prerequisites
 
 ## Understanding And Discipline
-The first and most important rule of truly understanding any subject matter is to [Read The Fucking Manual (RTFM)](https://en.wikipedia.org/wiki/RTFM). Yes, you will never truly understand the subject matter if you lack the discipline to read the manual. Also you must truly understand what you have just learnt to put it into practice, so if the subject matter does not make sense to you after the first time you read it. Then ask a mentor, watch a couple of videos and/or read up on related topics and then re-read the manual until you truly understand the subject matter, even if you have to re-read it a couple of times.
+The primary rule for grasping any subject thoroughly is to [Read The Fucking Manual (RTFM)](https://en.wikipedia.org/wiki/RTFM). Understanding necessitates reading the manual diligently. If comprehension eludes you after the initial reading, seek guidance from mentors, videos, or related readings. Revisit the manual until the subject becomes clear, even if it requires multiple readings.
 
 ## Abstraction
 Abstraction, a fundamental concept in engineering, enhances learning and comprehension by simplifying complex systems. Just as language abstracts ideas into words, abstraction involves building simple systems atop each other to form more complex ones. Conversely, complex systems can be deconstructed into manageable components. Understanding abstraction empowers engineers to navigate and manipulate intricate systems effectively, facilitating problem-solving and innovation across diverse domains of engineering and beyond.
