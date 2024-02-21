@@ -11,8 +11,23 @@ _This course will simply give you the minimum amount of knowledge needed to conn
 ## Understanding And Discipline
 The first and most important rule of truly understanding any subject matter is to [Read The Fucking Manual (RTFM)](https://en.wikipedia.org/wiki/RTFM). Yes, you will never truly understand the subject matter if you lack the discipline to read the manual. Also you must truly understand what you have just learnt to put it into practice, so if the subject matter does not make sense to you after the first time you read it. Then ask a mentor, watch a couple of videos and/or read up on related topics and then re-read the manual until you truly understand the subject matter, even if you have to re-read it a couple of times.
 
-## [Abstraction](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Abstraction)
-The function of taking a simple concept and expanding on top of that knowledge to form a more complex concept until it is understood and becomes simple. Then we can take that second, now simple, concept and expand on that to form a more complex concept until it is understood and becomes simple. And then repeating this again and again infinitely until we have uncovered the very fabric of life, physics, mathematics and the universe as a whole.
+## Abstraction
+Abstraction, a fundamental concept in engineering, enhances learning and comprehension by simplifying complex systems. Just as language abstracts ideas into words, abstraction involves building simple systems atop each other to form more complex ones. Conversely, complex systems can be deconstructed into manageable components. Understanding abstraction empowers engineers to navigate and manipulate intricate systems effectively, facilitating problem-solving and innovation across diverse domains of engineering and beyond.
+
+### Alphabet/Letters
+In the example of the English language, the alphabet serves as the foundational system. Individually, letters lack meaning, insufficient even for basic caveman communication.
+
+### Words
+Grouping letters into specific sequences forms words, creating a more complex system. This system facilitates referencing objects and actions, enabling basic communication at a caveman level.
+
+### Sentences
+Grouping words into specific sequences, separated by spaces and punctuation, forms sentences, a more complex system. Sentences contextualize objects and actions, enabling effective communication, knowledge transfer, and understanding of topics. This further elevates complexity, enhancing our ability to communicate and comprehend various subjects.
+
+### Sarcasm
+Sarcasm represents a higher level of abstraction where we respond to a question with an obviously false statement to highlight its absurdity, implicitly answering it. For instance, when asked if you need help carrying a fridge while clearly struggling, a sarcastic response might be, "No thanks. I've always wanted to experience being crushed by a fridge." Understanding sarcasm requires comprehension of letters, words, and sentences, adding another layer of complexity to communication and interpretation.
+
+### Conclusion
+Starting from the foundation and progressing forward from letters, words, sentences and eventually sarcasm appears straightforward. However, working backward reveals increasing complexity. This is typical of abstract concepts; breaking down complex subjects into smaller, digestible components is advisable, albeit not always practical. Nonetheless, whenever feasible, this approach enhances comprehension and problem-solving.
 
 ## [Mathematics](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics): [Fundamentals](https://github.com/uprate-tech/uprate/wiki/Theory-%7C-Mathematics)
 
