@@ -1,6 +1,7 @@
 # Introduction
 
 Welcome to the Uprate Technologies software engineer theory course. This course is for software engineers of any experience level that would like a deeper understanding of how science, hardware, software and business work in tandem to produce valuable software solutions.
+[Map of Computer Science](https://www.youtube.com/watch?v=SzJ46YA_RaA)
 
 _**Note**_:
 _This course will simply give you the minimum amount of knowledge needed to connect the dots all the way from electronics to enterprise applications. But since there is more to learn in programming than one could fit into one lifetime, we would still recommend expanding your personal knowledge on each of these topics once you have mastered this entire course. Try to learn at least one new programming related thing every single work day for the rest of your career, as this is the only way to stay relevant in the ever changing field of programming._
@@ -301,22 +302,43 @@ A branch of mathematics focused on the study of shapes, sizes, and spatial relat
 ## Programming: Methodologies, Frameworks, Paradigms, Practices, Principles and Patterns
 
 ## Methodologies
-_todo: https://en.wikipedia.org/wiki/Software_development_process_
+Software methodologies are structured approaches used in software development to plan, manage, and execute projects efficiently. They encompass processes, practices, and guidelines for teams to follow throughout the software development lifecycle. Examples include Agile, Waterfall, Scrum, and DevOps. Each methodology offers distinct principles, roles, and practices tailored to different project requirements and team dynamics. These methodologies help improve collaboration, productivity, and product quality by providing frameworks for organizing tasks, allocating resources, and mitigating risks during software development.
+[[Wiki](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)]
 
 ### Waterfall
-_todo: https://www.youtube.com/watch?v=Y_A0E1ToC_I_
+The Waterfall Methodology is a linear software development approach where progress flows sequentially through defined phases: requirements, design, implementation, testing, deployment, and maintenance. Each phase must be completed before moving to the next, resembling a waterfall cascading down. It emphasizes thorough upfront planning and documentation, making it suitable for projects with stable requirements. However, it lacks flexibility for changes mid-project and may lead to delayed feedback.
+[Waterfall model definition and example](https://www.youtube.com/watch?v=Y_A0E1ToC_I)
+[[Wiki](https://en.wikipedia.org/wiki/Waterfall_model)]
 
 ### Spiral
-_todo: https://www.youtube.com/watch?v=mp22SDTnsQQ_
+The Spiral Methodology is an iterative software development approach that combines elements of both waterfall and prototyping models. It involves cyclically repeating four main phases: planning, risk analysis, engineering, and evaluation. Each iteration adds new features or refines existing ones based on stakeholder feedback and risk analysis. This approach allows for flexibility in accommodating changing requirements while managing risks effectively. The Spiral Model is particularly suitable for large, complex projects with uncertain or evolving requirements.
+[Spiral Process](https://www.youtube.com/watch?v=mp22SDTnsQQ)
+[[Wiki](https://en.wikipedia.org/wiki/Spiral_model)]
 
 ### Agile
-_todo: _
+The Agile Methodology is an iterative software development approach that prioritizes adaptability, collaboration, and customer satisfaction. It emphasizes delivering working software in short, frequent iterations, enabling teams to respond quickly to changing requirements and feedback. Agile methodologies, such as Scrum and Kanban, promote close collaboration between cross-functional teams, continuous improvement, and flexibility in responding to evolving customer needs. This approach fosters transparency, reduces project risks, and enhances overall product quality and customer satisfaction.
+[What Is Agile Methodology?](https://www.youtube.com/watch?v=8eVXTyIZ1Hs)
+[[Wiki](https://en.wikipedia.org/wiki/Agile_software_development)]
 
 #### Scrum
+The Scrum framework is an Agile methodology used in software development to manage complex projects. It emphasizes iterative and incremental development, with short time-boxed periods called sprints. During each sprint, a cross-functional team works on a set of prioritized tasks to deliver a potentially shippable product increment. Scrum relies on regular meetings, such as daily stand-ups, sprint planning, sprint review, and sprint retrospective, to foster collaboration, transparency, and continuous improvement. This framework enables teams to adapt to changing requirements and deliver high-quality software efficiently.
+[Introduction to Scrum - 7 Minutes](https://www.youtube.com/watch?v=9TycLR0TqFA)
+[[Wiki](https://en.wikipedia.org/wiki/Scrum_(software_development))]
+
 #### Kanban
+The Kanban framework is an Agile methodology used in software development to visualize, manage, and optimize workflows. It emphasizes incremental improvements and flexibility in responding to changing priorities. Kanban utilizes a visual board with columns representing different stages of the workflow and cards representing individual tasks. Teams limit work in progress to maintain flow and focus on completing tasks efficiently. This framework promotes transparency, collaboration, and continuous delivery by providing a clear overview of work items and their status.
+[Intro to Kanban in Under 5 Minutes](https://www.youtube.com/watch?v=R8dYLbJiTUE)
+[[Wiki](https://en.wikipedia.org/wiki/Kanban_(development))]
+
 #### Scrumban
+Scrumban is an Agile methodology that blends principles from Scrum and Kanban frameworks. It combines Scrum's iterative development and time-boxed sprints with Kanban's focus on continuous flow and flexibility. Scrumban allows teams to adapt to changing requirements and priorities more effectively by incorporating elements like visual boards, limiting work in progress, and continuous improvement. This framework promotes collaboration, transparency, and efficiency by providing a balance between structured planning and adaptive execution, making it suitable for teams seeking the benefits of both Scrum and Kanban.
+[What is Scrumban?](https://www.youtube.com/watch?v=kiI3IweyAeQ)
+[[Wiki](https://en.wikipedia.org/wiki/Scrumban)]
+
 #### Scaled Agile Framework (SAFe)
-_todo: https://www.youtube.com/watch?v=aW2m-BtCJyE_
+The Scaled Agile Framework (SAFe) is an Agile methodology designed for large-scale software development projects. It provides a structured approach to scaling Agile practices across multiple teams and departments within an organization. SAFe incorporates principles from Agile, Lean, and DevOps to promote alignment, collaboration, and value delivery at scale. It offers various levels, including portfolio, program, and team, each with defined roles, ceremonies, and artifacts to coordinate work efficiently while maintaining agility. SAFe enables organizations to scale Agile practices while addressing complex challenges associated with large-scale software development initiatives.
+[SAFe Explained in Five Minutes](https://www.youtube.com/watch?v=aW2m-BtCJyE)
+[[Wiki](https://en.wikipedia.org/wiki/Scaled_agile_framework)]
 
 ## Frameworks
 
@@ -433,6 +455,7 @@ _todo: https://www.youtube.com/watch?v=OmJ-4B-mS-Y_
 ## Management
 
 ### Software Development Life Cycle (SDLC)
+_todo: https://en.wikipedia.org/wiki/Software_development_process_
 #### Phase 1: Requirement Analysis
 #### Phase 2: Feasibility Study
 #### Phase 3: Design
