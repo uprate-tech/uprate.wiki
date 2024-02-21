@@ -158,16 +158,71 @@ A framework, or software framework, is a platform for developing software applic
 It is the connection of data, applications, APIs, and devices across your IT organization to be more efficient, productive, and agile. Integration in software engineering means combining software parts (so-called subsystems) into one system. [What is integration?](https://www.youtube.com/watch?v=CDRGkE-YyBU) [[Wiki](https://en.wikipedia.org/wiki/System_integration)]
 
 ### Patterns
-A design pattern provides a general reusable solution for the common problems that occur in software design. The pattern typically shows relationships and interactions between classes or objects. The idea is to speed up the development process by providing well-tested, proven development/design paradigms. Design patterns are programming language independent strategies for solving a common problem. That means a design pattern represents an idea, not a particular implementation. By using design patterns, you can make your code more flexible, reusable, and maintainable. Design patterns are meant for common problem-solving. [Design patterns](https://www.youtube.com/watch?v=Hz1GGUmS7a4) [[Wiki](https://en.wikipedia.org/wiki/Software_design_pattern)]
-
-#### Adapter
-The adapter design pattern allows otherwise incompatible classes to work together by converting the interface of one class into an interface expected by the clients. Adapter pattern works as a bridge between two incompatible interfaces. This type of design pattern comes under structural pattern as this pattern combines the capability of two independent interfaces. [Adapter](https://www.youtube.com/watch?v=pnQrLn4Zgeg) [[Wiki](https://en.wikipedia.org/wiki/Adapter_pattern)]
+A design pattern provides a general reusable solution for the common problems that occur in software design. The pattern typically shows relationships and interactions between classes or objects. The idea is to speed up the development process by providing well-tested, proven development/design paradigms. Design patterns are programming language independent strategies for solving a common problem. That means a design pattern represents an idea, not a particular implementation. By using design patterns, you can make your code more flexible, reusable, and maintainable. Design patterns are meant for common problem-solving.
+[Design patterns](https://www.youtube.com/watch?v=Hz1GGUmS7a4)
+[10 Design Patterns Explained in 10 Minutes](https://www.youtube.com/watch?v=tv-_1er1mWI)
+[Design Patterns Video Tutorial](https://youtube.com/playlist?list=PLF206E906175C7E07&si=2H03MhuKXBBkd_ze)
+[[Wiki(https://en.wikipedia.org/wiki/Software_design_pattern)]
 
 #### Singleton
-The singleton pattern is a software design pattern that restricts the instantiation of a class to one "single" instance. This is useful when exactly one object is needed to coordinate actions across the system. Singleton Design Pattern is basically limiting our class so that whoever is using that class can only create 1 instance from that class. [Singleton](https://www.youtube.com/watch?v=sJ-c3BA-Ypo) [[Wiki](https://en.wikipedia.org/wiki/Singleton_pattern)]
+The singleton pattern is a software design pattern that restricts the instantiation of a class to one "single" instance. This is useful when exactly one object is needed to coordinate actions across the system. Singleton Design Pattern is basically limiting our class so that whoever is using that class can only create 1 instance from that class.
+[Singleton](https://www.youtube.com/watch?v=sJ-c3BA-Ypo)
+[[Wiki](https://en.wikipedia.org/wiki/Singleton_pattern)]
+
+#### Prototype
+The Prototype Design Pattern is a creational pattern used in software development to create objects based on a prototype instance. Instead of creating new objects by directly instantiating classes, this pattern involves cloning existing objects to generate new ones. It's particularly useful when the cost of creating an object is high or when the exact type of object to be created is determined at runtime. This pattern promotes flexibility, reduces code duplication, and simplifies the creation of complex objects.
+[Prototype Design Pattern Tutorial](https://www.youtube.com/watch?v=AFbZhRL0Uz8)
+[[Wiki](https://en.wikipedia.org/wiki/Prototype_pattern)]
+
+#### Builder
+The Builder Design Pattern is a creational pattern used in software engineering to construct complex objects step by step. It separates the construction of an object from its representation, allowing the same construction process to create different representations. The pattern involves a builder interface defining construction steps and concrete builder classes implementing these steps. A director class orchestrates the construction process, while the client utilizes the director to construct the final object. This pattern promotes code reusability, flexibility, and separation of concerns.
+[Java Builder Pattern Explained in 3 Minutes](https://www.youtube.com/watch?v=sZYfZrA-gA0)
+[[Wiki](https://en.wikipedia.org/wiki/Builder_pattern)]
+
+#### Factory
+The Factory Design Pattern is a creational pattern in software engineering used to create objects without specifying their exact class. It defines an interface or base class for creating objects and allows subclasses or implementing classes to alter the type of objects created. This pattern provides a central factory method responsible for object creation, promoting flexibility, decoupling, and easier maintenance. It's commonly used when the exact type of objects to be created is determined at runtime or when creating objects involves complex logic.
+[Factory Design Pattern](https://www.youtube.com/watch?v=ub0DXaeV6hA)
+[[Wiki](https://en.wikipedia.org/wiki/Factory_method_pattern)]
+
+#### Facade
+The Facade Design Pattern is a structural pattern in software engineering used to provide a simplified interface to a complex system or set of subsystems. It encapsulates the complexity of the system behind a single interface, making it easier to use and understand. This pattern promotes loose coupling between client code and subsystems, simplifying client interactions and reducing dependencies. It's particularly useful for managing large and complex systems by providing a unified interface for common tasks or operations.
+[Facade Design Pattern](https://www.youtube.com/watch?v=B1Y8fcYrz5o)
+[[Wiki](https://en.wikipedia.org/wiki/Facade_pattern)]
+
+#### Proxy
+The Proxy Design Pattern is a structural pattern in software engineering used to control access to another object, acting as a placeholder or surrogate. It allows for the creation of a representative object that controls access to the original object, adding additional functionality such as lazy initialization, access control, or logging. This pattern facilitates the implementation of various levels of access, caching, or security checks without modifying the original object, promoting flexibility and separation of concerns.
+[Proxy Design Pattern Tutorial](https://www.youtube.com/watch?v=cHg5bWW4nUI)
+[[Wiki](https://en.wikipedia.org/wiki/Proxy_pattern)]
+
+#### Iterator
+The Iterator Design Pattern is a behavioral pattern in software engineering used to provide a way to access elements of a collection sequentially without exposing its underlying representation. It involves separating the responsibility of accessing elements from the collection into a separate iterator object. This pattern allows traversal of a collection in a uniform manner, regardless of its specific implementation, promoting encapsulation and decoupling. It's commonly used in scenarios where there's a need to iterate over elements of a collection efficiently.
+[Iterator Design Pattern](https://www.youtube.com/watch?v=VKIzUuMdmag)
+[[Wiki](https://en.wikipedia.org/wiki/Iterator_pattern)]
 
 #### Observer
-The intent of this design pattern is to provide a loose coupling between an observable subject and one or more observers. A subject notifies it observers whenever its (the subject's) state changes. When notified by the subject, the observers also change in response to the change in the subject. [Observer](https://www.youtube.com/watch?v=962_zxxfvpU) [[Wiki](https://en.wikipedia.org/wiki/Observer_pattern#:~:text=The%20observer%20pattern%20is%20a,calling%20one%20of%20their%20methods.)]
+The intent of this design pattern is to provide a loose coupling between an observable subject and one or more observers. A subject notifies it observers whenever its (the subject's) state changes. When notified by the subject, the observers also change in response to the change in the subject.
+[Observer](https://www.youtube.com/watch?v=962_zxxfvpU)
+[[Wiki](https://en.wikipedia.org/wiki/Observer_pattern#:~:text=The%20observer%20pattern%20is%20a,calling%20one%20of%20their%20methods.)]
+
+#### Mediator
+The Mediator Design Pattern is a behavioral pattern in software engineering used to promote loose coupling between objects by centralizing complex communication and coordination logic. It introduces a mediator object that facilitates communication between objects, reducing direct dependencies between them. Objects interact with the mediator instead of directly communicating with each other, simplifying system maintenance and enhancing scalability. This pattern is beneficial in scenarios where many objects need to communicate with each other, preventing the creation of a tangled web of dependencies.
+[Mediator Design Pattern](https://www.youtube.com/watch?v=8DxIpdKd41A)
+[[Wiki](https://en.wikipedia.org/wiki/Mediator_pattern)]
+
+#### State
+The State Design Pattern is a behavioral pattern in software engineering used to allow an object to alter its behavior when its internal state changes. It involves defining state-specific classes and transitioning between them based on state changes. This pattern promotes encapsulation, flexibility, and maintainability by separating state-specific behavior into distinct classes. It's useful in scenarios where an object's behavior varies depending on its state, enabling cleaner code organization and easier addition of new states or transitions.
+[State Design Pattern](https://www.youtube.com/watch?v=MGEx35FjBuo)
+[[Wiki](https://en.wikipedia.org/wiki/State_pattern)]
+
+#### Adapter
+The adapter design pattern allows otherwise incompatible classes to work together by converting the interface of one class into an interface expected by the clients. Adapter pattern works as a bridge between two incompatible interfaces. This type of design pattern comes under structural pattern as this pattern combines the capability of two independent interfaces.
+[Adapter](https://www.youtube.com/watch?v=pnQrLn4Zgeg)
+[[Wiki](https://en.wikipedia.org/wiki/Adapter_pattern)]
+
+#### Strategy
+The Strategy Design Pattern is a behavioral pattern in software engineering used to define a family of algorithms, encapsulate each one, and make them interchangeable. It allows clients to vary algorithms independently of the context that uses them. This pattern promotes flexibility, extensibility, and code reuse by separating algorithms from the client code. It's particularly useful when multiple algorithms exist for a task or when algorithm selection needs to be determined dynamically at runtime.
+[Strategy Design Pattern](https://www.youtube.com/watch?v=-NCgRD9-C6o)
+[[Wiki](https://en.wikipedia.org/wiki/Strategy_pattern)]
 
 ## Database
 A database is an organized collection of structured information, or data, typically stored electronically in a computer system. A database is usually controlled by a database management system (DBMS). Together, the data and the DBMS, along with the applications that are associated with them, are referred to as a database system, often shortened to just database. Data within the most common types of databases in operation today is typically modeled in rows and columns in a series of tables to make processing and data querying efficient. The data can then be easily accessed, managed, modified, updated, controlled, and organized. Most databases use structured query language (SQL) for writing and querying data. [Database](https://www.youtube.com/watch?v=cA4c0yda8Hs) [[Wiki](https://en.wikipedia.org/wiki/Database)]
