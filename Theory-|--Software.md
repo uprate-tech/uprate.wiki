@@ -232,7 +232,7 @@ A branch of mathematics focused on the study of shapes, sizes, and spatial relat
 [[Wiki](https://en.wikipedia.org/wiki/Geometry)]
 [[Wiki](https://en.wikipedia.org/wiki/Trigonometry)]
 
-## Programming: SDLC, Methodologies, Frameworks, Paradigms, Practices, Principles and Patterns
+## Programming: SDLC, Methodologies, Paradigms, Philosophies and Patterns
 
 ### Software Development Life Cycle (SDLC)
 The Software Development Life Cycle (SDLC) is a structured process used in software engineering to design, develop, test, deploy, and maintain software systems. It consists of several phases, including requirements gathering, system design, implementation, testing, deployment, and maintenance. SDLC methodologies like Waterfall, Agile, and Spiral guide teams through these stages, each with its own set of activities, deliverables, and objectives. The SDLC ensures systematic and organized development, helping teams deliver high-quality software products that meet user needs and business objectives.
@@ -296,20 +296,6 @@ The Scaled Agile Framework (SAFe) is an Agile methodology designed for large-sca
 [SAFe Explained in Five Minutes](https://www.youtube.com/watch?v=aW2m-BtCJyE)
 [[Wiki](https://en.wikipedia.org/wiki/Scaled_agile_framework)]
 
-### Frameworks
-[[Wiki](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)]
-
-#### Dynamic Systems Development Method (DSDM)
-
-#### Extreme Programming (XP)
-_todo: https://www.youtube.com/watch?v=kFM2Vcu-BRo_
-
-#### Feature-Driven Development (FDD)
-_todo: https://www.youtube.com/watch?v=U_Y4AU-sbL0_
-
-#### Rapid Application Development (RAD)
-#### Rational Unified Process (RUP)
-
 ### Paradigms
 _todo: https://en.wikipedia.org/wiki/Programming_paradigm_
 
@@ -332,11 +318,19 @@ _todo: https://en.wikipedia.org/wiki/Mathematical_optimization_
 _todo: https://en.wikipedia.org/wiki/Reactive_programming_
 
 ### Practices
+[[Wiki](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)]
 
+#### Dynamic Systems Development Method (DSDM)
+#### Extreme Programming (XP)
+_todo: https://www.youtube.com/watch?v=kFM2Vcu-BRo_
+#### Rapid Application Development (RAD)
+#### Rational Unified Process (RUP)
 #### Defensive Programming
 #### Prototyping
 #### Backlogs
 #### Behaviour-Driven Development (BDD)
+#### Feature-Driven Development (FDD)
+_todo: https://www.youtube.com/watch?v=U_Y4AU-sbL0_
 #### Continuous Integration (CI)
 #### Cross-Functional Team
 #### Daily Stand-up / Daily Scrum
@@ -362,10 +356,12 @@ _todo: https://www.youtube.com/watch?v=502ILHjX9EE_
 ###### End-To-End
 
 ### Principles
+[Programming Principles Crash Course](https://www.youtube.com/watch?v=TAgQCliUDmg)
+[[Wiki](https://en.wikipedia.org/wiki/List_of_software_development_philosophies#Rules_of_thumb,_laws,_guidelines_and_principles)]
 
 #### You Ain't Gonna Need It (YAGNI)
 #### Keep It Simple Stupid (KISS)
-#### S.O.L.I.D
+#### SOLID
 #### Don't Repeat Yourself (DRY)
 #### Write Everything Twice (WET)
 #### 80/20 Rule (Pareto)
