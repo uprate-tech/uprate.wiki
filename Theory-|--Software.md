@@ -36,8 +36,11 @@ Starting from the foundation and progressing forward from letters, words, senten
 Mathematics, electronics, hardware, and operating systems are fundamental pillars of software development. Mathematics provides the logic and algorithms, electronics and hardware enable computation, and the operating system serves as the platform for software execution. Understanding these topics is essential for developing efficient and reliable software solutions that leverage the capabilities of underlying hardware while meeting user requirements and system constraints.
 
 ### Mathematics
+Basic mathematics lays the groundwork for understanding and solving fundamental numerical problems. It encompasses arithmetic operations such as addition, subtraction, multiplication, and division.
 
-#### [Numeracy](https://www.youtube.com/watch?v=zTlR9amvk1U)
+#### Numeracy
+Math numeracy is the ability to understand and work with numbers effectively in various real-life situations. It involves skills such as counting, measuring, estimating, and interpreting data, enabling individuals to make informed decisions and solve practical problems.
+[What do we mean by numeracy?](https://www.youtube.com/watch?v=zTlR9amvk1U)
 
 * [Place Value (Base-10)](https://youtu.be/T5Qf0qSSJFI)
 * [Decimal Place Value](https://youtu.be/KG6ILNOiMgM)
