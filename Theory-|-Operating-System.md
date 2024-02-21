@@ -9,6 +9,11 @@ Including the sequence of disks/drives that the machine will scan for an operati
 [BIOS Explained](https://www.youtube.com/watch?v=vsNW4sDj6j0&ab_channel=DellSupport)
 [[Wiki](https://en.wikipedia.org/wiki/BIOS)]
 
+### Unified Extensible Firmware Interface (UEFI)
+The Unified Extensible Firmware Interface (UEFI) is a modern firmware interface replacing the traditional BIOS. It provides a standardized way for computers to boot up and interact with hardware during the pre-boot phase. UEFI offers several advantages over BIOS, including support for larger storage devices, faster boot times, advanced security features like Secure Boot, and greater flexibility for system customization. It facilitates easier development of firmware-based applications and operating systems, enhancing overall system functionality and compatibility.
+[What is Unified Extensible Firmware Interface (UEFI)?](https://www.youtube.com/watch?v=l4Mw3ryJAN8)
+[[Wiki](https://en.wikipedia.org/wiki/UEFI)]
+
 ### Power-On Self Test (POST)
 The moment electricity enters the motherboard, a.k.a power on, the very first thing that runs is the POST [firmware](https://en.wikipedia.org/wiki/Firmware), located inside of the BIOS chip.
 It tests the minimal key hardware required to boot the system up: keyboard, mouse, monitor, graphics card, RAM and CPU.
