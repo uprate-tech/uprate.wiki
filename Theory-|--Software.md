@@ -409,6 +409,7 @@ _todo: https://www.youtube.com/watch?v=502ILHjX9EE_
 [Programming Principles Crash Course](https://www.youtube.com/watch?v=TAgQCliUDmg)
 [[Wiki](https://en.wikipedia.org/wiki/List_of_software_development_philosophies#Rules_of_thumb,_laws,_guidelines_and_principles)]
 
+#### Hofstadter's Law
 #### You Ain't Gonna Need It (YAGNI)
 #### Keep It Simple Stupid (KISS)
 #### SOLID
