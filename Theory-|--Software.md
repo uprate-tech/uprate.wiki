@@ -416,6 +416,7 @@ _todo: https://www.youtube.com/watch?v=502ILHjX9EE_
 #### Don't Repeat Yourself (DRY)
 #### Write Everything Twice (WET)
 #### 80/20 Rule (Pareto)
+#### Eisenhower Matrix (Quick Win)
 
 ## Design Patterns
 A design pattern provides a general reusable solution for the common problems that occur in software design. The pattern typically shows relationships and interactions between classes or objects. The idea is to speed up the development process by providing well-tested, proven development/design paradigms. Design patterns are programming language independent strategies for solving a common problem. That means a design pattern represents an idea, not a particular implementation. By using design patterns, you can make your code more flexible, reusable, and maintainable. Design patterns are meant for common problem-solving.
